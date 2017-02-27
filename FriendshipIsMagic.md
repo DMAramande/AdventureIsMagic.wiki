@@ -83,6 +83,13 @@
 * Froggy Bottom Bogg
 * Flame Geyser Swamp
 
+## Random Lore
+* A year in Equis is calculated to be about a fourth of a year on a normal timescale
+* Ponies usually live for 250 years, unless they are Alicorns
+* Alicorns are half-gods among the ponies
+  * Ascended through a powerful magic spell or inheritance 
+  * They live for about 2500 years instead
+  
 ### Backstory of Equestria
 The world of Canterlot has seen a lot of strife in its time. For many years it was protected diligently by the six bearers of Harmony: Twilight Sparkle, Applejack, Rarity, Rainbow Dash, Fluttershy and Pinkie Pie. This was done under the leadership of the three Alicorns, Celestia, Luna and Cadance, that at the time was ruling over equestria. It's been 50 years since those days, and the roles have changed for the rulers and heroes of Equestria. The alicorns has since transcended into true gods, and the six former heroes of Equestria has had to take their place. The six ponies have taken up residence in Canterlot, serving as the ruling council of Canterlot. No one questioned their ascencion to the throne, they were wellknown protector of peace and friendship. The six each have a bigger city or location which they oversee personally as its warden and can often be seen there on routine visits. 
 
