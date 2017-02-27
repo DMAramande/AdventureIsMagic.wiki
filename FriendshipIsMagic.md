@@ -26,16 +26,19 @@
   * Masterwork reduces the penalty by one, so a shield with 2 AC would only cause -1 to dex-based checks.
 
 ## Geography/History
+### Regions
+
 ### Cities
 * Canterlot
-* Ponyville
 * Crystal Empire (Crystal Pony starting point)
+* Ponyville
 * Manehattan
 * Fillydelphia
 * Trottingham
-* Las Pegasus (Requires flying)
-* Cloudsdale (Requires flying)
 * Baltimare
+* Las Pegasus (Requires cloudwalking)
+* Cloudsdale (Requires cloudwalking)
+* Griffinstone (Griffin startingpoint)
 * Fluttervalley (Flutterpony startingpoint)
 * Tartarus (Unavailable as starting point, unless escaped prisoner)
 
@@ -47,8 +50,15 @@
 * Galloping Gorge
 * Foal Mountain
 * Tall Tale
+* Hoofington
 * Breezie Village (Unavailable as startingpoint)
 * Seaward Shoals (Sea Horse startingpoint)
+
+### Bodies of water
+* Celestial Ocean (east of equestria)
+* Luna Ocean (west of equestria)
+* Guto River (north of Griffonstone)
+* Horseshoe Bay (in Baltimare)
 
 ### Sights (Monster locations)
 * Ghastly Gorge
