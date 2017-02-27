@@ -26,16 +26,21 @@
   * Masterwork reduces the penalty by one, so a shield with 2 AC would only cause -1 to dex-based checks.
 
 ## Geography/History
+### World
+* Equis
+
 ### Regions
+* Frozen north
+* Bug bear territory
 
 ### Cities
 * Canterlot
-* Crystal Empire (Crystal Pony starting point)
-* Ponyville
 * Manehattan
 * Fillydelphia
-* Trottingham
 * Baltimare
+* Crystal Empire (Crystal Pony starting point)
+* Vanhoover
+* Tall tale
 * Las Pegasus (Requires cloudwalking)
 * Cloudsdale (Requires cloudwalking)
 * Griffinstone (Griffin startingpoint)
@@ -43,6 +48,8 @@
 * Tartarus (Unavailable as starting point, unless escaped prisoner)
 
 ### Towns
+* Ponyville
+* Trottingham
 * Appleloosa
 * Dodge Junction
 * Rainbow Falls
@@ -66,6 +73,7 @@
 * Winsome Falls
 * Tenochtitlan Basin (pronounced Tenosh-titlan)
 * Smokey Mountains
+* Rambling Rockridge
 
 ### Forests (Woodland creature locations)
 * White Tail Woods
