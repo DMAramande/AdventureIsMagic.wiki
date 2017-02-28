@@ -42,6 +42,8 @@ http://donjon.bin.sh/fantasy/inn/
 ### Regions
 * Frozen north
 * Bug bear territory
+* Equestria
+* Zebrica
 
 ### Cities
 * Canterlot
@@ -100,6 +102,9 @@ http://donjon.bin.sh/fantasy/inn/
   * Ascended through a powerful magic spell or inheritance 
   * They live for about 2500 years instead
   
+* The cataclysm (when the sun and moon stopped following their tracks)
+* Lode stone is a magnetic-like mineral from the Ashen Planes
+
 ### Backstory of Equestria
 The world of Canterlot has seen a lot of strife in its time. For many years it was protected diligently by the six bearers of Harmony: Twilight Sparkle, Applejack, Rarity, Rainbow Dash, Fluttershy and Pinkie Pie. This was done under the leadership of the three Alicorns, Celestia, Luna and Cadance, that at the time was ruling over equestria. It's been 50 years since those days, and the roles have changed for the rulers and heroes of Equestria. The alicorns has since transcended into true gods, and the six former heroes of Equestria has had to take their place. The six ponies have taken up residence in Canterlot, serving as the ruling council of Canterlot. No one questioned their ascencion to the throne, they were wellknown protector of peace and friendship. The six each have a bigger city or location which they oversee personally as its warden and can often be seen there on routine visits. 
 
@@ -113,16 +118,16 @@ The world of Canterlot has seen a lot of strife in its time. For many years it w
 With the leadership of the country and other royal duties, the six ponies has not been able to keep up with the evil taking root in the shadows. 
 
 ## Religion
-### Gods considered good
+### Good gods
 * Celestia [LG]
 * Luna [CG]
 * Cadance [NG]
+### Neutral gods
 * Starswirl [N]
-
-### Gods considered evil
+* Discord [CN]
+### Evil gods
 * Nightmare [LE]
 * Chrysalis [NE]
-* Discord [CE]
 * Tirek [CE]
 
 ### Paragons
