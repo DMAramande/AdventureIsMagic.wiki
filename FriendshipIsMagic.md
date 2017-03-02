@@ -4,14 +4,14 @@
 * Pony Racial feats: https://ponyfinder-age-of-adventure.obsidianportal.com/wiki_pages/ponykind-feats
 * Other Races: https://ponyfinder-age-of-adventure.obsidianportal.com/wiki_pages/other-races
 * Other Racial feats: https://ponyfinder-age-of-adventure.obsidianportal.com/wiki_pages/other-racial-feats
-http://donjon.bin.sh/pathfinder/dungeon/
-http://donjon.bin.sh/pathfinder/encounter/
-http://donjon.bin.sh/pathfinder/magic/shop.html
-http://donjon.bin.sh/pathfinder/treasure/
-http://donjon.bin.sh/d20/initiative/
-http://donjon.bin.sh/fantasy/world/ 
-1742699088 50 water/35 ice
-http://donjon.bin.sh/fantasy/inn/
+* http://donjon.bin.sh/pathfinder/dungeon/
+* http://donjon.bin.sh/pathfinder/encounter/
+* http://donjon.bin.sh/pathfinder/magic/shop.html
+* http://donjon.bin.sh/pathfinder/treasure/
+* http://donjon.bin.sh/d20/initiative/
+* http://donjon.bin.sh/fantasy/world/ 
+  * 1742699088 50 water/35 ice
+* http://donjon.bin.sh/fantasy/inn/
 
 
 
