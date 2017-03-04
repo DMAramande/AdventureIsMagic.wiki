@@ -48,6 +48,7 @@
 ### Cities
 * Canterlot
 * Manehattan
+	Largest metropolis in equestria, center of trade and commerce
 * Fillydelphia
 * Baltimare
 * Crystal Empire (Crystal Pony starting point)
