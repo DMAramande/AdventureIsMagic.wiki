@@ -100,7 +100,7 @@
 
 ## Random Lore
 * A year in Equis is calculated to be about a fourth of a year on a normal timescale
-* Ponies usually live for 250 years, unless they are Alicorns
+* Ponies usually live for 150 years, unless they are Alicorns, coming of adulthood at 16 years, and a generation average around 25 year
 * Alicorns are half-gods among the ponies
   * Ascended through a powerful magic spell or inheritance 
   * They live for about 2500 years instead
