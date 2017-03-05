@@ -10,7 +10,9 @@
 * http://donjon.bin.sh/pathfinder/treasure/
 * http://donjon.bin.sh/d20/initiative/
 * http://donjon.bin.sh/fantasy/world/ 
-  * 1742699088 50 water/35 ice
+  * main world 1742699088 50 water/25 ice
+  * eastern lands 1322506533 90 water/35 ice
+  * water world 1322506533 100 water/35 ice
 * http://donjon.bin.sh/fantasy/inn/
 
 
