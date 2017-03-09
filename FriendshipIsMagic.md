@@ -61,7 +61,7 @@
 * Griffinstone (Griffin startingpoint)
 * Fluttervalley (Flutterpony startingpoint)
 * Tartarus (Unavailable as starting point, unless escaped prisoner)
-
+* Saddle Baghdad
 ### Towns
 * Ponyville
 * Trottingham

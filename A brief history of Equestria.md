@@ -1,8 +1,8 @@
-### Notes
+### Introduction
+Welcome to the text version of the Condenced History of Equestria. I wrote all of this down because of many reasons: It made it easier to remember details, easier to search and look through when I forget, and something to read while you [watch/listen to the video version](https://www.youtube.com/playlist?list=PLMdfq1crE1ouWq5s2kU3wmTGdFFvxj58u).
 ```
-pc - Post Cataclysm
-ce - Celestial era
-ic - Chaos end
+pc - Post Cataclysm (time since the Cataclysm)
+ce - Celestial era (time since the First Celestial Era)
 ```
 # Volume 1: The beginning of civilization
 ## The Grazing Age (unknown - 0pc)
