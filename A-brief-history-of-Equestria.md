@@ -36,7 +36,7 @@ ce - Celestial era (time since the First Celestial Era)
 	* [Crossing the ocean (412 ce)](#crossing-the-ocean-412-ce)
 	* [The Saddle Arabian Negotiations (435 ce)](#the-saddle-arabian-negotiations-435-ce)
 	* [The Alicorn Repentance (435 ce)](#the-alicorn-repentance-435-ce)
-* [The Dragon King](#the-dragon-king)
+* [Volume 7: The Dragon King](#volume-7-the-dragon-king)
 	* [The Germaneigh Griphonia war (734 ce)](#the-germaneigh-griphonia-war-734-ce)
 	* [Sibling Rivalry (735 ce)](#sibling-rivalry-735-ce)
 	* [The Celestial Council (741 ce)](#the-celestial-council-741-ce)
@@ -177,7 +177,7 @@ As has since been learned, the Alicorns had used the lands of saddle arabia for 
 What the alicorns had left them was a great gift, but the irony was that it was far too late for the gift to work. The horses of Saddle Arabia had learned to survive in the harsh desert over countless centuries, adapting themselves to the arid region and thriving in a place where no life should be able to. While the restoration spell might've turned the desert into a paradise, his people would once again have to learn to survive in an all new environment. Their struggle of the long centuries would become meaningless. And so, at the request at the sultan, Princess Celestia once again sealed the Alicorn Sanctuary, only this time with an exception. Knowing the great power contained within the sanctuary, the sultan knew that others would attempt to take and misuse its power. And so the sultan dedicated his royal line to the protection of the sanctuary and its great magic. And with this decision also came the peace Celestia had been hoping for. Saddle Arabia and Equestria entered into an alliance and has since that day been our nation's closest friends.
 
 ---
-# The Dragon King
+# Volume 7: The Dragon King
 ## The Germaneigh Griphonia war (734 ce)
 Many decades passed after Celestia's challenge with the Sultan of Saddle Arabia, and the world was mostly peaceful. But while Equestria remained free of war, the same could not be said for her neighbors. Germaneigh and Griphonia were on poor terms, both being nations of proud warriors, and conflicts inevitably broke out between them. Other nations preferred to distance themselves from the fight, remaining strictly uninvolved. This limited their battles to a few locations, and as the Griphons preferred to use their flight to their advantage, they primarily chose the mountains of the Schwarzwälder bordering Germaneigh. This was an old and unexplored region, known for extreme weather, as it had been covered by enormous black clouds for longer than anyone could remember. But the battles between Germaneigh and the griphons disturbed the area, causing a great many avalanches and opening caves that had been buried for eons. And then one day, the clouds covering the Schwarzwälder disappeared, gracing them with sunlight for the first time in ages. It was not realized at the time, but the war between the griphons and the perjeran knights, had awakened something that had been sleeping since an untold age. And once the snows began to melt, there was nothing left to restrain it. 
 
