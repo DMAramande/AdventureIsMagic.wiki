@@ -12,8 +12,8 @@ ce - Celestial era (time since the First Celestial Era)
 ### Table of contents
 
 * [Volume 1: The beginning of civilization](#volume-1-the-beginning-of-civilization)
-	* [The Grazing Age (unknown - 0pc)](#the-grazing-age-unknown---0-pc)
-	* [The Age of Rebirth (0pc)](#the-age-of-rebirth-0-pc)
+	* [The Grazing Age (unknown - 0 pc)](#the-grazing-age-unknown---0-pc)
+	* [The Age of Rebirth (0 pc)](#the-age-of-rebirth-0-pc)
 	* [The Age of Strife (189 pc)](#the-age-of-strife-189-pc)
 * [Volume 2: Starswirl, Equestria and the Crusades](#volume-2-starswirl-equestria-and-the-crusades)
 	* [The treaty of Stalliongrad (227 pc)](#the-treaty-of-stalliongrad-227-pc)
@@ -48,7 +48,7 @@ ce - Celestial era (time since the First Celestial Era)
 
 
 # Volume 1: The beginning of civilization
-## The Grazing Age (unknown - 0pc)
+## The Grazing Age (unknown - 0 pc)
 The first records of pony history shows that ponies all started out as the earthbound pony we still see today, loving the grassy fields and the ground they walked on. But this life was not for everypony, as tribes broke off into groups of interest. The ponies that would one day become Pegasi, dreamed of taking to the sky and grew wings. Another group broke off into the magical forests and grew magically endowed horns. After an unknown amount of time a kingdom of Alicorns emerged. This was a highly advanced society of tall ponies with powerful magic, and they had the same defining features as the three pony tribes. The body strength of an Earthpony, the wings like a Pegasus and horn like a unicorn. While the tribes were still roaming around in nature, they came into contact with these legendary ponies. The Alicorns brought with them writing, music and mathematics, and they segregated the tribes into the three tribes, teaching them each the skills that would one day define them. To the Pegasi they taught weather control, the unicorns they taught how to control the magic in their horns and Earthponies they taught agriculture. To the three tribes, the Alicorns seemed like gods, and so willingly submitted to their rule. Due to the lack of archaeological information from this early age, it's debated if the Alicorns were truly as wise and benevolent as the legends portray them as, but there is no doubt of their influence in early pony development.
 
 Their influence came to a devastating halt when a terrible event took place. An enormous discharge of magical energy shook the earth, turning night into day, known as The Cataclysm. It was felt into the farthest reaches of the known world and when it finally subsided the Alicorns were gone. Only a few relics remained and the ponies were in utter despair at their disappearance. They now had to rule themselves, and create civilization anew. This marks the beginning of what is now known as The Age of Rebirth.
