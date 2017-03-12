@@ -46,7 +46,7 @@ ce - Celestial era (time since the First Celestial Era)
 	* [The Celestial Council (741 ce)](#the-celestial-council-741-ce)
 	* [Industrial Revolution (1042 ce - 1265 ce)](#industrial-revolution-1042-ce---1265-ce)
 * [Recent History (not included in videos)](#recent-history)
-	* [The Ascension](#the-ascension-1280-ce) 
+	* [The Ascension (1280 ce)](#the-ascension-1280-ce) 
 
 # Volume 1: The beginning of civilization
 ## The Grazing Age (unknown - 0 pc)
