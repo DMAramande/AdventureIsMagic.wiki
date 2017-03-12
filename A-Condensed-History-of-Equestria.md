@@ -45,7 +45,8 @@ ce - Celestial era (time since the First Celestial Era)
 	* [Sibling Rivalry (735 ce)](#sibling-rivalry-735-ce)
 	* [The Celestial Council (741 ce)](#the-celestial-council-741-ce)
 	* [Industrial Revolution (1042 ce - 1265 ce)](#industrial-revolution-1042-ce---1265-ce)
-
+* [Recent History (not included in videos)](#recent-history)
+	* [The Ascension](#the-ascension-1280-ce) 
 
 # Volume 1: The beginning of civilization
 ## The Grazing Age (unknown - 0 pc)
@@ -207,3 +208,9 @@ The scars of Bahamut's rampage began to fade, and the new unity brought on by th
 It was the development of the rail lines that began a steady wave of technological advances for Equestria that have slowly been building through the last two centuries. The historians have called this age in advancement an industrial revolution but it's really only the tip of the iceberg. In the last few years alone, we've seen the return of Princess Luna (1250 ce) and the Crystal Empire (1255 ce), Discord's revival and reformation (1257 ce), the first confirmed Sonic Rainboom, the wedding of Princess Cadence, and the crowning of Twilight Sparkle (1260 ce), the princess of friendship. We're truly fortunate to be living in such a momentous era, and I personally can't wait to see what other historical moments await Equestria in the future.
 
 
+---
+# Recent History
+## The Ascension (1280 ce)
+In the year 1280 ce, there was an event that would once more stir up the lives of ponies and their allies. The Equestrians had long fought battles against the Changeling Queen Chrysalis, The Nightmare Force (which once inhabited Princess Luna), and Tirek the Thief, and they had finally caught them all. With the help of Discord, the reformed demigod of Chaos and a spell created by Starswirl The Bearded a long time ago, Princess Luna and Princess Celestia set out to perform a ritual that would banish the villains in a place where they could no longer harm the world. As the ritual was activated by Celestia, Luna and Discord, there was a blinding flash of light, and the audience, standing way back for safety, had to cover their eyes with their hooves. When visibility was once again possible, it was revealed that not only were the three evildoers banished, but it appears as if the two princesses and Discord disappeared in the ritual as well. 
+
+It was a while before order could once again be established, the loss of your two beloved leaders, at least one of which had been in charge for hundreds or even thousands of years were not an easy change to adjust to. The Princess of friendship, Twilight Sparkle had been a close friend of Celestia, and also an Alicorn. Because of this, she was assigned as the next leader of Equestria. She refused however, saying that she would never lead the country alone, and instead offered to lead as a council of six, together with her trusted friends. 
