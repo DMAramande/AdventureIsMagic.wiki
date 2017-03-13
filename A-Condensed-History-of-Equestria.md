@@ -1,4 +1,6 @@
 ### Introduction
+<img align="right" src="https://cdn.meme.am/cache/instances/folder899/66218899.jpg" height="300px" />
+
 Welcome to the text version of the Condensed History of Equestria. This book was written in a way that people who have seen the TV-series would enjoy, but it holds a lot of good information for the uninitiated. Since I'm setting my campaign as slightly in the future from where the show is, some more stuff will have happened after the 'end' of the book. The year numbers are extremely haphazard, but I hope it will give insight as to how long everything took. I wrote all of this down because of many reasons: It made it easier to remember details, easier to search and look through when I forget, and something to read while you [watch/listen to the video version](https://www.youtube.com/playlist?list=PLMdfq1crE1ouWq5s2kU3wmTGdFFvxj58u). 
 
 Note: some of my text doesn't exactly match the video, especially in the beginning where I wanted to clarify a bit, and some words were translated into easier to understand English.
