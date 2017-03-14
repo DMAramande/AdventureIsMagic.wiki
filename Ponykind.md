@@ -1,10 +1,10 @@
 # Ponykind
-<img align="right" src="http://i.imgur.com/SrNEraD.png" width="300px" />
+<img align="right" src="http://i.imgur.com/ZUxtkUp.png" width="450px" />
 For as far back as we have history, all of ponykind started out as earthbound ponies. But as their interest split off into different areas of the land, the ones who stayed behind to graze the land became the strong and versatile Earthpony, the ones that dreamed of taking to the sky eventually grew wings and became the Pegasi, and the ones that strayed to the magical forests grew magically infused horns and became the Unicorn. Several other ponykind tribes have been found throughout the world of Equis but in the beginning they were all the same earthbound pony. 
 
 Ponykind are usually able to specialize into their own character trait, usually becoming part of their cutiemark, representing an unique destiny or purpose. 
 
-> ## Earthpony Racial Traits:
+> ### Ponykind Racial Traits:
 > * Type: Fey(ponykind)
 > * Ability Scores: +4 To any attribute and -2 to its opposite (Paired as Str/Int, Dex/Wis and Con/Cha)
 > * Medium: Ponies are medium size and gain no bonuses or penalties due to their size.
@@ -39,15 +39,68 @@ While many ponies are content to live quiet lives of productivity, the burning u
 ## Magic
 Due to the magical nature of the world, every creature in the world has some amount of magic inside of them, but only Unicorn and Kirin of the ponykind are able to cast magic using their horns. Magic gifted by gods (such as Paladin or Cleric) or nature (such as Druid or Ranger) are the exception.
 
+
 ---
 
 # Tribes
+## Earthpony
+<img align="right" src="http://i.imgur.com/SrNEraD.png" width="300px" />
+Hearty and fun loving in nature, the most common type of pony in all of Equestria are the Earthponies. Blessed with a natural affinity towards plants and animals, Earthponies make up for their lack of wings and magic horns with their extreme versatility. From world-class bakers to the most daring explorers of the Everfree forest, Earthponies excel at whatever they put their hearts to (no matter what that might be). 
+
+Earthponies are tough and dependable, quick to help, fun to be around and smart as can be. Unable to fly or use magic, Earthponies have thrived in Equestria thanks to their ability to specialize in almost any field. With natural predilection towards being kind and helpful, Earthponies often put the needs of others before their own. Never one to leave a friend in need, Earthponies are companions that can help out in a bind but know when to cut loose and throw a party.
+
+### Physical description
+As varied as these ponies themselves, the physical characteristics of an Earthpony are as varied and unique as they are. From warm and earthen colors to pale and floral colors, Earthponies display the widest variation in coat colors.
+
+### Society
+Earthpony society is the longest held government in all of Equestria. Many of the towns and cities throughout Equestria were settled by Earthponies and their style of democracy with a mayor in charge of the region is the most common. Earthponies generally fill roles in the industrial and agricultural fields.
+
+### Relations
+Earthponies are the most accepting of all the ponies in Equestria and are on good terms with all the other races. As such it is not uncommon to find a few Pegasi or Unicorns living in an Earthpony settlement. For most Earthponies, Unicorns are thought of as Earthponies with a penchant for magic, and Pegasi are simply Earthponies with wings. Earthponies do have a very tumultuous relationship with the unknown though, regarding foreign or unusual creatures with fear and suspicion. Generally liked by all, Earthponies have no real enemies beyond those who directly threaten them.
+
+### Alignment and Religion
+Earthponies, like the rest of ponykind, tend toward the good alignment. Many Earthponies tend to respect tradition and keep order, always trying to make sure promises are kept and laws obeyed, while many others are not afraid to pull a few pranks for the greater good. Good-aligned Earthponies tend to follow the Church of Celestia, while those of Evil alignment devote themselves to the Church of Nightmare Moon.
+
+### Adventurers
+Earthponies are constantly exploring the outer reaches of Equestria. Most Earthpony explorers do it for the love of discovery and the freedom it allows, while many others just do it for fun. Earthponies have a strong connection to the ground beneath them, and often serve as leaders and guides on many expeditions. They are driven by an innate desire to help others, and are willing and able to take up any role the party has need for.
+
+### Names
+Names are commonly either one word or a combination of two and are not necessarily hereditary (GM note: Please don't take the combinations Applejack, Pinkie Pie or Apple Bloom, or I'm going to hurt you.)
+
+**Male names**: Brave, Boulder, Strong, Brawny, Tough<br /> 
+**Female names**: Honey, Sugar, Daisy, Summer, Autumn, Darling<br />
+**Unisex names**: Apple, Pear, Sprinkles, Gravel, Hooves, Hoof, Heart, Diamond, Petal, Bloom<br />
+
+
 ## Pegasus
-<img align="right" src="http://i.imgur.com/Wur7IIu.png" width="230px" />
+<img align="right" src="http://i.imgur.com/Wur7IIu.png" width="300px" />
 
-You were born with wings and were destined to take to the skies. 
+Children of the sky, Pegasi are gifted with the ability of flight. Pegasi relish in their air found freedom, and a large portion of them never even set foot on solid ground. Pegasi are very impulsive and in a constant state of flux, keeping nothing the same save for friends. Because  of this, many see Pegasi as nothing mare than chasers of fancy and ponies prone to changing sides at a moment's notice. In charge of the weather services, Pegasi are the only Ponies that are able to control the weather, building complex factories and cities high in the clouds, out of reach of all the other races. Despite this, Pegasi are loyal companions and kindhearted creatures, traits that are good in any adventurer.
 
-> Alternate Race Traits
+### Physical Description
+Pegasus ponies are of the same approximate size of Earthponies, but of leaner build. All Pegasi have a pair of wings growing out of their backs, from which they get their name. The coats of Pegasus ponies tend to be dark, with brown and gray being the most common colors, and blue and white being the next most conventional. The manes of Pegasi can vary wildly from a simple brown or black to a whole rainbow of colors on a single Pegasus.
+
+### Society
+Most Pegasi live amongst the clouds in large cities built right into the floating masses. Thanks to the Pegasi's ability to walk on fog and vapor, they are able to construct nearly anything on top of clouds. Living miles in the sky, all Pegasi learn to fly at an early age and those that don't are often found taking residence in Earthpony settlements. Pegasi tend to find work in the weather business as a cloud chaser or rainmaker, while a select few have the flying talent to become stunt performers. Those that do are help upon in the highest of esteem, as to become a flying master is the highest honor a Pegasi can attain.
+
+### Relations
+As open as the sky they fly in, Pegasi get along well with nearly every creature they come across. While initially friendly, some Pegasi are very competitive and excitable; traits which all too often lead to conflict with whomever they are currently with. In the past, Pegasi was a warring tribe, fighting to rule the airspace, but that was a long time ago now. Pegasi now have a good relationship with the Gryphons, sharing their ruling of the sky.
+
+### Alignment and Religion
+Pegasi are loyal to their friends and family but are also drifters and wanderers. This leads many Pegasi to become Chaotic Good, those who do the right and kind thing despite what rules there may be. Pegasi favor gods whom encourage their wandering spirits, so many pray to Luna (for Good), or Discord (for Neutral).
+
+### Adventure
+Never able to stay in one place, a Pegasus is always seeking out new adventures. The speed and agility of Pegasi coupled with their ability to fly makes them perfect for scouting and exploration. Many groups welcome these fiercely loyal compatriots, and are glad to have such a stalwart heart by their side. Most Pegasi tend to be rogues or rangers, using their wings to fly in and out of combat with frightening ease.
+
+### Names
+Names are commonly either one word or a combination of two and are not necessarily hereditary (GM note: Please don't take the combinations Fluttershy, Rainbow Dash or Scootaloo, or I'm going to hurt you.)
+
+**Male names**: Cloud, Wind, Shadow, Thunder, Blitz <br /> 
+**Female names**: Rain, Flutter, Rainbow, Flare, Sweetie <br />
+**Unisex names**: Chaser, Tumble, Runner, Charger, Kicker, Dash, Shy<br />
+
+
+> ### Alternate Race Traits
 > * Replace attribute modifiers with: +2 Dexterity, +2 Wisdom, and -2 Strength
 > * Flight: Pegasi have a fly speed of 30 feet with clumsy maneuverability.
 >   * Pegasi cannot fly in medium or heavy armor. Nor is Quadruped bonus in effect while flying.
@@ -56,12 +109,34 @@ You were born with wings and were destined to take to the skies.
 > * These racial traits replace the normal pony attribute modifiers and the Earth-Bound trait.
 
 ## Unicorn
-<img align="right" src="http://i.imgur.com/ZWODyl5.png" width="230px" />
+<img align="right" src="http://i.imgur.com/ZWODyl5.png" width="300px" />
 
-You have a horn in the center of your forehead that holds great magic. 
+The embodiment of all things magic, Unicorns are a race of intelligent and wise creatures. Unicorns value order and beauty, often finding solace in learning or organizing a team. While most Unicorns use their magic well and are helpful to the town they live in, a select few see themselves as a superior race, using their power in attempts to control other ponies.
 
-> * Alternate Race Traits
-> * Replace attribute modifiers with: +2 Intelligence or +2 Charisma, +2 Constitution, and -2 Dexterity
+### Physical Description
+A Unicorn's defining feature is the horn growing from the center of its head. The source of the Unicorn's magic, the horn glows a vibrant shade of the Unicorn's mane when casting a spell. The coat of a Unicorn is generally a cool color such as purple, blue, or white, their manes also following this color scheme. Unicorn clothing often accentuates the horn of the wearer and draws its themes from the stars of a clear night sky, if they choose to wear anything.
+
+### Society
+The society of the Unicorns is one of thought and patience. Most Unicorns are for example researchers, artists or nobles, choosing to use their inborn magic to grace the world with beauty and knowledge. Since they can use items with a finesse that no other pony can achieve, Unicorns are the best at detailed work.
+
+### Relations
+Unicorns are known for keeping to themselves, finding that they work better on their own. Thanks to the alliance created by Twilight's assistant Spike, they have a relatively relation with the Dragon Lord Ember and her horde of dragons. Unicorns find Pegasi to be much to too brash and quick acting for their tastes, and for Gryphons to be even worse offenders. Unicorns respect Earthponies, as they are strong without the help of magic.
+
+### Alignment and Religion
+As most Unicorns have a penchant for order and beauty, they almost always tend to be lawful good. The strict following of laws and tradition suits their personalities well, and they will often hold back their own powers if it means not disobeying the established order. As most other type of pony, Unicorns follow the Churches of Celestia or Luna, but the more arcane unicorns may find solace in the teachings of Starswirl the Bearded.
+
+### Adventurers
+A Unicorns everlasting search for knowledge is the most common reason that such a secluded and introspective creature would ever decide to explore the world. For Unicorns who live among Earthponies, that desire to explore is inherited from their surroundings, and they need no other reason. Due to their inherent magical ability, and weakness of body, Unicorn adventurers are generally wizards or clerics, but many have also used their magic to more physical ends and a Unicorn ranger is not unheard of.
+
+### Names
+Names are commonly either one word or a combination of two and are not necessarily hereditary. (GM note: Please don't take the combinations Twilight Sparkle, Rarity, Starlight Glimmer, Sunset Shimmer or Sweetie Belle, or I'm going to hurt you.)
+
+**Male names**: Peaceful, Charming, Dapper, Night, Blue, Dusk <br /> 
+**Female names**: Twilight, Star, Sun, Moon, Heart, Diamond, Peaceful, Sweetie <br />
+**Unisex names**: Belle, Charmer, Prism, Drops, Song, Masquerade, Sparkle, Light, Glimmer, Shimmer, Twinkle, Glare
+
+> ### Alternate Race Traits
+> * Replace attribute modifiers with: +2 Intelligence or Charisma, +2 Constitution, and -2 Dexterity
 > * Unicorns with Intelligence scores of 11 or greater gain the following spell-like abilities (caster level is equal to character level): 
 >   * [Unseen Servant](http://www.d20pfsrd.com/magic/all-spells/u/unseen-servant/) 2/day 
 >   * [Light](http://www.d20pfsrd.com/magic/all-spells/l/light/) 3/day (must target horn) 
@@ -69,19 +144,29 @@ You have a horn in the center of your forehead that holds great magic.
 > * These racial traits replace the normal pony attribute modifiers and the Earth-Bound trait.
 
 ## Changeling
-Changelings have been the black sheep in the ponykind family for a long time. Under the rule of Queen Chrysalis, they were known as black-skinned bug-like ponies that shapeshifted into a loved pony to feed off the love that particular pony receives. It wasn't until the great King Thorax, with the help of Spike, Twilight Sparkle's assistant baby dragon, who introduced the power of friendship to the hive, that they all reformed into their green-skinned counterparts.
+<img align="right" src="http://i.imgur.com/4frsPOi.png" width="300px" />
+Changelings have been the black sheep in the ponykind family for a long time. Under the rule of Queen Chrysalis, they were known as black-carapace bug-like ponies that shapeshifted into a loved pony to feed off the love that particular pony receives. It wasn't until the great King Thorax, with the help of Twilight Sparkle's assistant Spike, who introduced the power of friendship to the hive, that they all reformed into their more friendly-looking counterparts.
 
-### Alignment
-<img src="http://i.imgur.com/4frsPOi.png" width="300px" />
+### Physical Description
+The black-carapace changelings are very bug like ponies, with fangs and long forked tongues, blue eyes, and holes through their legs. They all seem to have translucent wings and horns like a unicorn, but this is merely a nature of their shape-shifting ability. Just like the three main tribes of there are changelings that can cast magic, those that can fly, and those that do well on the ground. After the changeling reformed into less hideous looking bugs ponies, their new carapace color and eye colors can take a myriad of new colors. The carapace usually taking a green, teal or orange shade, while the eyes take on a more red or blue shade. Their wings take on a more dragon-fly look and their tongues turn into more that of a pony.
 
-A black-skinned changeling is almost always Evil
- 
-<img src="http://i.imgur.com/Tph9bEy.png" width="300px" />
+### Society
+<img align="right" src="http://i.imgur.com/Tph9bEy.png" width="300px" />
+The hive of former queen Chrysalis was based around the gathering of love and friendship for nourishment, which means that societal formation was very limited, every changeling was trained for battle much like the ancient pegasi. Now with their new-found power of sharing and friendship, they have a lot of society and civilization to catch up on. And for the few remaining black-carapace changeling, society is something to be feared and hated.
 
-A green-skinned changeling is almost always Good
+### Relations
+Due to their previous endeavor to drain ponies of love and friendship, you could say that their relationships with neighboring ponykind civilizations are rather on a shaky start. But the benefit of the new look gives your race a new lease on life, so you better go out there and make a good second impression.
+
+### Alignment and Religion
+Changelings were usually quite selfish, but they have a sense of law in their leadership and structure. An evil Changeling will feed off the love and friendship of other ponies around them. It's a lot more effective if the love and friendship is directed at the pony they are currently impersonating. However, a good Changeling has lost their selfishness and will lean towards either good or neutral alignment and will probably opt to follow the teachings of Celestia. A black-carapace changeling is almost always Evil, while a green-carapace changeling is almost always Good, and both can be Neutral. 
 
 ### Adventurers
-Where others see a pony, the truth lurks beneath the flesh. Pony society plays unwitting host to a discreet set of shapeshifters, you among them. You draw small amounts of energy from others by proximity, though perhaps different motivations draw you to adventuring. Though Changelings tend more towards selfish alignments, individuals can seek greater things, despite their origin.
+As for the remaining black-carapace changelings, the only thing you'll be after is the love and friendship to drain from unwitting ponykind. Although this might seem like a fun twist, you will have a bad time in the pony world. There is a very low chance of finding anyone that can trust you, so if you do want to pick this hard and difficult life for yourself, be prepared to never show your real color. The changelings, having been bound by their desire to absorb the love and friendship from ponies around them, is now in search for a new purpose in life. There will be a lot of excitement to start exploring this new friendship idea, and even more to play as diplomats to create new bonds with the very ponykind they have hunted for so long.  
+
+### Names
+**Male names**: Husk, Flex, Stinger <br /> 
+**Female names**: Sylphia, Jitter <br />
+**Unisex names**: Carapace, Larva, Thorax, Pincer, Clack
 
 > Alternate Race Traits
 > * Pick Earthpony, Pegasus or Unicorn race traits as your base, this will remain your stats and abilities despite shape
@@ -90,3 +175,68 @@ Where others see a pony, the truth lurks beneath the flesh. Pony society plays u
 >   * Changing shape is a standard action and functions as per alter self; but the Changeling does not adjust its ability score.
 >   * When a target fails a saving throw against your enchantment or mind-affecting effect, gain a +1 insight bonus to attack rolls, caster level checks, and ability checks for as many rounds as the level of the spell (1 if it is not a spell).
 > * These racial traits replace the Unique Destiny trait.
+
+## Crystal Pony
+<img align="right" src="http://i.imgur.com/bOVmW3D.png" width="450px" title="Spike the Hero" />
+You are tied to and appear to be made of Crystal stones as much as fur and flesh. The history of the Crystal Empire has been a sad one, with the banishment by King Sombra's curse for over a thousand years being the epitome of it all. And since its return has been under the imminent threat of the dark king again. But thanks to the help of the six bearers of harmony and Spike the Hero who restored the Crystal Heart to its rightful place, the Crystal ponies managed to fight back King Sombra and his dark magic, using their power of hope. Due to this thousand year disappearance, a lot have changed in the world around you, and it's time for the Crystal ponies to explore what, to them, is the future. Due to the ascension of the Crystal Princess Cadence, they too were at a loss of a ruler, which right now is being managed by her husband Shining Armor and his Unicorn assistant Sunburst while the new crystal princess Flurry Heart grows up.
+
+### Physical Description
+The first thing you notice of a Crystal Pony is the curious coat that shimmer like a crystal, but in any other aspect, they appear to look like any other Earthpony.
+
+### Society
+<img align="right" src="http://i.imgur.com/doZVt7y.png" width="450px" title="Tiny ewes" />
+Due to the thousand years of loss of time, the society of the Crystal ponies can be seen as rather old fashioned. Their idea of a fun time is holding jousting competitions, sweets made of crystal berries, a strange instrument called a crystal flugelhorn that everyone likes to play and a petting zoo with tiny Ewes.
+
+### Relations
+The three main ponykind tribes are very close friends with the Crystal Empire, and while they have not existed for a thousand years, ponykind allies often extend to the Crystal Ponies, especially those friendly with Earthponies.
+
+### Alignment and Religion
+Crystal ponies are usually very goodhearted to a fault, often naively believing the best in everyone, but if their friends are threatened they can be a force to be reckoned with. Most Crystal ponies put their faith in the former Crystal Princess Cadence, or Celestia.
+
+### Adventurers
+While it's unusual for Crystal ponies to wish to leave the Crystal Empire, they most certainly are able to. Their ability to inspire hope make them excellent bards and their practice with jousting probably gives them an edge with a lance.
+
+### Names
+**Male names**: <br /> 
+**Female names**: <br />
+**Unisex names**: 
+
+
+is protected by the power of hope that charges Old stories tell of a kingdom of your kind, which was once a source of hope and radiance.
+Your kingdom came to be before the Queen and her empire took hold in the world. The Kingdom of Crystals stood as a gleaming jewel scant miles north from where Blevik would later be founded. Very progressive for its time, it welcomed ponies of many tribes within its solid walls. Also advanced were its laws, which were comprehensive and, in the eyes of its people, just. Ponies were judged by their accomplishment and strength of character, as opposed to their tribe.
+It is said that the crystalline pelt that characterizes the modern day Crystal pony was once a rare marker of crystal kingdom royalty, only shared with the populace with great sorcery and holiday ritual. When the kingdom collapsed, undone by war with less cooperative neighbors and internal strife from those who sought greater power, the trait vanished entirely for over a hundred years. Most scholars agree that to be born with the Crystal-like fur coat is a sign of destiny, as sure as any mark, towards greatness and overwhelming purpose. Their kingdom may be gone, but the radiance of their hearts lives on through their descendants to cast light in the darkest of places.
+
+> ### Alternate Race Traits
+> * Crystalline: +2 racial bonus to Armor Class vs. rays. 
+>   * Once per day, a Crystal Pony can deflect a single ray attack targeted at them as if they were using the Deflect Arrows feat without the free hand requirement.
+> * Eternal Hope: Gain +2 racial bonus on saving throws against fear and despair effects. 
+>   * Also, once per day, after a natural roll of 1 on a d20 roll, may re-roll and use the second result. Gain earth subtype.
+> * These racial traits replace the Unique Destiny trait.
+
+## Zebra
+When ponykind was young, one tribe did not specialize, and chose instead to worship the whole of nature. They took a holistic approach to other mysteries of life, and it reflects in their society. Being hermits, many live alone or in small villages. They study the traditional ways of their parents, exploring their place in the universe at large while seeking better ways to pass on. They find the slavish devotion of other ponykind to their singular destinies to be a childish limitation. The frantic rush that ponies indulge is distracting, even bothersome. Most zebra prefer to consider a problem first, and approach with planning and care. Though reverent of their predecessors’ traditions, every zebra is unique.
+The cutiemark manifests much differently for zebra than other ponykind. It changes shape and color as the zebra gains, or loses, understanding of herself. It is often a pattern, rather than a clear image, and its meaning is only evident to the zebra that bears its. Other zebras can examine such a mark and with DC 25 spellcraft check, gain a +4 circumstance bonus to Sense Motive checks against that zebra until the mark changes. If a zebra has deciphered a mark before, doing so again allows the zebra to recognize the mark, and its bearer, even if the target zebra is disguised or the mark has changed since the last viewing. While one could glean hints as to any ponykind’s nature by their mark, the intricate nature of a zebra’s pattern is much more detailed for those who know how to read it.
+Rather than the solid colors or dappled freckles of other ponykind, solid stripes cover zebra forms. Though black and white are most common, some zebra take on the wild and bright shades more commonly seen in other ponykind.
+
+> ### Alternate Race Traits
+> * Attribute modifiers become: +2 Intelligence and +2 Wisdom
+> * +4 racial bonus to Linguistics and gain an additional language per rank in linguistics.
+> * Their practice with often dangerous, if effective, traditional remedies means zebras cannot accidentally poison themselves when applying poison to a blade.
+> * This replaces Earth-Bound.
+
+## Kirin
+A race of ponies from the distant land of the mystical east, Neighpon, whose blood became mixed with that of the dragons of their home and over time developed them into who they are now. A somewhat mysterious race, soft spoken and with powers over one of the four elements fire, water, earth, and air though a race few gain dragon’s seemingly ancient lifespan. They have even grown to have much in common not only with dragons given the more scaly coats and Draconic features but that with elemental as well. With the more vibrant reds, yellows, and oranges of fire Kirin or that of the softer, deeper blues and sea greens of water Kirin. There are the darker and richer greens and earthen browns of earth Kirin with the wind swept lighter colors of air Kirin. They all have slight personality differences but all share the stubbornness and pride of dragons, often seeming to stand above those not of their race. Yet others prefer learning magic that taps into the world around them, that of the elements, and the roles of scholars and warriors.
+
+> ### Alternate Racial Traits
+> * Type: Gains the dragon subtype
+> * Scaly Coat: Members of this race gain a +1 natural armor bonus to their Armor Class.
+> * In the Blood: Kirin share a bond with one of four elements and gain the corresponding +5 resistance to either Fire (fire), Water (cold), Earth (acid), or Air (electricity) yet also gain a corresponding elemental venerability (Fire to cold, Water to electricity, Air to acid, Earth to fire)
+> * Heritage Gifts: 
+>   * Based on their element, Kirin gain fast healing 2 for 1 round anytime they take damage from their element’s corresponding energy type. 
+>   * Members of this race can heal up to 2 hit points per level per day with this ability, after which it ceases to function.
+>   * Also, once per day as a swift action a Kirin can call on the power lurking within them to shroud its forelegs in the energy type that corresponds to their element. Unarmed strikes with its hooves (or attacks with weapons held in their hooves ([Striking Horseshoes](Special-Equipment#striking-horseshoes)) or mouth) deal +1d6 points of damage of the appropriate energy type. This lasts for 1 round per character level. The creature may end the effects of its elemental assault early as a free action.
+> * These replace Earth-Bound and the Unique Destiny trait.
+
+> Alternate Racial Abilities
+> * Draconic Spark: Members of this race gain a +2 bonus on Diplomacy checks when interacting with dragons and saving throws against death effects. They can use lesser age resistance once per day as a spell-like ability.
+> * This replaces the ability Heritage Gifts
