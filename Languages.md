@@ -8,16 +8,21 @@
 | Deerian | Deer | This is the language of the deer |
 | Druidic | Druids | The secret language of druids |
 
-# Lesser languages
+# Elemental languages
 | Language | Origin | Speakers |
 | --- | --- | --- |
-| Chaos | Chaos realm | The language of the realm formerly inhabited by Discord |
-| Erebus | Shadow realm | The language of shadow creatures |
 | Aquan | Sea | The language of creatures inhabiting the seas |
 | Terran | Earth | The language of creatures bound to the earth |
+| Natura | Forest | The language of creatures bound to the forests |
 | Ignan | Fire | The language of creatures of fire |
 | Auran | Sky | The language of creatures inhabiting the sky |
 | Ourea | Mountain | The language of creatures inhabiting the mountains |
-| Astral | Magic | The language of creatures inhabiting the magical realm |
-| Nyx | Night | The language of creatures of the night |
-| Thanatos | Death | The language of (un)dead creatures |
+
+# Realm Languages
+| Language | Origin | Speakers |
+| --- | --- | --- |
+| Astral | Magic realm | The language of creatures inhabiting the magical realm |
+| Nyx | Dream realm | The language of creatures inhabiting the dream realm|
+| Thanatos | Death realm | The language of (un)dead creatures |
+| Chaos | Chaos realm | The language of the realm formerly inhabited by Discord |
+| Erebus | Shadow realm | The language of creatures inhabiting the shadow realm |
