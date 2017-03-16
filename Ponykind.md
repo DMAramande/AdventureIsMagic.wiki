@@ -291,6 +291,7 @@ Zebra appear to only have a single name. I used a name generator, and made them 
 > * +4 racial bonus to Linguistics and gain an additional language per rank in linguistics.
 > * Natural Magic: Zebras gain a +2 racial bonus to Craft (Alchemy), and Knowledge (Nature). Additionally, they may treat these skills as class skills.
 > * Their practice with often dangerous, if effective, traditional remedies means zebras cannot accidentally poison themselves when applying poison to a blade.
+> * Languages: Zebra begin play speaking Equestrian and Zebrican. Zebras with high intelligence scores may choose any bonus language but secret languages, like Druidic.
 > * This replaces Earth-Bound.
 
 ## Kirin

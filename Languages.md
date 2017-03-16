@@ -3,6 +3,7 @@
 | Language | Origin | Speakers |
 | --- | --- | --- |
 | Equestrian | Equestria | All inhabitants of Equestria speak this language, it's considered the common speech for most of the known world. |
+| Zebrican | Zebrica | The language of the region of Zebrica |
 | Kirinese | Neighpon | All Kirin speak this language |
 | Goatish | Goats | This is the language of the Goats |
 | Deerish | Deer | This is the language of the Deer |
