@@ -12,7 +12,9 @@
   * A two handed weapon can be wielded in the mouth for a -2 penalty to Attack rolls
 * Touch attacks can be made with horn. There is no mechanical benefit to this and it resolves exactly the same as a humanoid touch with a finger.
 * Unarmed attacks from ponies can come in the form of teeth, slams, or front hooves. They do normal damage for an unarmed adventurer of medium size and are resolved entirely as unarmed, not natural, attacks.
-* Somatic components are handled with hoof and horn.
+* Somatic components are handled with the Horned racial trait. 
+  * For Religious magic (cleric, paladin, oracle) a focus such as a holy pendant of your god can perform the Somatic part for you.
+  * For Natural magic (druid, hunter, witch) a focus such as a self-made amulet of natural origin can perform the Somatic part for you.
 
 # Cutiemark
 
