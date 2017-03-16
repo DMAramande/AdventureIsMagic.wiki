@@ -53,6 +53,7 @@ Earthponies are tough and dependable, quick to help, fun to be around and smart 
 As varied as these ponies themselves, the physical characteristics of an Earthpony are as varied and unique as they are. From warm and earthen colors to pale and floral colors, Earthponies display the widest variation in coat colors.
 
 ### Society
+<img align="right" src="http://vignette4.wikia.nocookie.net/mlp/images/d/d4/Golden_Delicious_ID_S3E08.png/revision/latest/scale-to-width-down/349?cb=20140712194015" width="300px" />
 Earthpony society is the longest held government in all of Equestria. Many of the towns and cities throughout Equestria were settled by Earthponies and their style of democracy with a mayor in charge of the region is the most common. Earthponies generally fill roles in the industrial and agricultural fields.
 
 ### Relations
@@ -81,6 +82,7 @@ Children of the sky, Pegasi are gifted with the ability of flight. Pegasi relish
 Pegasus ponies are of the same approximate size of Earthponies, but of leaner build. All Pegasi have a pair of wings growing out of their backs, from which they get their name. The coats of Pegasus ponies tend to be dark, with brown and gray being the most common colors, and blue and white being the next most conventional. The manes of Pegasi can vary wildly from a simple brown or black to a whole rainbow of colors on a single Pegasus.
 
 ### Society
+<img align="right" src="http://vignette1.wikia.nocookie.net/mlp/images/5/5b/Flitter_standing_CROPPED.png/revision/latest/scale-to-width-down/429?cb=20130528124239" width="300px" />
 Most Pegasi live amongst the clouds in large cities built right into the floating masses. Thanks to the Pegasi's ability to walk on fog and vapor, they are able to construct nearly anything on top of clouds. Living miles in the sky, all Pegasi learn to fly at an early age and those that don't are often found taking residence in Earthpony settlements. Pegasi tend to find work in the weather business as a cloud chaser or rainmaker, while a select few have the flying talent to become stunt performers. Those that do are help upon in the highest of esteem, as to become a flying master is the highest honor a Pegasi can attain.
 
 ### Relations
@@ -117,6 +119,7 @@ The embodiment of all things magic, Unicorns are a race of intelligent and wise 
 A Unicorn's defining feature is the horn growing from the center of its head. The source of the Unicorn's magic, the horn glows a vibrant shade of the Unicorn's mane when casting a spell. The coat of a Unicorn is generally a cool color such as purple, blue, or white, their manes also following this color scheme. Unicorn clothing often accentuates the horn of the wearer and draws its themes from the stars of a clear night sky, if they choose to wear anything.
 
 ### Society
+<img align="right" src="http://vignette3.wikia.nocookie.net/mlp/images/9/9b/Fancy_Pants_ID_S5E10.png/revision/latest/scale-to-width-down/353?cb=20160326011020" width="300px" />
 The society of the Unicorns is one of thought and patience. Most Unicorns are for example researchers, artists or nobles, choosing to use their inborn magic to grace the world with beauty and knowledge. Since they can use items with a finesse that no other pony can achieve, Unicorns are the best at detailed work.
 
 ### Relations
