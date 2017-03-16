@@ -181,11 +181,11 @@ Names are commonly one word.  Other ideas: [Insect Names](http://www.fantasyname
 > * Pick between racial traits Earth-Bound, Flight or Horned
 > * Gain Shapeshifter subtype
 > * Change Shape, Lesser: You remember a specific ponylike creature that you can take. You gain a +10 racial bonus on Disguise checks to appear as that pony.
->   * Once per day, a changeling can assume the appearance of the remembered pony shape and functions as per alter self for four hours; but the Changeling does not adjust its ability score.
+>   * Once per day, a changeling can assume the appearance of a remembered pony shape and functions as per alter self for four hours; but the Changeling does not adjust its ability score.
 >   * When a target fails a saving throw against your enchantment or mind-affecting effect, gain a +1 insight bonus to attack rolls, caster level checks, and ability checks for as many rounds as the level of the spell (1 if it is not a spell).
 > * Changeling magic:
->   * Consume Love: Every three hours, a changeling can cast [Consume Love](Spells#consume-love) to increase the duration of it's current transformation.
->   * Spread Love: Every three hours, a changeling can cast [Spread Love](Spells#spread-love) to increase the duration of it's current transformation.
+>   * Consume Love: Every three hours, a changeling can cast [Consume Love](Spells#consume-love) to increase the duration of it's transformation magic.
+>   * Spread Love: Every three hours, a changeling can cast [Spread Love](Spells#spread-love) to increase the duration of it's transformation magic.
 > * These racial traits replace the Unique Destiny trait.
 
 ## Crystal Pony
@@ -219,7 +219,8 @@ Other ideas: [Jewlery Names](http://www.fantasynamegenerators.com/jewelry-names.
 > * Crystalline: +2 racial bonus to Armor Class vs. rays. 
 >   * Once per day, a Crystal Pony can deflect a single ray attack targeted at them as if they were using the Deflect Arrows feat without the free hand requirement.
 > * Eternal Hope: Gain +2 racial bonus on saving throws against fear and despair effects. 
->   * Also, once per day, after a natural roll of 1 on a d20 roll, may re-roll and use the second result. Gain earth subtype.
+>   * Also, once per day, after a natural roll of 1 on a d20 roll, may re-roll and use the second result. 
+> * Gain earth subtype.
 > * These racial traits replace the Unique Destiny trait.
 
 ## Bat Ponies
