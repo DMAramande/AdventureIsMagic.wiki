@@ -1,14 +1,18 @@
 
-# Major languages
+# Major race languages
 | Language | Origin | Speakers |
 | --- | --- | --- |
 | Equestrian | Equestria | All inhabitants of Equestria speak this language, it's considered the common speech for most of the known world. |
 | Kirinese | Neighpon | All Kirin speak this language |
-| Goatish | Goats | This is the language of the goats |
-| Deerian | Deer | This is the language of the deer |
+| Goatish | Goats | This is the language of the Goats |
+| Deerish | Deer | This is the language of the Deer |
+| Buffaloic | Buffalo | This is the language of the Buffalo |
+| Minotauric | Minotaur | This is the language of the Minotaur |
+| Gryphonic | Gryphons | This is the language of the Gryphons |
+| Draconic | Dragons | This is the language of the Dragons |
 | Druidic | Druids | The secret language of druids |
 
-# Elemental languages
+# Regional Creature languages
 | Language | Origin | Speakers |
 | --- | --- | --- |
 | Aquan | Sea | The language of creatures inhabiting the seas |
@@ -16,7 +20,7 @@
 | Natura | Forest | The language of creatures bound to the forests |
 | Ignan | Fire | The language of creatures of fire |
 | Auran | Sky | The language of creatures inhabiting the sky |
-| Ourea | Mountain | The language of creatures inhabiting the mountains |
+| Ourean | Mountain | The language of creatures inhabiting the mountains |
 
 # Realm Languages
 | Language | Origin | Speakers |
