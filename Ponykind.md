@@ -1,6 +1,6 @@
 # Ponykind
 <img align="right" src="http://i.imgur.com/ZUxtkUp.png" width="450px" />
-For as far back as we have history, all of ponykind started out as earthbound ponies. But as their interest split off into different areas of the land, the ones who stayed behind to graze the land became the strong and versatile Earthpony, the ones that dreamed of taking to the sky eventually grew wings and became the Pegasi, and the ones that strayed to the magical forests grew magically infused horns and became the Unicorn. Several other ponykind tribes have been found throughout the world of Equis but in the beginning they were all the same earthbound pony. 
+For as far back as we have history, all of ponykind started out as earthbound ponies. But as their interest split off into different areas of the land, the ones who stayed behind to graze the land became the strong and versatile Earthpony, the ones that dreamed of taking to the sky eventually grew wings and became the Pegasi, and the ones that strayed to the magical forests grew magically infused horns and became the Unicorn. Several other ponykind tribes have been found throughout the world of Equis
 
 Ponykind are usually able to specialize into their own character trait, usually becoming part of their cutiemark, representing an unique destiny or purpose. 
 
@@ -11,7 +11,7 @@ Ponykind are usually able to specialize into their own character trait, usually 
 > * Fast Speed: Ponies have a base speed of 40 feet, and a bipedal speed of 20 feet.
 > * Low-Light Vision: Ponies see twice as far as humans in conditions of dim light.
 > * Earth-Bound: Ponies gain a +2 racial bonus on saving throws against poison, spells, and spell-like abilities, as well as Endurance as a bonus feat at 1st level.
-> * Unique Destiny: Ponies select one extra feat at 1st level.
+> * Unique Destiny: Ponies select one extra feat at 1st level. If you can find, create, or imagine a cutiemark that has some connection with a trait and either your name or coat/mane color, you get that as a bonus trait.
 > * Fingerless: See fingerless rules.
 > * Quadruped: Due to being four-legged, ponykind receive +4 racial bonus to their Combat Maneuver Defense against trip attacks and +50% carrying capacity.
 > * Languages: Ponies begin play speaking Common. Ponies with high intelligence scores may choose any bonus language but secret languages, like Druidic.
@@ -65,7 +65,7 @@ Earthponies, like the rest of ponykind, tend toward the good alignment. Many Ear
 Earthponies are constantly exploring the outer reaches of Equestria. Most Earthpony explorers do it for the love of discovery and the freedom it allows, while many others just do it for fun. Earthponies have a strong connection to the ground beneath them, and often serve as leaders and guides on many expeditions. They are driven by an innate desire to help others, and are willing and able to take up any role the party has need for.
 
 ### Names
-Names are commonly either one word or a combination of two and are not necessarily hereditary (GM note: Please don't take the combinations Applejack, Pinkie Pie or Apple Bloom, or I'm going to hurt you.)
+Names are commonly either one word or a combination of two and are not necessarily hereditary (GM note: Please don't take the combinations Applejack, Pinkie Pie or Apple Bloom, or I'm going to hurt you.) Other ideas: [My Little Pony Names](http://www.fantasynamegenerators.com/my-little-pony-names.php)
 
 **Male names**: Brave, Boulder, Strong, Brawny, Tough<br /> 
 **Female names**: Honey, Sugar, Daisy, Summer, Autumn, Darling<br />
@@ -93,7 +93,7 @@ Pegasi are loyal to their friends and family but are also drifters and wanderers
 Never able to stay in one place, a Pegasus is always seeking out new adventures. The speed and agility of Pegasi coupled with their ability to fly makes them perfect for scouting and exploration. Many groups welcome these fiercely loyal compatriots, and are glad to have such a stalwart heart by their side. Most Pegasi tend to be rogues or rangers, using their wings to fly in and out of combat with frightening ease.
 
 ### Names
-Names are commonly either one word or a combination of two and are not necessarily hereditary (GM note: Please don't take the combinations Fluttershy, Rainbow Dash or Scootaloo, or I'm going to hurt you.)
+Names are commonly either one word or a combination of two and are not necessarily hereditary (GM note: Please don't take the combinations Fluttershy, Rainbow Dash or Scootaloo, or I'm going to hurt you.) Other Ideas: [Natural Disaster Names](http://www.fantasynamegenerators.com/natural-disaster-names.php), [My Little Pony Names](http://www.fantasynamegenerators.com/my-little-pony-names.php)
 
 **Male names**: Cloud, Wind, Shadow, Thunder, Blitz <br /> 
 **Female names**: Rain, Flutter, Rainbow, Flare, Sweetie <br />
@@ -129,7 +129,7 @@ As most Unicorns have a penchant for order and beauty, they almost always tend t
 A Unicorns everlasting search for knowledge is the most common reason that such a secluded and introspective creature would ever decide to explore the world. For Unicorns who live among Earthponies, that desire to explore is inherited from their surroundings, and they need no other reason. Due to their inherent magical ability, and weakness of body, Unicorn adventurers are generally wizards or clerics, but many have also used their magic to more physical ends and a Unicorn ranger is not unheard of.
 
 ### Names
-Names are commonly either one word or a combination of two and are not necessarily hereditary. (GM note: Please don't take the combinations Twilight Sparkle, Rarity, Starlight Glimmer, Sunset Shimmer or Sweetie Belle, or I'm going to hurt you.)
+Names are commonly either one word or a combination of two and are not necessarily hereditary. (GM note: Please don't take the combinations Twilight Sparkle, Rarity, Starlight Glimmer, Sunset Shimmer or Sweetie Belle, or I'm going to hurt you.) Other ideas: [Unicorn Names](http://www.fantasynamegenerators.com/unicorn-names.php), [My Little Pony Names](http://www.fantasynamegenerators.com/my-little-pony-names.php)
 
 **Male names**: Peaceful, Charming, Dapper, Night, Blue, Dusk <br /> 
 **Female names**: Twilight, Star, Sun, Moon, Heart, Diamond, Peaceful, Sweetie <br />
@@ -164,6 +164,8 @@ Changelings were usually quite selfish, but they have a sense of law in their le
 As for the remaining black-carapace changelings, the only thing you'll be after is the love and friendship to drain from unwitting ponykind. Although this might seem like a fun twist, you will have a bad time in the pony world. There is a very low chance of finding anyone that can trust you, so if you do want to pick this hard and difficult life for yourself, be prepared to never show your real color. The changelings, having been bound by their desire to absorb the love and friendship from ponies around them, is now in search for a new purpose in life. There will be a lot of excitement to start exploring this new friendship idea, and even more to play as diplomats to create new bonds with the very ponykind they have hunted for so long.  
 
 ### Names
+Names are commonly one word.  Other ideas: [Insect Names](http://www.fantasynamegenerators.com/insect-names.php), [Pet-insect Names](http://www.fantasynamegenerators.com/pet-insect-names.php), [Shapeshifter](http://www.fantasynamegenerators.com/shapeshifter-names.php)
+
 **Male names**: Husk, Flex, Stinger <br /> 
 **Female names**: Sylphia, Jitter <br />
 **Unisex names**: Carapace, Larva, Thorax, Pincer, Clack
@@ -197,14 +199,11 @@ Crystal ponies are usually very goodhearted to a fault, often naively believing 
 While it's unusual for Crystal ponies to wish to leave the Crystal Empire, they most certainly are able to. Their ability to inspire hope make them excellent bards and their practice with jousting probably gives them an edge with a lance.
 
 ### Names
-**Male names**: <br /> 
-**Female names**: <br />
-**Unisex names**: 
+Other ideas: [Jewlery Names](http://www.fantasynamegenerators.com/jewelry-names.php), [Gem/Mineral Names](http://www.fantasynamegenerators.com/gem-mineral-names.php)
 
-
-is protected by the power of hope that charges Old stories tell of a kingdom of your kind, which was once a source of hope and radiance.
-Your kingdom came to be before the Queen and her empire took hold in the world. The Kingdom of Crystals stood as a gleaming jewel scant miles north from where Blevik would later be founded. Very progressive for its time, it welcomed ponies of many tribes within its solid walls. Also advanced were its laws, which were comprehensive and, in the eyes of its people, just. Ponies were judged by their accomplishment and strength of character, as opposed to their tribe.
-It is said that the crystalline pelt that characterizes the modern day Crystal pony was once a rare marker of crystal kingdom royalty, only shared with the populace with great sorcery and holiday ritual. When the kingdom collapsed, undone by war with less cooperative neighbors and internal strife from those who sought greater power, the trait vanished entirely for over a hundred years. Most scholars agree that to be born with the Crystal-like fur coat is a sign of destiny, as sure as any mark, towards greatness and overwhelming purpose. Their kingdom may be gone, but the radiance of their hearts lives on through their descendants to cast light in the darkest of places.
+**Male names**: Bright, Crystal, Ivory, Knight, Glass, Zircon, Frosty<br /> 
+**Female names**: Amber, Amethyst, Jade, Sapphire, Golden, Rose<br />
+**Unisex names**: Glitter, Luster, Sugar
 
 > ### Alternate Race Traits
 > * Crystalline: +2 racial bonus to Armor Class vs. rays. 
@@ -214,29 +213,74 @@ It is said that the crystalline pelt that characterizes the modern day Crystal p
 > * These racial traits replace the Unique Destiny trait.
 
 ## Zebra
-When ponykind was young, one tribe did not specialize, and chose instead to worship the whole of nature. They took a holistic approach to other mysteries of life, and it reflects in their society. Being hermits, many live alone or in small villages. They study the traditional ways of their parents, exploring their place in the universe at large while seeking better ways to pass on. They find the slavish devotion of other ponykind to their singular destinies to be a childish limitation. The frantic rush that ponies indulge is distracting, even bothersome. Most zebra prefer to consider a problem first, and approach with planning and care. Though reverent of their predecessors’ traditions, every zebra is unique.
-The cutiemark manifests much differently for zebra than other ponykind. It changes shape and color as the zebra gains, or loses, understanding of herself. It is often a pattern, rather than a clear image, and its meaning is only evident to the zebra that bears its. Other zebras can examine such a mark and with DC 25 spellcraft check, gain a +4 circumstance bonus to Sense Motive checks against that zebra until the mark changes. If a zebra has deciphered a mark before, doing so again allows the zebra to recognize the mark, and its bearer, even if the target zebra is disguised or the mark has changed since the last viewing. While one could glean hints as to any ponykind’s nature by their mark, the intricate nature of a zebra’s pattern is much more detailed for those who know how to read it.
-Rather than the solid colors or dappled freckles of other ponykind, solid stripes cover zebra forms. Though black and white are most common, some zebra take on the wild and bright shades more commonly seen in other ponykind.
+Originally from Zebrica, also known as Numbani, the Zebras have led a hard and nomadic life. Starting out as one of the many races of the running lands, they were a very young race compared to all the others. Due to their pride and arrogance, they came to clash with the Lions who had been trying to keep order among them, eventually coming to a coup d'etat. When this failed they were ejected from the running lands and had to move throughout the five areas of Zebrica, having to survive the blistering heat of the death road. They lost many along the way, but finally reached the mystical race of the Sphinx in the valley of rivers who took them in for a while. From the Sphinx they adopted the cultural habits and early understanding of magic. An understanding that was eventually broadened by the great spiders Anansi, of the forest of webs, which they reached after enduring the hardships of the ashen planes. But after many generations of time together, the ancient Anansi in their great wisdom knew the destiny of the Zebras lay elsewhere, and reluctantly bade their new friends to return to the lands of their birth once more. 
+
+Their welcome back in their homeland was less than happy. Not only did the creatures of the savannah remember their treachery, they were also suffering from a severe drought. The Lion king eventually decreed that if they could solve the problem of the drought, they would be allowed back, otherwise they would be cast out into the death road once more. Thanks to the lodestones they got from the Ashen Planes, they located a source of water in the mother mountains, Zacas the Clever were able to convince the Lion king to let them pass into the holy mountains, and eventually managing to allow the mother mountain to release her flow of water again. This story is well known as the Ledgend of Zacas the Clever.
+
+Most Zebra still spend their days in the running lands of Zebrica, but there are nomads who have wandered up to the Equestrian lands, most taking residence in the magical forests. 
+
+### Physical Description
+Zebras are known for their stiff manes and unique black and white striping. These stripes come in a multitude of patterns, each one singularly unique to every Zebra. No two Zebras have exactly the same stripes, with perhaps the exception of twins. But even then there are other markings and characteristics that define them as individuals. And while Zebra don't exactly have a cutiemark, they do have something called a glyphmark. It's a tribal pattern or design emblazoned on their flanks, and like their stripes, no two glyphmarks are alike. But where a pony's cutiemark will appear throughout their youth via magic, a Zebra earns their glyphmark through a coming of age ceremony. Their glyphmark is divined in dreams and then through the use of zebra herbal mixtures the mark is permanently applied to their flanks. It's a tradition that have persisted throughout many centuries, even for those zebras without ties to their homeland. 
+
+### Society
+Ever since the Zebras return to the running lands, they have been led by a single king, the first one being Zacas the Clever, as before that they were led by a council. And with King Zacas in charge as the assistant to the Lion king, together they started building their civilization. Sadly, due to the attempted cooperation to fight the dragon Bahamut in the year 734 ce, their civilization was burned to the ground, and had to start rebuilding it once more, now with some help from the Equestrians. 
+
+### Relations
+From their time wandering the landscape of Zebrica, they made friends with the strange spider creatures known as Anansi. And although they are rare to see in Equestria, and often treated as dangerous outsiders should they wander into a town of ponies, the more learned ponies, especially unicorns, know that they are friendly and treat them with respect.
+
+### Alignment and Religion
+Most Zebras are very enigmatic, and love to either speak in riddles, rhyme or both. (although this is definitely not required if you choose to play as one). This makes their general alignment rather chaotic neutral. As for religion, they don't often have much of a connection to the Equestrian deities and instead put their trust in Gaia and the nature around them. But if they do pick an Equestrian church, it usually ends up being that of Starswirl or Luna. 
+
+### Adventurers
+Zebras make excellent alchemists and druids due to their close connection to nature. And their humility and empathy makes for a great friend for any adventurer.
+
+### Names
+I used a name generator, and made them have Z-prefixes. Because there have only been one zebra in the show, and she was named Zecora. Feel free to make your names without Z. Other ideas: http://www.fantasynamegenerators.com/ndebele-names.php 
+
+**Male names**: Zifiso, Zusa, Zandla<br /> 
+**Female names**: Zelisani, Zethando, Zelina, Zelani<br />
+**Unisex names**: Zanana, Zenga
 
 > ### Alternate Race Traits
-> * Attribute modifiers become: +2 Intelligence and +2 Wisdom
+> * Attribute modifiers become: +2 Dexterity, +2 Wisdom and -2 Strength
 > * +4 racial bonus to Linguistics and gain an additional language per rank in linguistics.
 > * Their practice with often dangerous, if effective, traditional remedies means zebras cannot accidentally poison themselves when applying poison to a blade.
 > * This replaces Earth-Bound.
 
 ## Kirin
-A race of ponies from the distant land of the mystical east, Neighpon, whose blood became mixed with that of the dragons of their home and over time developed them into who they are now. A somewhat mysterious race, soft spoken and with powers over one of the four elements fire, water, earth, and air though a race few gain dragon’s seemingly ancient lifespan. They have even grown to have much in common not only with dragons given the more scaly coats and Draconic features but that with elemental as well. With the more vibrant reds, yellows, and oranges of fire Kirin or that of the softer, deeper blues and sea greens of water Kirin. There are the darker and richer greens and earthen browns of earth Kirin with the wind swept lighter colors of air Kirin. They all have slight personality differences but all share the stubbornness and pride of dragons, often seeming to stand above those not of their race. Yet others prefer learning magic that taps into the world around them, that of the elements, and the roles of scholars and warriors.
+<img align="right" src="http://i.imgur.com/2JEB0zR.png" width="300px"/>
+A race of ponies from the distant land of the mystical east, Neighpon, whose blood became mixed with that of the dragons of their home and over time developed them into who they are now. A somewhat mysterious race, soft spoken and with powers over one of the four elements fire, water, earth, and air though a race few gain dragon’s seemingly ancient lifespan. They all have slight personality differences but all share the stubbornness and pride of dragons, often seeming to stand above those not of their race. Yet others prefer learning magic that taps into the world around them, that of the elements, and the roles of scholars and warriors.
+
+### Physical Description
+Kirin are either born with two antlers or a centered horn, both variations work a lot like the Unicorn horn. They have long tails which end in a tuft of fur in the same color as its mane. It's coat is partially scaled like that of a dragon, and colored by the element they are bound to. The more vibrant reds, yellows, and oranges of fire Kirin or that of the softer, deeper blues and sea greens of water Kirin. There are the darker and richer greens and earthen browns of earth Kirin with the wind swept lighter colors of air Kirin.
+
+### Society
+The Kirin have split their land of Neighpon into four Kirin Kingdoms ruled by the elemental council, each nation with their own culture and society. The council is made up of elders, each one representing an element, Wood, Fire, Earth, Metal and Water. When an elder is appointed to the council, they abandon their previous name and take up the name of their element.
+
+### Relations
+In the year 412 ce, the first ambassador, a descendant of the elemental council, traveled by boat to Equestria and made great allies to the ponies. Almost all Kirin in Equestria are descendants of those Kirin that boarded that boat, since the travel is so treacherous, it is rarely made for anything but the most important transports.
+
+### Alignment and Religion
+Kirin are considered very goodhearted, and usually demand retribution from evildoers, but some enjoy a mischievous, harmless, prank every so often. The Kirins don't particularly put their faith in a god, and instead opting to meditate and reading or chanting scriptures. The Kirin that have become more accustomed to the society of Equestria may enjoy following the churches of Celestia, Luna and Cadance.
+
+### Adventurers
+The powerful elemental magic of the Kirin make them excellent sorcerers and their natural curiosity drives them to explore and figure out puzzles. You will most likely be born as a descendant of the ambassadors and live in Equestria, never having seen your ancestral homeland, and may want to find a way to get back there.
+
+### Names
+Names are commonly combination of two words, one first name for gender and one unisex last name and are more likely hereditary. Other ideas: http://www.fantasynamegenerators.com/japanese_names.php
+
+**Male names**: Shosuke, Kenji, Terao, Kuma<br /> 
+**Female names**: Sakura, Kiyumi, Satoko, Saika<br />
+**Unisex names**: Fujita, Nakai, Nagata
+
 
 > ### Alternate Racial Traits
 > * Type: Gains the dragon subtype
+> * Attribute modifiers become: +2 Wisdom, +2 Charisma and -2 Strength
 > * Scaly Coat: Members of this race gain a +1 natural armor bonus to their Armor Class.
-> * In the Blood: Kirin share a bond with one of four elements and gain the corresponding +5 resistance to either Fire (fire), Water (cold), Earth (acid), or Air (electricity) yet also gain a corresponding elemental venerability (Fire to cold, Water to electricity, Air to acid, Earth to fire)
+> * In the Blood: Kirin share a bond with one of four elements and gain the corresponding +5 resistance to either Fire (fire), Water (cold), Earth (acid), or Air (electricity) but also gain a corresponding elemental -5 vulnerability (Fire to cold, Water to electricity, Air to acid, Earth to fire)
 > * Heritage Gifts: 
 >   * Based on their element, Kirin gain fast healing 2 for 1 round anytime they take damage from their element’s corresponding energy type. 
 >   * Members of this race can heal up to 2 hit points per level per day with this ability, after which it ceases to function.
 >   * Also, once per day as a swift action a Kirin can call on the power lurking within them to shroud its forelegs in the energy type that corresponds to their element. Unarmed strikes with its hooves (or attacks with weapons held in their hooves ([Striking Horseshoes](Special-Equipment#striking-horseshoes)) or mouth) deal +1d6 points of damage of the appropriate energy type. This lasts for 1 round per character level. The creature may end the effects of its elemental assault early as a free action.
 > * These replace Earth-Bound and the Unique Destiny trait.
-
-> Alternate Racial Abilities
-> * Draconic Spark: Members of this race gain a +2 bonus on Diplomacy checks when interacting with dragons and saving throws against death effects. They can use lesser age resistance once per day as a spell-like ability.
-> * This replaces the ability Heritage Gifts

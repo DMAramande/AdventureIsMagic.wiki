@@ -128,7 +128,9 @@ With the leadership of the country and other royal duties, the six ponies has no
 ### Neutral gods
 * Starswirl [N]
 * Discord [CN]
+* Gaia [CN]
 ### Evil gods
+* Bahamut [LE]
 * Nightmare [LE]
 * Chrysalis [NE]
 * Tirek [CE]
