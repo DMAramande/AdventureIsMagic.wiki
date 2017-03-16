@@ -36,7 +36,7 @@ While many ponies are content to live quiet lives of productivity, the burning u
 > * Unique Destiny: Ponies may have a [Cutiemark](Rules#Cutiemark).
 > * Fingerless: See [fingerless rules](Rules#Fingerless).
 > * Quadruped: Due to being four-legged, ponykind receive +4 racial bonus to their Combat Maneuver Defense against trip attacks and +50% carrying capacity.
-> * Languages: Ponies begin play speaking Common. Ponies with high intelligence scores may choose any bonus language but secret languages, like Druidic.
+> * Languages: Ponies begin play speaking Equestrian. Ponies with high intelligence scores may choose any bonus language but secret languages, like Druidic.
 ---
 
 # Variations
@@ -336,5 +336,6 @@ Names are commonly combination of two words, one first name for gender and one u
 >   * Based on their element, Kirin gain fast healing 2 for 1 round anytime they take damage from their element’s corresponding energy type. 
 >   * Members of this race can heal up to 2 hit points per level per day with this ability, after which it ceases to function.
 >   * Also, once per day as a swift action a Kirin can call on the power lurking within them to shroud its forelegs in the energy type that corresponds to their element. Unarmed strikes with its hooves (or attacks with weapons held in their hooves ([Striking Horseshoes](Special-Equipment#striking-horseshoes)) or mouth) deal +1d6 points of damage of the appropriate energy type. This lasts for 1 round per character level. The creature may end the effects of its elemental assault early as a free action.
-> * Extra Language: Kirin can also speak Kirinese
+> * Languages: Kirin speak Kirinese instead of Equestrian. Kirin with high intelligence scores may choose any bonus language but secret languages, like Druidic.
+>   * If they have lived in Equestria for more than 5 years, they also learn Equestrian 
 > * These replace Earth-Bound and the Unique Destiny trait.

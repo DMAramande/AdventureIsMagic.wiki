@@ -37,7 +37,7 @@ and settle down are treated as returning heroes, and typically end their days fa
 > * Goat Watchfulness: Goats gain a +2 racial bonus on Appraise , and a +2 racial bonus to Perception checks to find hidden objects (including traps and secret doors), determine whether food is spoiled, or identify a potion by taste.
 > * Fingerless: See fingerless rules.
 > * Quadruped: Due to being four-legged, Goats receive +4 racial bonus to their Combat Maneuver Defense against trip attacks and +50% carrying capacity.
-> * Languages: Goats begin play speaking Common. Goats with high intelligence may select from Equestrian, Deerian, Gaian, or Oros as bonus languages.
+> * Languages: Goats begin play speaking Goatish and Equestrian. Goats with high intelligence may select from Deerian, Terran, or Ourean as bonus languages.
 
 
 
