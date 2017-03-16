@@ -307,10 +307,11 @@ In the year 412 ce, the first ambassador, a descendant of the elemental council,
 Kirin are considered very goodhearted, and usually demand retribution from evildoers, but some enjoy a mischievous, harmless, prank every so often. The Kirins don't particularly put their faith in a god, and instead opting to meditate and reading or chanting scriptures. The Kirin that have become more accustomed to the society of Equestria may enjoy following the churches of Celestia, Luna and Cadance.
 
 ### Adventurers
+<img align="right" src="http://pre10.deviantart.net/8e33/th/pre/f/2015/163/2/2/no_more_mrs__nice_kirin_by_faith_wolff-d8x1wuo.png" width="300px"/>
 The powerful elemental magic of the Kirin make them excellent wizards and sorcerers (they don't have to be the elemental bloodline) and their natural curiosity drives them to explore and figure out puzzles. You will most likely be born as a descendant of the ambassadors and live in Equestria, never having seen your ancestral homeland, and may want to find a way to get back there.
 
 ### Names
-Names are commonly combination of two words, one first name for gender and one unisex last name and are more likely hereditary. Other ideas: http://www.fantasynamegenerators.com/japanese_names.php
+Names are commonly combination of two words, one first name for gender and one unisex last name and are more likely hereditary. Other ideas: [Japanese Names](http://www.fantasynamegenerators.com/japanese_names.php), [Chinese Names](http://www.fantasynamegenerators.com/chinese_names.php)
 
 **Male names**: Shosuke, Kenji, Terao, Kuma<br /> 
 **Female names**: Sakura, Kiyumi, Satoko, Saika<br />
