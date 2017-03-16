@@ -4,17 +4,6 @@ For as far back as we have history, all of ponykind started out as earthbound po
 
 Ponykind are usually able to specialize into their own character trait, usually becoming part of their cutiemark, representing an unique destiny or purpose. 
 
-> ### Ponykind Racial Traits:
-> * Type: Fey(ponykind)
-> * Ability Scores: +4 To any attribute and -2 to its opposite (Paired as Str/Int, Dex/Wis and Con/Cha)
-> * Medium: Ponies are medium size and gain no bonuses or penalties due to their size.
-> * Fast Speed: Ponies have a base speed of 40 feet, and a bipedal speed of 20 feet.
-> * Low-Light Vision: Ponies see twice as far as humans in conditions of dim light.
-> * Earth-Bound: Ponies gain a +2 racial bonus on saving throws against poison, spells, and spell-like abilities, as well as Endurance as a bonus feat at 1st level.
-> * Unique Destiny: Ponies select one extra feat at 1st level. If you can find, create, or describe a cutiemark that has some connection with a trait and either your name or coat/mane color, you get that as a bonus trait.
-> * Fingerless: See fingerless rules.
-> * Quadruped: Due to being four-legged, ponykind receive +4 racial bonus to their Combat Maneuver Defense against trip attacks and +50% carrying capacity.
-> * Languages: Ponies begin play speaking Common. Ponies with high intelligence scores may choose any bonus language but secret languages, like Druidic.
 
 ## Physical Description
 Ponies are four-legged creatures with strong equine features. Their fur comes in a wide variety of hues, sometimes dappled or spotted with lighter or darker variations. Though any shade from the rainbow is possible, multiple shades tend to complement one another. They stand about four feet tall from hooves to head, and are about four feet long from front to base of the tail. All ponykind are born with a Cutiemark on their flanks. This symbol is of high importance to the pony, signifying their destiny or talent, and driving them to excel at it. This mark develops entirely on its own, without outside magic or ritual. 
@@ -36,13 +25,21 @@ can become quite troublesome to their fellows. Their pride in their destiny can 
 ## Adventurers
 While many ponies are content to live quiet lives of productivity, the burning urge to make names for themselves, become rich and famous, or do battle against ancient evils drives some of their members into lives of adventure. Pony adventurers run the gamut from martial to arcane, usually following the guidance provided by their brand. Loyal to their friends, any adventuring group that accepts a pony is likely to have a companion for life.
 
-## Magic
-Due to the magical nature of the world, every creature in the world has some amount of magic inside of them, but only Unicorn and Kirin of the ponykind are able to cast magic using their horns. Magic gifted by gods (such as Paladin or Cleric) or nature (such as Druid or Ranger) are the exception.
-
-
+> ### Ponykind Racial Traits:
+> * Type: Fey(ponykind)
+> * Ability Scores: +4 To any attribute and -2 to its opposite (Paired as Str/Int, Dex/Wis and Con/Cha)
+> * Medium: Ponies are medium size and gain no bonuses or penalties due to their size.
+> * Fast Speed: Ponies have a base speed of 40 feet, and a bipedal speed of 20 feet.
+> * Low-Light Vision: Ponies see twice as far as humans in conditions of dim light.
+> * Earth-Bound: Ponies gain a +2 racial bonus on saving throws against poison, spells, and spell-like abilities, as well as Endurance as a bonus feat at 1st level.
+> * Bonus Feat: Ponies select one extra feat at 1st level.
+> * Unique Destiny: Ponies may have a [Cutiemark](Rules#Cutiemark).
+> * Fingerless: See [fingerless rules](Rules#Fingerless).
+> * Quadruped: Due to being four-legged, ponykind receive +4 racial bonus to their Combat Maneuver Defense against trip attacks and +50% carrying capacity.
+> * Languages: Ponies begin play speaking Common. Ponies with high intelligence scores may choose any bonus language but secret languages, like Druidic.
 ---
 
-# Tribes
+# Variations
 ## Earthpony
 <img align="right" src="http://i.imgur.com/SrNEraD.png" width="300px" />
 Hearty and fun loving in nature, the most common type of pony in all of Equestria are the Earthponies. Blessed with a natural affinity towards plants and animals, Earthponies make up for their lack of wings and magic horns with their extreme versatility. From world-class bakers to the most daring explorers of the Everfree forest, Earthponies excel at whatever they put their hearts to (no matter what that might be). 
@@ -72,6 +69,9 @@ Names are commonly either one word or a combination of two and are not necessari
 **Female names**: Honey, Sugar, Daisy, Summer, Autumn, Darling<br />
 **Unisex names**: Apple, Pear, Sprinkles, Gravel, Hooves, Hoof, Heart, Diamond, Petal, Bloom<br />
 
+> ### Alternate Race Traits
+> * Down to Earth:  If an Earth Pony is flying, she is [Shaken](http://www.d20pfsrd.com/gamemastering/conditions/#TOC-Shaken) for the duration of the flight, and 2 rounds afterwards.
+> * Sturdy: Earth Ponies receive a +4 racial bonus to resist bull rushes and being knocked prone.
 
 ## Pegasus
 <img align="right" src="http://i.imgur.com/Wur7IIu.png" width="300px" />
@@ -107,6 +107,7 @@ Names are commonly either one word or a combination of two and are not necessari
 > * Flight: Pegasi have a fly speed of 30 feet with clumsy maneuverability.
 >   * Pegasi cannot fly in medium or heavy armor. Nor is Quadruped bonus in effect while flying.
 > * Fly becomes a class skill.
+> * Speed Strut: Pegasi are able to move at a ground speed of 50ft by use of wings, but only in a straight line. (Once per encounter)
 > * Cloud Walker: May treat fog, or any cloud, as solid.
 > * These racial traits replace the normal pony attribute modifiers and the Earth-Bound trait.
 
@@ -143,7 +144,10 @@ Names are commonly either one word or a combination of two and are not necessari
 > * Unicorns with Intelligence scores of 11 or greater gain the following spell-like abilities (caster level is equal to character level): 
 >   * [Unseen Servant](http://www.d20pfsrd.com/magic/all-spells/u/unseen-servant/) 2/day 
 >   * [Light](http://www.d20pfsrd.com/magic/all-spells/l/light/) 3/day (must target horn) 
-> * +2 to Concentration checks when casting defensively
+> * Horned: 
+>   * Omits any requirement for Somatic components in spells 
+>   * +2 to Concentration checks when not casting offensively
+> * Arcane Knowledge: Unicorns receive a +2 racial bonus on Spellcraft and Knowledge (Arcana) checks. Additionally, Unicorns always treat these skills as Class Skills.
 > * These racial traits replace the normal pony attribute modifiers and the Earth-Bound trait.
 
 ## Changeling
@@ -174,7 +178,7 @@ Names are commonly one word.  Other ideas: [Insect Names](http://www.fantasyname
 **Unisex names**: Carapace, Larva, Thorax, Pincer, Clack
 
 > Alternate Race Traits
-> * Pick Earthpony, Pegasus or Unicorn race traits as your base, this will remain your stats and abilities despite shape
+> * Pick between racial traits Earth-Bound, Flight or Horned
 > * Gain Shapeshifter subtype
 > * Change Shape, Lesser: You have a specific pony shape that you can take at will. You gain a +10 racial bonus on Disguise checks to appear as that pony.
 >   * Changing shape is a standard action and functions as per alter self; but the Changeling does not adjust its ability score.
@@ -215,16 +219,49 @@ Other ideas: [Jewlery Names](http://www.fantasynamegenerators.com/jewelry-names.
 >   * Also, once per day, after a natural roll of 1 on a d20 roll, may re-roll and use the second result. Gain earth subtype.
 > * These racial traits replace the Unique Destiny trait.
 
+## Bat Ponies
+<img align="right" src="http://i.imgur.com/2CpCvgF.png" width="300px" />
+One of the lesser known races to Pony kind, Bat Ponies are dark, mischievous, and mysterious. Bat Ponies often only come out during the nighttime, gathering food and resources for their subterranean homes before the dawn. Created by Luna in the Old Age, Bat Ponies are a cross between bats and equines, making them highly perceptive, and very quiet. Bat Ponies enjoy elaborate pranks, puns, and general immature humor. Though they were once a tool of war, and an enemy to Equestria, their past actions were forgotten long ago, and their legend has been lost to time.
+
+### Physical Description
+A pair of small bat wings sprout from a Bat Pony’s back when they reach childhood, letting them glide short distances. Bat Ponies are often dark in color, bearing shades of grey, purple, and midnight blue. A Bat Pony’s mane also follows these themes, though sometimes lighter in color. The eyes of a Bat Pony are slitted vertically, and often a very vivid color such as red, yellow, pink, or emerald. Violet-eyed Bat Ponies are very rare, and are least affected by the sun's blinding rays. The tips of a Bat Pony’s ears are accented by small tufts of fur, letting them easily gauge wind speed.
+
+### Society
+<img align="right" src="http://i.imgur.com/jBRGbyc.png" width="300px" />
+Bat Ponies live in massive underground cities they call “Nexea”. Using sunclocks, they gauge the time of day, planning their next harvest of fruit, water, and wood. Though they look menacing, Bat Ponies are strictly vegetarian, living off of subterranean mushrooms and whatever they can find on the surface. Food, weapons, and other resources act as currency in the Nexea, forcing everypony to trade and barter. Bat Ponies will often mock each other and plan pranks that could play out for weeks, but always in good fun. Those who make a Bat Pony crossed will face much more intense mischief.
+
+### Relations
+Bat Ponies almost never see the other races, though some get curious. Being strictly underground, Bat Ponies only ever see other subterranean creatures, such as Kobolds and Oozes, which they try to avoid. Those few curious Bat Ponies who do venture outside of the Nexea, often enjoy the company of Pegasi, who also share their love for pranks.
+
+### Alignment and Religion
+Being lovers of mischief and playful chaos, Most Bat Ponies are Chaotic Neutral. Though, sometimes they may not know when to stop their trickery. Bat Ponies are quite religious, even though most have never been far outside of the Nexea. Most still believe in Luna, and try to follow the word of the Old Age. Good Bat Ponies follow The Church of Luna, and Evil Bat Ponies follow Nightmare Moon.
+
+### Adventurers
+Whether it’s by accident or curiosity, some Bat Ponies may stray away from the Nexea, often being caught up in the excitement of adventure. The concept of “Money” is alien to Bat Ponies, so they often accept fruit or equipment as payment for services (though they quickly learn that gold is just as useful). Bat Ponies love to join groups of adventurers, enjoying the diversity and company of others. Bat Ponies can have a broad range of specialties, being Rouges, Fighters, or Monks. Some Bat Ponies with a love for music may even be Bards.
+
+### Names
+
+> ### Alternate Race Traits
+> * Attribute modifiers become: +2 Constitution, +2 Charisma and -2 Wisdom
+> * Darkvision: Bat ponies can see perfectly in the dark up to 60 feet.
+> * Light Sensitivity: Lunar Ponies are [dazzled](http://www.d20pfsrd.com/gamemastering/conditions/#TOC-Dazzled) as long as they remain in an area of bright light.
+> * Flight: Bat ponies have a fly speed of 30 feet with clumsy maneuverability.
+>   * Bat ponies cannot fly in medium or heavy armor. Nor is Quadruped bonus in effect while flying.
+> * Fly becomes a class skill.
+> * Moon Shadow: Lunar Ponies receive a +2 racial bonus on Stealth and Perception checks. (+3 if the moon is present) In addition, they are 
+always counted as class skills.
+> * This replaces Earth-Bound.
+
 ## Zebra
 <img align="right" src="http://i.imgur.com/r0RG0il.png" width="300px" />
 Originally from Zebrica, also known as Numbani, the Zebras have led a hard and nomadic life. Starting out as one of the many races of the running lands, they were a very young race compared to all the others. Due to their pride and arrogance, they came to clash with the Lions who had been trying to keep order among them, eventually coming to a coup d'etat. When this failed they were ejected from the running lands and had to move throughout the five areas of Zebrica, having to survive the blistering heat of the death road. They lost many along the way, but finally reached the mystical race of the Sphinx in the valley of rivers who took them in for a while. From the Sphinx they adopted the cultural habits and early understanding of magic. An understanding that was eventually broadened by the great spiders Anansi, of the forest of webs, which they reached after enduring the hardships of the ashen planes. But after many generations of time together, the ancient Anansi in their great wisdom knew the destiny of the Zebras lay elsewhere, and reluctantly bade their new friends to return to the lands of their birth once more. 
 
-Their welcome back in their homeland was less than happy. Not only did the creatures of the savannah remember their treachery, they were also suffering from a severe drought. The Lion king eventually decreed that if they could solve the problem of the drought, they would be allowed back, otherwise they would be cast out into the death road once more. Thanks to the lodestones they got from the Ashen Planes, they located a source of water in the mother mountains, Zacas the Clever were able to convince the Lion king to let them pass into the holy mountains, and eventually managing to allow the mother mountain to release her flow of water again. This story is well known as the Ledgend of Zacas the Clever.
+Their welcome back in their homeland was less than happy. Not only did the creatures of the savannah remember their treachery, they were also suffering from a severe drought. The Lion king eventually decreed that if they could solve the problem of the drought, they would be allowed back, otherwise they would be cast out into the death road once more. Thanks to the lodestones they got from the Ashen Planes, they located a source of water in the mother mountains, Zacas the Clever were able to convince the Lion king to let them pass into the holy mountains, and eventually managing to allow the mother mountain to release her flow of water again. This story is well known as the Legend of Zacas the Clever.
 
 Most Zebra still spend their days in the running lands of Zebrica, but there are nomads who have wandered up to the Equestrian lands, most taking residence in the magical forests. 
 
 ### Physical Description
-Zebras are known for their stiff manes and unique black and white striping. These stripes come in a multitude of patterns, each one singularly unique to every Zebra. No two Zebras have exactly the same stripes, with perhaps the exception of twins. But even then there are other markings and characteristics that define them as individuals. And while Zebra don't exactly have a cutiemark, they do have something called a glyphmark. It's a tribal pattern or design emblazoned on their flanks, and like their stripes, no two glyphmarks are alike. But where a pony's cutiemark will appear throughout their youth via magic, a Zebra earns their glyphmark through a coming of age ceremony. Their glyphmark is divined in dreams and then through the use of zebra herbal mixtures the mark is permanently applied to their flanks. It's a tradition that have persisted throughout many centuries, even for those zebras without ties to their homeland. 
+Zebras are known for their stiff manes and white coats with unique dark stripes. These stripes come in a multitude of patterns, each one singularly unique to every Zebra. No two Zebras have exactly the same stripes, with perhaps the exception of twins. But even then there are other markings and characteristics that define them as individuals. And while Zebra don't exactly have a cutiemark, they do have something called a glyphmark. It's a tribal pattern or design emblazoned on their flanks, and like their stripes, no two glyphmarks are alike. But where a pony's cutiemark will appear throughout their youth via magic, a Zebra earns their glyphmark through a coming of age ceremony. Their glyphmark is divined in dreams and then through the use of zebra herbal mixtures the mark is permanently applied to their flanks. It's a tradition that have persisted throughout many centuries, even for those zebras without ties to their homeland. 
 
 ### Society
 Ever since the Zebras return to the running lands, they have been led by a single king, the first one being Zacas the Clever, as before that they were led by a council. And with King Zacas in charge as the assistant to the Lion king, together they started building their civilization. Sadly, due to the attempted cooperation to fight the dragon Bahamut in the year 734 ce, their civilization was burned to the ground, and had to start rebuilding it once more, now with some help from the Equestrians. 
@@ -236,10 +273,10 @@ From their time wandering the landscape of Zebrica, they made friends with the s
 Most Zebras are very enigmatic, and love to either speak in riddles, rhyme or both. (although this is definitely not required if you choose to play as one). This makes their general alignment rather chaotic neutral. As for religion, they don't often have much of a connection to the Equestrian deities and instead put their trust in Gaia and the nature around them. But if they do pick an Equestrian church, it usually ends up being that of Starswirl or Luna. 
 
 ### Adventurers
-Zebras make excellent alchemists and druids due to their close connection to nature. And their humility and empathy makes for a great friend for any adventurer.
+Always eager to explore new areas and cultures, Zebra adventurers travel to far off lands in search for the unknown. Whether it’s alone or with trusted companions by their sides, they’ll travel as far as their hooves can take them.Zebras make excellent alchemists and druids due to their close connection to nature. And their humility and empathy makes for a great friend for any adventurer.
 
 ### Names
-I used a name generator, and made them have Z-prefixes. Because there have only been one zebra in the show, and she was named Zecora. Feel free to make your names without Z. Other ideas: http://www.fantasynamegenerators.com/ndebele-names.php 
+Zebra appear to only have a single name. I used a name generator, and made them have Z-prefixes. There have only been one zebra in the show, and she was named Zecora (don't pick that name please). Feel free to make your names without Z. Other ideas: http://www.fantasynamegenerators.com/ndebele-names.php 
 
 **Male names**: Zifiso, Zusa, Zandla<br /> 
 **Female names**: Zelisani, Zethando, Zelina, Zelani<br />
@@ -248,6 +285,7 @@ I used a name generator, and made them have Z-prefixes. Because there have only 
 > ### Alternate Race Traits
 > * Attribute modifiers become: +2 Dexterity, +2 Wisdom and -2 Strength
 > * +4 racial bonus to Linguistics and gain an additional language per rank in linguistics.
+> * Natural Magic: Zebras gain a +2 racial bonus to Craft (Alchemy), and Knowledge (Nature). Additionally, they may treat these skills as class skills.
 > * Their practice with often dangerous, if effective, traditional remedies means zebras cannot accidentally poison themselves when applying poison to a blade.
 > * This replaces Earth-Bound.
 
@@ -269,7 +307,7 @@ In the year 412 ce, the first ambassador, a descendant of the elemental council,
 Kirin are considered very goodhearted, and usually demand retribution from evildoers, but some enjoy a mischievous, harmless, prank every so often. The Kirins don't particularly put their faith in a god, and instead opting to meditate and reading or chanting scriptures. The Kirin that have become more accustomed to the society of Equestria may enjoy following the churches of Celestia, Luna and Cadance.
 
 ### Adventurers
-The powerful elemental magic of the Kirin make them excellent sorcerers and their natural curiosity drives them to explore and figure out puzzles. You will most likely be born as a descendant of the ambassadors and live in Equestria, never having seen your ancestral homeland, and may want to find a way to get back there.
+The powerful elemental magic of the Kirin make them excellent wizards and sorcerers (they don't have to be the elemental bloodline) and their natural curiosity drives them to explore and figure out puzzles. You will most likely be born as a descendant of the ambassadors and live in Equestria, never having seen your ancestral homeland, and may want to find a way to get back there.
 
 ### Names
 Names are commonly combination of two words, one first name for gender and one unisex last name and are more likely hereditary. Other ideas: http://www.fantasynamegenerators.com/japanese_names.php
@@ -282,10 +320,16 @@ Names are commonly combination of two words, one first name for gender and one u
 > ### Alternate Racial Traits
 > * Type: Gains the dragon subtype
 > * Attribute modifiers become: +2 Wisdom, +2 Charisma and -2 Strength
+> * Horned: 
+>   * Omits any requirement for Somatic components in spells 
+>   * +2 to Concentration checks when not casting offensively
 > * Scaly Coat: Members of this race gain a +1 natural armor bonus to their Armor Class.
-> * In the Blood: Kirin share a bond with one of four elements and gain the corresponding +5 resistance to either Fire (fire), Water (cold), Earth (acid), or Air (electricity) but also gain a corresponding elemental -5 vulnerability (Fire to cold, Water to electricity, Air to acid, Earth to fire)
+> * In the Blood: Kirin share a bond with one of four elements
+>   * Gain the corresponding +5 resistance to either Fire (fire), Water (cold), Earth (acid), or Air (electricity) but also gain an opposite vulnerability (Fire to cold, Water to electricity, Air to acid, Earth to fire)
+>   * Gain an racial bonus equal to his Intelligence bonus on attack rolls for any spell of the corresponding element
 > * Heritage Gifts: 
 >   * Based on their element, Kirin gain fast healing 2 for 1 round anytime they take damage from their element’s corresponding energy type. 
 >   * Members of this race can heal up to 2 hit points per level per day with this ability, after which it ceases to function.
 >   * Also, once per day as a swift action a Kirin can call on the power lurking within them to shroud its forelegs in the energy type that corresponds to their element. Unarmed strikes with its hooves (or attacks with weapons held in their hooves ([Striking Horseshoes](Special-Equipment#striking-horseshoes)) or mouth) deal +1d6 points of damage of the appropriate energy type. This lasts for 1 round per character level. The creature may end the effects of its elemental assault early as a free action.
+> * Extra Language: Kirin can also speak Kirinese
 > * These replace Earth-Bound and the Unique Destiny trait.
