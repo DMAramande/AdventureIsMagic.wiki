@@ -11,7 +11,7 @@ Ponykind are usually able to specialize into their own character trait, usually 
 > * Fast Speed: Ponies have a base speed of 40 feet, and a bipedal speed of 20 feet.
 > * Low-Light Vision: Ponies see twice as far as humans in conditions of dim light.
 > * Earth-Bound: Ponies gain a +2 racial bonus on saving throws against poison, spells, and spell-like abilities, as well as Endurance as a bonus feat at 1st level.
-> * Unique Destiny: Ponies select one extra feat at 1st level. If you can find, create, or imagine a cutiemark that has some connection with a trait and either your name or coat/mane color, you get that as a bonus trait.
+> * Unique Destiny: Ponies select one extra feat at 1st level. If you can find, create, or describe a cutiemark that has some connection with a trait and either your name or coat/mane color, you get that as a bonus trait.
 > * Fingerless: See fingerless rules.
 > * Quadruped: Due to being four-legged, ponykind receive +4 racial bonus to their Combat Maneuver Defense against trip attacks and +50% carrying capacity.
 > * Languages: Ponies begin play speaking Common. Ponies with high intelligence scores may choose any bonus language but secret languages, like Druidic.
@@ -152,7 +152,7 @@ The black-carapace changelings are very bug like ponies, with fangs and long for
 
 ### Society
 <img align="right" src="http://i.imgur.com/Tph9bEy.png" width="300px" />
-The hive of former queen Chrysalis was based around the gathering of love and friendship for nourishment, which means that societal formation was very limited, every changeling was trained for battle much like the ancient pegasi. Now with their new-found power of sharing and friendship, they have a lot of society and civilization to catch up on. And for the few remaining black-carapace changeling, society is something to be feared and hated.
+The hive of former queen Chrysalis was based around the gathering of love and friendship for nourishment, which means that societal formation was very limited, every changeling was trained for battle much like the ancient pegasi. Now with their new-found power of sharing and friendship, they have a lot of society and civilization to catch up on. And for the few remaining black-carapace changeling, society is something to be feared and hated. There has been a severe lack of female changelings for a long time, and that's because Chrysalis would kill them in secret before their hatching, to prevent a new queen taking her place. But with Chrysalis gone, there have been nothing preventing the female changelings from hatching recently, creating yet more confusion for the previous changelings, as they would've gone a couple of generations without ever seeing a female other than Chrysalis.
 
 ### Relations
 Due to their previous endeavor to drain ponies of love and friendship, you could say that their relationships with neighboring ponykind civilizations are rather on a shaky start. But the benefit of the new look gives your race a new lease on life, so you better go out there and make a good second impression.
@@ -164,7 +164,7 @@ Changelings were usually quite selfish, but they have a sense of law in their le
 As for the remaining black-carapace changelings, the only thing you'll be after is the love and friendship to drain from unwitting ponykind. Although this might seem like a fun twist, you will have a bad time in the pony world. There is a very low chance of finding anyone that can trust you, so if you do want to pick this hard and difficult life for yourself, be prepared to never show your real color. The changelings, having been bound by their desire to absorb the love and friendship from ponies around them, is now in search for a new purpose in life. There will be a lot of excitement to start exploring this new friendship idea, and even more to play as diplomats to create new bonds with the very ponykind they have hunted for so long.  
 
 ### Names
-Names are commonly one word.  Other ideas: [Insect Names](http://www.fantasynamegenerators.com/insect-names.php), [Pet-insect Names](http://www.fantasynamegenerators.com/pet-insect-names.php), [Shapeshifter](http://www.fantasynamegenerators.com/shapeshifter-names.php)
+Names are commonly one word.  Other ideas: [Insect Names](http://www.fantasynamegenerators.com/insect-names.php), [Pet-insect Names](http://www.fantasynamegenerators.com/pet-insect-names.php), [Shapeshifter Names](http://www.fantasynamegenerators.com/shapeshifter-names.php)
 
 **Male names**: Husk, Flex, Stinger <br /> 
 **Female names**: Sylphia, Jitter <br />
@@ -213,6 +213,7 @@ Other ideas: [Jewlery Names](http://www.fantasynamegenerators.com/jewelry-names.
 > * These racial traits replace the Unique Destiny trait.
 
 ## Zebra
+<img align="right" src="http://i.imgur.com/r0RG0il.png" width="300px" />
 Originally from Zebrica, also known as Numbani, the Zebras have led a hard and nomadic life. Starting out as one of the many races of the running lands, they were a very young race compared to all the others. Due to their pride and arrogance, they came to clash with the Lions who had been trying to keep order among them, eventually coming to a coup d'etat. When this failed they were ejected from the running lands and had to move throughout the five areas of Zebrica, having to survive the blistering heat of the death road. They lost many along the way, but finally reached the mystical race of the Sphinx in the valley of rivers who took them in for a while. From the Sphinx they adopted the cultural habits and early understanding of magic. An understanding that was eventually broadened by the great spiders Anansi, of the forest of webs, which they reached after enduring the hardships of the ashen planes. But after many generations of time together, the ancient Anansi in their great wisdom knew the destiny of the Zebras lay elsewhere, and reluctantly bade their new friends to return to the lands of their birth once more. 
 
 Their welcome back in their homeland was less than happy. Not only did the creatures of the savannah remember their treachery, they were also suffering from a severe drought. The Lion king eventually decreed that if they could solve the problem of the drought, they would be allowed back, otherwise they would be cast out into the death road once more. Thanks to the lodestones they got from the Ashen Planes, they located a source of water in the mother mountains, Zacas the Clever were able to convince the Lion king to let them pass into the holy mountains, and eventually managing to allow the mother mountain to release her flow of water again. This story is well known as the Ledgend of Zacas the Clever.
@@ -255,7 +256,8 @@ A race of ponies from the distant land of the mystical east, Neighpon, whose blo
 Kirin are either born with two antlers or a centered horn, both variations work a lot like the Unicorn horn. They have long tails which end in a tuft of fur in the same color as its mane. It's coat is partially scaled like that of a dragon, and colored by the element they are bound to. The more vibrant reds, yellows, and oranges of fire Kirin or that of the softer, deeper blues and sea greens of water Kirin. There are the darker and richer greens and earthen browns of earth Kirin with the wind swept lighter colors of air Kirin.
 
 ### Society
-The Kirin have split their land of Neighpon into four Kirin Kingdoms ruled by the elemental council, each nation with their own culture and society. The council is made up of elders, each one representing an element, Wood, Fire, Earth, Metal and Water. When an elder is appointed to the council, they abandon their previous name and take up the name of their element.
+<img align="right" src="http://i.imgur.com/oCU4znr.png" width="300px"/>
+The Kirin have split their land of Neighpon into four Kirin Kingdoms ruled by the elemental council, each nation with their own culture and society. The council is made up of elders, each one representing an element, Fire, Water, Earth or Air. When an elder is appointed to the council, they abandon their previous name and take up the name of their element.
 
 ### Relations
 In the year 412 ce, the first ambassador, a descendant of the elemental council, traveled by boat to Equestria and made great allies to the ponies. Almost all Kirin in Equestria are descendants of those Kirin that boarded that boat, since the travel is so treacherous, it is rarely made for anything but the most important transports.
