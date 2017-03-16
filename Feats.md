@@ -39,3 +39,24 @@ You can get more damage out of wooden weapons.
 Your mystic connection with one type of wilderness has grown even stronger.
 * Prerequisites: Attuned to the Wild, Guardian of the Wild, deer
 * Benefit: When you are in a terrain type you have selected the Attuned to the Wild feat for, you gain a +4 bonus on Perception checks made to act in the surprise round of combat. If you act in the surprise round, you gain blindsense out to a range of 30 feet during the surprise round. If you are in an area that qualifies as more than one kind of terrain, these bonuses do not stack; you receive the bonus for only one terrain type.
+
+## Goat Feats
+### Eat Anything
+They say that goats will eat anything put before them. Your belly is just as durable.
+* Prerequisite: Goat.
+* Benefit: Your racial bonus against poisons is doubled against ingested poisons. If you should have the misfortune to ingest diseased material, you may apply your non-doubled poison resistance against it. You also have damage reduction 5/- against any effect that specifically harms you for eating it or attacks that originate from your belly.
+
+### Impressive Rack
+Your expansive and wicked sharp horns are the envy of your neighbors. More than a fashion accessory, they’re useful when things turn violent.
+* Prerequisite: Goat.
+* Benefit: Your gore attack increases one die size(d4 to d6) and you gain +2 to Diplomacy and Intimidate checks against Goats.
+
+### Mountain Jumper
+You have a knack for making tricky jumps when there’s little room to move.
+* Prerequisite: Goat.
+* Benefit: You are always considered to have made a running start when jumping.
+
+### Unassuming
+When in unfamiliar social situations, you have learned to keep your mouth shut and blend in.
+* Prerequisite: Goat.
+* Benefit: When making a Diplomacy check with a DC of 30 or higher, you gain a +2 bonus to the roll. You may double this, but you may make no demands of the target even if they are shifted to a friendly or helpful demeanor.
