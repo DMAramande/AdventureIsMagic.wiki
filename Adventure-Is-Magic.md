@@ -59,9 +59,9 @@
 * Las Pegasus (Requires cloudwalking)
 * Cloudsdale (Requires cloudwalking)
 * Griffinstone (Griffin startingpoint)
-* Fluttervalley (Flutterpony startingpoint)
 * Tartarus (Unavailable as starting point, unless escaped prisoner)
-* Saddle Baghdad
+* Saddle Baghdad (Unavailable as starting point)
+* Thicket (Deer city)
 ### Towns
 * Ponyville
 * Trottingham
