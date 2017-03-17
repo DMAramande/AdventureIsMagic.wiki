@@ -21,6 +21,11 @@ While most Goats prefer to lead productive lives in the safety of their home cit
 and settle down are treated as returning heroes, and typically end their days famous and comfortable.
 
 ### Names
+Names are commonly either one word or a combination of two and are not necessarily hereditary. Other ideas: [Wrestler Names (without 'The')](http://www.fantasynamegenerators.com/wrestler-names.php)
+
+**Male names**: Brute, Boulder, Clobber, Onyx<br />
+**Female names**: Joy, Hope, Desire, Milk, Onyxis, Aries <br />
+**Unisex names**: Rock, Pebble, Thump, Smiley
 
 > #### Goat Racial Traits
 > * Type: Fey (goat)
@@ -38,7 +43,6 @@ and settle down are treated as returning heroes, and typically end their days fa
 > * Fingerless: See fingerless rules.
 > * Quadruped: Due to being four-legged, Goats receive +4 racial bonus to their Combat Maneuver Defense against trip attacks and +50% carrying capacity.
 > * Languages: Goats begin play speaking Goatish and Equestrian. Goats with high intelligence may select from Deerish, Terran, or Ourean as bonus languages.
-
 
 
 ### Goat Favored Class Options
