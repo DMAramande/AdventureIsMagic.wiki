@@ -4,6 +4,12 @@ Ponies have existed for a long time on the world of Equis, most of them inhabiti
 
 It is the year 1280 ce, and Adventure is Magic.
 
+# Starting rules
+* Level 5
+* 25 point buy
+* 20000 starting gold
+* First lvl HP = HD * 4, following levels is average HD
+
 
 # Races and Classes
 

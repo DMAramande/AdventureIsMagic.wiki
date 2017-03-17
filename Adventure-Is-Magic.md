@@ -23,20 +23,6 @@
 * 20000g starting gold
 * First lvl HP = HD * 4, following levels is average HD
 
-## GM Rule changes
-### Race
-* Earthbound Pony: +2 Constitution, +2 Strength, -2 Dexterity
-* Pegasi Pony: +2 Dexterity, +2 Wisdom, and -2 Strength
-* Unicorn Pony: +2 Charisma, +2 Intelligence, and -2 Dexterity
-
-* A ponykind character chosen to be Earthbound, Unicorn or Pegasi, and can optionally pick one of the sub-types: Clockwork, Changeling, Crystal Pony, Sea Horse, Zebra or Kirin
-  * A changeling can change its appearance to another type, but not its stats or abilities (A unicorn changeling disguised as a pegasus cannot fly, but can use its invisible horn for magic)
-
-### Equipment
-* Shield wielded attached to the leg by earthbound and Pegasi (Unicorns has to use Practiced or Advanced horn magic feats)
-  * Dex-based checks are reduced by the Base AC bonus
-  * Masterwork reduces the penalty by one, so a shield with 2 AC would only cause -1 to Dex-based checks.
-
 ## Geography/History
 ### World
 * Equis
@@ -56,9 +42,9 @@
 * Crystal Empire (Crystal Pony starting point)
 * Vanhoover
 * Tall tale
-* Las Pegasus (Requires cloudwalking)
-* Cloudsdale (Requires cloudwalking)
-* Griffinstone (Griffin startingpoint)
+* Las Pegasus (Requires Cloud-walking)
+* Cloudsdale (Requires Cloud-walking)
+* Griffinstone (Griffin starting point)
 * Tartarus (Unavailable as starting point, unless escaped prisoner)
 * Saddle Baghdad (Unavailable as starting point)
 * Thicket (Deer city)
@@ -73,12 +59,11 @@
 * Foal Mountain
 * Tall Tale
 * Hoofington
-* Breezie Village (Unavailable as startingpoint)
-* Seaward Shoals (Sea Horse startingpoint)
+* Seaward Shoals 
 
 ### Bodies of water
-* Celestial Ocean (east of equestria)
-* Luna Ocean (west of equestria)
+* Celestial Ocean (east of Equestria)
+* Luna Ocean (west of Equestria)
 * Guto River (north of Griffonstone)
 * Horseshoe Bay (in Baltimare)
 
