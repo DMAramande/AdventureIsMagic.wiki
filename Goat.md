@@ -44,13 +44,23 @@ Names are commonly either one word or a combination of two and are not necessari
 > * Quadruped: Due to being four-legged, Goats receive +4 racial bonus to their Combat Maneuver Defense against trip attacks and +50% carrying capacity.
 > * Languages: Goats begin play speaking Goatish and Equestrian. Goats with high intelligence may select from Deerish, Terran, or Ourean as bonus languages.
 
+## Goat Feats
+### Eat Anything [Goat]
+They say that goats will eat anything put before them. Your belly is just as durable.
+* Prerequisite: Goat.
+* Benefit: Your racial bonus against poisons is doubled against ingested poisons. If you should have the misfortune to ingest diseased material, you may apply your non-doubled poison resistance against it. You also have damage reduction 5/- against any effect that specifically harms you for eating it or attacks that originate from your belly.
 
-### Goat Favored Class Options
-The following favored class options are available to all characters of this race who have the listed favored class, and unless otherwise stated, the bonus applies each time you select the favored class reward.
-* Alchemist: Add +1/4 alchemical bonus to the alchemist’s intelligence when using mutagen.
-* Barbarian: Add a +1/2 bonus to trap sense.
-* Bard: Reduce arcane spell failure chance for casting bard spells when wearing medium armor by +1%. Once the total reaches 10%, the bard also receives Medium Armor Proficiency, if they do not already possess it.
-* Oracle: Add one spell known from the oracle spell list. This spell must be at least one level below the highest spell level the oracle can cast.
-* Ranger: Add +1 hit point to the ranger’s animal companion. If the ranger ever replaces his companion, the new companion gains these bonus hit points.
-* Rogue: Add a +1/2 bonus on Bluff checks to Feint and Diplomacy checks to gather information.
-* Magus: Reduce arcane spell failure chance for casting magus spells when wearing medium armor by +1%. Once the total reaches 10%, the magus also receives Medium Armor Proficiency, if they do not already possess it.
+### Impressive Rack [Goat]
+Your expansive and wicked sharp horns are the envy of your neighbors. More than a fashion accessory, they’re useful when things turn violent.
+* Prerequisite: Goat.
+* Benefit: Your gore attack increases one die size(d4 to d6) and you gain +2 to Diplomacy and Intimidate checks against Goats.
+
+### Mountain Jumper [Goat]
+You have a knack for making tricky jumps when there’s little room to move.
+* Prerequisite: Goat.
+* Benefit: You are always considered to have made a running start when jumping.
+
+### Unassuming [Goat]
+When in unfamiliar social situations, you have learned to keep your mouth shut and blend in.
+* Prerequisite: Goat.
+* Benefit: When making a Diplomacy check with a DC of 30 or higher, you gain a +2 bonus to the roll. You may double this, but you may make no demands of the target even if they are shifted to a friendly or helpful demeanor.

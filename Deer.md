@@ -34,3 +34,43 @@ Adventurers are the exceptions among the otherwise shy deer, willing to brave th
 > * Guarded Freedom: Deer gain a +2 to perception checks but whenever they are entangled, pinned or bound, this race immediately becomes shaken.
 > * Fingerless: See [fingerless rules](Rules#fingerless).
 > * Quadruped: Due to being four-legged, deer receive +4 racial bonus to their Combat Maneuver Defense against trip attacks and +50% carrying capacity.
+
+## Deer Feats
+### Attuned to the Wild
+You share a strong mystic connection with one type of wilderness terrain.
+* Benefit: Select one type of terrain from the ranger class's favored terrain class feature (except urban). While you are in your selected terrain type, your natural healing rate (the amount of hit points and ability damage you heal from a full night's rest) doubles.
+* Special: You can take this feat multiple times. Its effects do not stack. Each time you take it, it applies to a different terrain type.
+ 
+### Guardian of the Wild
+Your mystic connection with the wilderness enhances your ability to react to threats.
+* Prerequisites: Attuned to the Wild
+* Benefit: When you are in a terrain type you have selected the Attuned to the Wild feat for, you gain a +2 dodge bonus to Armor Class. If you are in an area that qualifies as more than one kind of terrain, these bonuses do not stack; you receive the bonus for only one of the terrain types.
+ 
+### Leaf Singer
+Your songs recount the ways and mysteries of your race.
+* Prerequisites: Cha 13, bardic performance class feature
+* Benefit: When you use bardic performance with audible components in a forest, the range or area of your chosen performance is doubled. In addition, the DC for saving throws against your bardic performance is increased by +2 for creatures of the fey type, regardless of where the performance occurs.
+
+### Light Step
+You pick your way nimbly through even the most dangerous and uneven terrain.
+* Prerequisites: Acrobatic Steps, Nimble Moves
+* Benefit: You can ignore the effects of difficult terrain in natural environments, as if it were normal terrain.
+ 
+### Druid of the Wild
+Your mystic connection with the wilderness enhances your spell casting.
+* Prerequisites: Attuned to the Wild
+* Benefit: When you are in a terrain type you have selected the Attuned to the Wild feat for, you gain a +2 bonus on caster level checks, concentration checks, and, Knowledge (arcana) and Spellcraft checks. If you are in an area that qualifies as more than one kind of terrain, these bonuses do not stack; you receive the bonus for only one of the terrain types. 
+ 
+### Natural Instinct
+You can access your natural instincts of nature and survival.
+* Benefit: You get a +2 racial bonus on all Knowledge (nature) checks and Survival checks. If you have 10 or more ranks in one of these skills, the bonus increases to +4 for that skill. 
+ 
+### One with Wood
+You can get more damage out of wooden weapons.
+* Benefit: You gain a +2 competence bonus to damage rolls when using a weapon that is made of mostly wood (club, quarterstaff, greatclub, greatbow, longbow, shortbow, or weapon made of special materials, such as darkwood.) 
+ 
+### Spirit of the Wild
+Your mystic connection with one type of wilderness has grown even stronger.
+* Prerequisites: Attuned to the Wild, Guardian of the Wild
+* Benefit: When you are in a terrain type you have selected the Attuned to the Wild feat for, you gain a +4 bonus on Perception checks made to act in the surprise round of combat. If you act in the surprise round, you gain blindsense out to a range of 30 feet during the surprise round. If you are in an area that qualifies as more than one kind of terrain, these bonuses do not stack; you receive the bonus for only one terrain type.
+

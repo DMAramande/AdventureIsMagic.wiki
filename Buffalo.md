@@ -38,3 +38,17 @@ Other Ideas: [Tribal Names](http://www.fantasynamegenerators.com/tribal-names.ph
 > * Fingerless: See [fingerless rules](Rules#fingerless).
 > * Quadruped: Due to being four-legged, Buffalo receive +4 racial bonus to their Combat Maneuver Defense against trip attacks and +50% carrying capacity.
 
+
+## Buffalo Feats
+### Spiritual bond
+Having spent a lot of time in contemplation and communicating with the spirits, you feel like you can rely on them being there for you when you need them.
+* Benefit: A buffalo can call upon the spirits to perform the Somatic part of Nature magic for him/her, allowing a Druid or Hunter to cast their magic without the need to take up an Equipment slot.
+
+### Powerful charge
+Being a large and strong creature has its benefits when running into someone. You know how to point your horns in the right way to use your speed and weight to your advantage.
+* Prerequisite: base attack bonus +6.
+* Benefit: A buffalo's [charge](http://www.d20pfsrd.com/gamemastering/combat/#TOC-Charge) with a horn attack gets an additional -1 to Attack roll and +2 to Damage rolls at 6 base attack bonus and every 4th points after that.
+
+### Big Boned
+Your great size has gifted you with an exceptionally sturdy frame.
+* Benefit: The Buffalo gains a +1 trait bonus on combat maneuver checks made to overrun opponents, as well as a +1 trait bonus to your CMD against trip attempts.
