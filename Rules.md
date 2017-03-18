@@ -1,9 +1,10 @@
-#Rules
+# Rules
 * [Fingerless](#fingerless)
 * [Cutiemark](#cutiemark)
 
 # Fingerless
 <img align="right" src="http://i.imgur.com/3MewdI6.png" width="300px" title="Hooves are weird"/>
+
 * Ring slot magic items automatically adjust to fit, becoming anklets that otherwise function normally. 
   * Horned creatures may put rings on their horns, but only two rings have effect at any one time, otherwise this is purely for decoration and does not give any benefits.
 * Any worn magical hand slot items (gloves, gauntlets, etc.) adapt to cover the forehooves.
