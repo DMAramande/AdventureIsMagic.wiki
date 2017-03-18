@@ -1,10 +1,24 @@
+# Introduction
+Languages work a bit differently in the world of Equis, than they do in original Pathfinder. If you want to learn a language, it's most common to be able to learn Major race languages, to be able to communicate with other "Intelligent" creatures. These are written and spoken languages that can be taught through reading books, or learning it from an elder (with the exception of druidic, which still has to be learned as a Druid and is only spoken). 
+
+Regional Creature languages are only spoken, and can only be learned by spending a lot of time with creatures of that origin, you'll have to have a good reason for knowing these languages. For example Fluttershy's cutiemark talent is to speak with critters, so she can speak and understand Terran, Natura and Auran. 
+
+Realm Languages are not something you can learn as a starting language. It requires the interference of a god to allow someone to learn one of them, and you'll have a difficult time trying to convince them to teach it to you.
+
+* The Magic realm is Celestia's domain which means she can speak Astral.  
+* Luna the dream-walker can speak Nyx, and the Dream Realm is her domain. 
+* Discord is able to speak Chaos, having dominion over the Chaos realm. 
+* Nightmare has dominion over the shadow realm, and speaks Erebus. 
+* Unspoken can speak Thanatos and has dominion of the Death realm.
 
 # Major race languages
 | Language | Origin | Speakers |
 | --- | --- | --- |
 | Equestrian | Equestria | All inhabitants of Equestria speak this language, it's considered the common speech for most of the known world. |
 | Zebrican | Zebrica | The language of the region of Zebrica |
+| Sphinxian | Zebrica;The Valley of Rivers | The ancient glyphs of the Sphinxes, only written |
 | Kirinese | Neighpon | All Kirin speak this language |
+| Minotaurish | Minotaurs | This is the language of the Minotaurs |
 | Goatish | Goats | This is the language of the Goats |
 | Deerish | Deer | This is the language of the Deer |
 | Buffaloic | Buffalo | This is the language of the Buffalo |
@@ -28,6 +42,6 @@
 | --- | --- | --- |
 | Astral | Magic realm | The language of creatures inhabiting the magical realm |
 | Nyx | Dream realm | The language of creatures inhabiting the dream realm|
-| Thanatos | Death realm | The language of (un)dead creatures |
-| Chaos | Chaos realm | The language of the realm formerly inhabited by Discord |
+| Chaos | Chaos realm | The language of creatures inhabiting the chaos realm |
 | Erebus | Shadow realm | The language of creatures inhabiting the shadow realm |
+| Thanatos | Death realm | The language of (un)dead creatures |

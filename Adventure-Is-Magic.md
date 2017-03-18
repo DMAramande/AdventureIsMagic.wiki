@@ -111,6 +111,7 @@ With the leadership of the country and other royal duties, the six ponies has no
 * Luna [CG]
 * Cadance [NG]
 ### Neutral gods
+* Unspoken [LN]
 * Starswirl [N]
 * Discord [CN]
 * Gaia [CN]
