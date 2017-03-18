@@ -30,7 +30,6 @@ While many ponies are content to live quiet lives of productivity, the burning u
 > * Ability Scores: +4 To any attribute and -2 to its opposite (Paired as Str/Int, Dex/Wis and Con/Cha)
 > * Medium: Ponies are medium size and gain no bonuses or penalties due to their size.
 > * Fast Speed: Ponies have a base speed of 40 feet, and a bipedal speed of 20 feet.
-> * Low-Light Vision: Ponies see twice as far as humans in conditions of dim light.
 > * Earth-Bound: Ponies gain a +2 racial bonus on saving throws against poison, spells, and spell-like abilities, as well as Endurance as a bonus feat at 1st level.
 > * Bonus Feat: Ponies select one extra feat at 1st level.
 > * Unique Destiny: Ponies may have a [Cutiemark](Rules#Cutiemark).

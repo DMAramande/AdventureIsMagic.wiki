@@ -41,22 +41,28 @@ Your mystic connection with one type of wilderness has grown even stronger.
 * Benefit: When you are in a terrain type you have selected the Attuned to the Wild feat for, you gain a +4 bonus on Perception checks made to act in the surprise round of combat. If you act in the surprise round, you gain blindsense out to a range of 30 feet during the surprise round. If you are in an area that qualifies as more than one kind of terrain, these bonuses do not stack; you receive the bonus for only one terrain type.
 
 ## Goat Feats
-### Eat Anything
+### Eat Anything [Goat]
 They say that goats will eat anything put before them. Your belly is just as durable.
 * Prerequisite: Goat.
 * Benefit: Your racial bonus against poisons is doubled against ingested poisons. If you should have the misfortune to ingest diseased material, you may apply your non-doubled poison resistance against it. You also have damage reduction 5/- against any effect that specifically harms you for eating it or attacks that originate from your belly.
 
-### Impressive Rack
+### Impressive Rack [Goat]
 Your expansive and wicked sharp horns are the envy of your neighbors. More than a fashion accessory, they’re useful when things turn violent.
 * Prerequisite: Goat.
 * Benefit: Your gore attack increases one die size(d4 to d6) and you gain +2 to Diplomacy and Intimidate checks against Goats.
 
-### Mountain Jumper
+### Mountain Jumper [Goat]
 You have a knack for making tricky jumps when there’s little room to move.
 * Prerequisite: Goat.
 * Benefit: You are always considered to have made a running start when jumping.
 
-### Unassuming
+### Unassuming [Goat]
 When in unfamiliar social situations, you have learned to keep your mouth shut and blend in.
 * Prerequisite: Goat.
 * Benefit: When making a Diplomacy check with a DC of 30 or higher, you gain a +2 bonus to the roll. You may double this, but you may make no demands of the target even if they are shifted to a friendly or helpful demeanor.
+
+## Buffalo Feats
+### Powerful charge [Buffalo]
+Being a large and strong creature has its benefits when running into someone. You know how to point your horns in the right way to use your speed and weight to your advantage.
+* Prerequisite: Buffalo, base attack bonus +6.
+* Benefit: A [charge](http://www.d20pfsrd.com/gamemastering/combat/#TOC-Charge) with a horn attack gets an additional -1 to Attack roll and +2 to Damage rolls at 6 base attack bonus and every 4th points after that.
