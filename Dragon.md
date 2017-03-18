@@ -1,5 +1,5 @@
 # Dragon
-<img align="right" src="http://i.imgur.com/8QJD9nA.jpg" width="300px" />
+<img align="right" src="http://i.imgur.com/wLC0bme.png" width="550px" />
 
 Both rare and powerful, Dragons are a force to be reckoned with. Dragons live high in the mountains where they can be at peace from the annoying races below. Although they can live for hundreds of years, gathering ancient arcane knowledge, all Dragons are prone to greed. Most elder Dragons are hidden away within the mountains themselves, hoarding entire cities of treasure. But from the fire and ash of greed and disdain, some Dragons wish to set themselves apart. Some get curious of the little ponies below, breaking away from their kin in search of something more.
 
@@ -13,11 +13,17 @@ Dragon society consists of large nests built into huge mountains, housing 5 to 1
 Dragons are a mystery to pony kind, and are often thought of as aggressive hulking fire-breathing monsters who would destroy them on sight. Unfortunately, they are correct. Dragons see Pegasi, Earth Ponies, and Zebras as vermin. Unicorns, however, interest Dragons due to their intelligence and magical prowess. Griffons are not seen as equals, but Dragons see them as an honorable, strong race of warriors. Yet, In general, Dragons see themselves as the master race.
 
 ### Alignment and Religion
-Young Dragons who enter a civilized society find it difficult to adapt to social norms, having no concept of “Law”. Dragons usually do what they want, when they want regardless of what others think, making them Chaotic Neutral. Dragons are not known to be religious, but most Elder Dragons still pray to Hiperion, or Uranus. Some Good Dragons will adopt other gods, such as The Church of Celestia, or The Sky Queen. However, Dragons devoted to Evil will almost always follow Tartarus.
+Young Dragons who enter a civilized society find it difficult to adapt to social norms, having no concept of “Law”. Dragons usually do what they want, when they want regardless of what others think, making them Chaotic Neutral. Dragons are not known to be religious, but most Elder Dragons still pray to Discord or Tirek. Some Good Dragons will adopt other gods, such as The Church of Celestia or Hephaestus. However, Dragons devoted to Evil will almost always follow Tirek, Sombra or Unspoken.
 
 ### Adventures
 Dragons who decide to adventure outside of the nest do so for greed, or simple curiosity. Fame is a rare goal for a Dragon, as it is an alien concept to them. Adventuring to help others is also quite rare since Dragons disdain almost all other races. Due to the Dragons resilient scales and dangerous breath weapon, they are usually Fighters or Barbarians, but they are often magically gifted and enjoy becoming powerful casters.
 
+### Names
+Names are commonly either one word. Other ideas: [Bounty Hunter Names](http://www.fantasynamegenerators.com/bounty-hunter-names.php)
+
+**Male names**: Talon, Tooth, Brute, Snake, Smoke<br />
+**Female names**: Angel, Azure, Fable, Mischief <br />
+**Unisex names** Silver, Faze, Blaze, Paradox
 
 > ### Dragon Racial Traits.
 > * Ability Scores: +2 Strength, +2 Charisma, -2 Dexterity (Dragons are strong and exude presence, but they are not quick.)
