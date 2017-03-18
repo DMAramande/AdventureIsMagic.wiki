@@ -3,6 +3,7 @@
 * [Cutiemark](#cutiemark)
 
 # Fingerless
+<img align="right" src="http://i.imgur.com/3MewdI6.png" width="300px" title="Hooves are weird"/>
 * Ring slot magic items automatically adjust to fit, becoming anklets that otherwise function normally. 
   * Horned creatures may put rings on their horns, but only two rings have effect at any one time, otherwise this is purely for decoration and does not give any benefits.
 * Any worn magical hand slot items (gloves, gauntlets, etc.) adapt to cover the forehooves.
@@ -14,10 +15,10 @@
 * Unarmed attacks from ponies can come in the form of teeth, slams, or front hooves. They do normal damage for an unarmed adventurer of medium size and are resolved entirely as unarmed, not natural, attacks.
 * Somatic components are handled with the Horned racial trait. 
   * For Religious magic (cleric, paladin, oracle) a focus such as a holy pendant of your god can perform the Somatic part for you.
-  * For Natural magic (druid, hunter, witch) a focus such as an amulet filled with natural magic can perform the Somatic part for you.
+  * For Natural magic (druid, hunter) a focus such as an amulet filled with natural magic can perform the Somatic part for you.
+  * For Negative magic (witch) a focus such as an amulet filled with negative magic can perform the Somatic part for you. 
 
 # Cutiemark
-
 <img align="right" src="http://i.imgur.com/jnaf9XR.png" width="300px" title="The cutiemarks of the six original bearers of harmony"/>
 All ponykind with the racial trait Unique Destiny gain a Cutiemark when they discover their special talent. Cutiemarks appear on the flank, and can take an unlimited number of shapes and colors, most being relatively simple and can range from very literal to very abstract. The Cutiemark is also often tied to the name or coat-color of the pony and is sometimes hereditary by theme. All Cutiemarks are always tied to their special talent. For example, a filly who is good at baking may receive a Cutiemark that depicts a loaf of bread or an oven dial. Additionally, chosen talents are not affected by Non-Dexterous.
 

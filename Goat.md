@@ -18,7 +18,7 @@ The industrious, performance-driven Goats run a smooth, orderly, and therefore l
 
 ### Adventurers
 While most Goats prefer to lead productive lives in the safety of their home cities, some few hear the call of greater purpose. The Order of the Goat is an organization comprised entirely of thrill-seeking Goats. Such Goats are considered brave and romantic, but lonely. Good Goats know that when they look for trouble, trouble will find them, so becoming close to an adventuring one is asking for mischief. Goats who survive their adventuring career
-and settle down are treated as returning heroes, and typically end their days famous and comfortable.
+and settle down are treated as returning heroes, and typically end their days famous and comfortable. Due to their strength, coupled with their magic abilities, they make an excellent Magus, but they can also choose to use their magical powers to just cast powerful spells as a Sorcerer or Wizard.
 
 ### Names
 Names are commonly either one word or a combination of two and are not necessarily hereditary. Other ideas: [Wrestler Names (without 'The')](http://www.fantasynamegenerators.com/wrestler-names.php)

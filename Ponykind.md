@@ -36,6 +36,8 @@ While many ponies are content to live quiet lives of productivity, the burning u
 > * Fingerless: See [fingerless rules](Rules#Fingerless).
 > * Quadruped: Due to being four-legged, ponykind receive +4 racial bonus to their Combat Maneuver Defense against trip attacks and +50% carrying capacity.
 > * Languages: Ponies begin play speaking Equestrian. Ponies with high intelligence scores may choose any bonus language but secret languages, like Druidic.
+
+
 ---
 
 # Variations

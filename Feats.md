@@ -62,6 +62,11 @@ When in unfamiliar social situations, you have learned to keep your mouth shut a
 * Benefit: When making a Diplomacy check with a DC of 30 or higher, you gain a +2 bonus to the roll. You may double this, but you may make no demands of the target even if they are shifted to a friendly or helpful demeanor.
 
 ## Buffalo Feats
+### Spiritual bond [Buffalo]
+Having spent a lot of time in contemplation and communicating with the spirits, you feel like you can rely on them being there for you when you need them.
+* Prerequisite: Buffalo
+* Benefit: A buffalo can call upon the spirits to perform the Somatic part of Nature magic for him/her, allowing a Druid or Hunter to cast their magic without the need to take up an Equipment slot.
+
 ### Powerful charge [Buffalo]
 Being a large and strong creature has its benefits when running into someone. You know how to point your horns in the right way to use your speed and weight to your advantage.
 * Prerequisite: Buffalo, base attack bonus +6.
