@@ -107,19 +107,27 @@ With the leadership of the country and other royal duties, the six ponies has no
 
 ## Religion
 ### Good gods
-* Celestia [LG]
-* Luna [CG]
-* Cadance [NG]
+* Celestia (Sun) [LG]
+* Luna (Moon) [CG]
+* Cadance (Love) [NG]
+* Zeus (Air) [CG]
+* Hephaestus (Fire) [NG]
+
 ### Neutral gods
-* Unspoken [LN]
-* Starswirl [N]
-* Discord [CN]
-* Gaia [CN]
+* Unspoken (Death) [LN]
+* Starswirl (Magic) [N]
+* Demeter (Earth) [N]
+* Discord (Chaos) [CN]
+* Poseidon (Water) [CN]
+
 ### Evil gods
-* Bahamut [LE]
-* Nightmare [LE]
-* Chrysalis [NE]
-* Tirek [CE]
+* Adagio Dazzle (Pride) [LE]
+* Nightmare (Envy) [LE]
+* Sombra (Wrath) [LE]
+* Chrysalis (Gluttony) [NE]
+* Sonata Dusk (Sloth) [NE]
+* Aria Blaze (Lust) [CE]
+* Tirek (Greed) [CE]
 
 ### Paragons
 #### Follower of Celestia
