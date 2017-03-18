@@ -71,3 +71,8 @@ Having spent a lot of time in contemplation and communicating with the spirits, 
 Being a large and strong creature has its benefits when running into someone. You know how to point your horns in the right way to use your speed and weight to your advantage.
 * Prerequisite: Buffalo, base attack bonus +6.
 * Benefit: A [charge](http://www.d20pfsrd.com/gamemastering/combat/#TOC-Charge) with a horn attack gets an additional -1 to Attack roll and +2 to Damage rolls at 6 base attack bonus and every 4th points after that.
+
+### Big Boned [Buffalo]
+Your great size has gifted you with an exceptionally sturdy frame.
+* Prerequisite: Buffalo
+* Benefit: You gain a +1 trait bonus on combat maneuver checks made to overrun opponents, as well as a +1 trait bonus to your CMD against trip attempts.
