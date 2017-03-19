@@ -1,5 +1,5 @@
 # Deer
-<table align="right" width="300px"><tr><td><img src="http://i.imgur.com/q0X8gup.png" /><br/><span>Female and male deer</span></td></tr></table>
+<img align="right" src="http://i.imgur.com/q0X8gup.png" width="300px" />
 
 Deer are among the oldest races of Equestria, and are naturally very gifted when it comes druidic and alchemical magic and experts of ancient lore. Proud of their heritage and culture, deer see themselves as the guardians of nature and the earth. 
 
@@ -10,7 +10,7 @@ Deer are sometimes slightly taller than ponies when fully grown, reaching around
 If there's ever a big forest around, there's probably a Heart of the Forest within it, no matter how wild or filled with magical beasts. The Heart of the Forest is the king of the deer and is often a proud protector of his forest and all who live within it. Often stubborn and very much traditionalists, deer hold true to their beliefs and connection to the land though normally live apart and isolated in family units that may join together with their own kind though marriage or alliance. 
 
 ### Relations
-<table align="right" width="300px"><tr><td><img src="http://i.imgur.com/wcd3gqB.png" /><br/><span>Guard Captain Blackthorn, Heart of the Forest Aspen, His Wife Evergreen and their son Bramble</span></td></tr></table>
+<img align="right" src="http://i.imgur.com/wcd3gqB.png" width="300px" />
 This race tend to remain in their homelands and are not usually the adventurous sort. They are suspicious of strangers, not one to trust those that are not like them, and fear nothing more then capture by others. Because of this deer, as a whole, actively avoid pony towns and settlements. 
 
 ### Alignment and Religion

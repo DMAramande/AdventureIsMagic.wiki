@@ -1,5 +1,5 @@
 # Introduction
-<table align="right" width="350px"><tr><td><img src="http://i.imgur.com/5dFfYHI.jpg" /><br/><span>The Gods of Night and Day (Top), and the Council of Eight</span></td></tr></table>
+<img align="right" src="http://i.imgur.com/5dFfYHI.jpg" height="548">
 Ponies have existed for a long time on the world of Equis, most of them inhabiting the country of Equestria. They have made a lot of friends and allies, but have also had a lot of war and strife along the way.  In the recent years, most conflicts have been solved by the six bearers of the Elements of Harmony led by Twilight Sparkle, and the friends they've made. And this was true up until [The Ascension](A-Condensed-History-of-Equestria#the-ascension-1280-ce). Now the nation of Equestria is led by a council of eight: The two new Princesses Twilight and Sunset, and the six bearers of the elements of harmony Pinkie Pie, Rarity, Applejack, Fluttershy, Rainbow Dash, and the newest addition Starlight Glimmer. They protect Equestria as much as they can, but there are many places where even their gaze cannot reach. And while there have been a lot of explorers that have reached far and wide throughout the continent, the world remains largely unexplored.
 
 It is the year 1280 ce, and Adventure is Magic.

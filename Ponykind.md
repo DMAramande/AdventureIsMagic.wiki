@@ -1,5 +1,5 @@
 # Ponykind
-<table align="right" width="450px"><tr><td><img src="http://i.imgur.com/ZUxtkUp.png" /><br/><span>The various ponykind of Ponyville</span></td></tr></table>
+<img align="right" src="http://i.imgur.com/ZUxtkUp.png" width="450px" />
 For as far back as we have history, all of ponykind started out as earthbound ponies. But as their interest split off into different areas of the land, the ones who stayed behind to graze the land became the strong and versatile Earthpony, the ones that dreamed of taking to the sky eventually grew wings and became the Pegasi, and the ones that strayed to the magical forests grew magically infused horns and became the Unicorn. Several other ponykind tribes have been found throughout the world of Equis
 
 Ponykind are usually able to specialize into their own character trait, usually becoming part of their cutiemark, representing an unique destiny or purpose. 
@@ -42,7 +42,7 @@ While many ponies are content to live quiet lives of productivity, the burning u
 
 # Variations
 ## Earthpony
-<table align="right" width="300px"><tr><td><img src="http://i.imgur.com/SrNEraD.png" /><br/><span>Female Earthpony</span></td></tr></table>
+<img align="right" src="http://i.imgur.com/SrNEraD.png" width="300px" />
 Hearty and fun loving in nature, the most common type of pony in all of Equestria are the Earthponies. Blessed with a natural affinity towards plants and animals, Earthponies make up for their lack of wings and magic horns with their extreme versatility. From world-class bakers to the most daring explorers of the Everfree forest, Earthponies excel at whatever they put their hearts to (no matter what that might be). 
 
 Earthponies are tough and dependable, quick to help, fun to be around and smart as can be. Unable to fly or use magic, Earthponies have thrived in Equestria thanks to their ability to specialize in almost any field. With natural predilection towards being kind and helpful, Earthponies often put the needs of others before their own. Never one to leave a friend in need, Earthponies are companions that can help out in a bind but know when to cut loose and throw a party.
@@ -51,7 +51,7 @@ Earthponies are tough and dependable, quick to help, fun to be around and smart 
 As varied as these ponies themselves, the physical characteristics of an Earthpony are as varied and unique as they are. From warm and earthen colors to pale and floral colors, Earthponies display the widest variation in coat colors.
 
 ### Society
-<table align="right" width="300px"><tr><td><img src="http://vignette4.wikia.nocookie.net/mlp/images/d/d4/Golden_Delicious_ID_S3E08.png/revision/latest/scale-to-width-down/349?cb=20140712194015" /><br/><span>Male Earthpony</span></td></tr></table>
+<img align="right" src="http://vignette4.wikia.nocookie.net/mlp/images/d/d4/Golden_Delicious_ID_S3E08.png/revision/latest/scale-to-width-down/349?cb=20140712194015" width="300px" />
 Earthpony society is the longest held government in all of Equestria. Many of the towns and cities throughout Equestria were settled by Earthponies and their style of democracy with a mayor in charge of the region is the most common. Earthponies generally fill roles in the industrial and agricultural fields.
 
 ### Relations
@@ -75,7 +75,7 @@ Names are commonly either one word or a combination of two and are not necessari
 > * Sturdy: Earth Ponies receive a +4 racial bonus to resist bull rushes and being knocked prone.
 
 ## Pegasus
-<table align="right" width="300px"><tr><td><img src="http://i.imgur.com/Wur7IIu.png" /><br/><span>Male Pegasus</span></td></tr></table>
+<img align="right" src="http://i.imgur.com/Wur7IIu.png" width="300px" />
 
 Children of the sky, Pegasi are gifted with the ability of flight. Pegasi relish in their air found freedom, and a large portion of them never even set foot on solid ground. Pegasi are very impulsive and in a constant state of flux, keeping nothing the same save for friends. Because  of this, many see Pegasi as nothing mare than chasers of fancy and ponies prone to changing sides at a moment's notice. In charge of the weather services, Pegasi are the only Ponies that are able to control the weather, building complex factories and cities high in the clouds, out of reach of all the other races. Despite this, Pegasi are loyal companions and kindhearted creatures, traits that are good in any adventurer.
 
@@ -83,7 +83,7 @@ Children of the sky, Pegasi are gifted with the ability of flight. Pegasi relish
 Pegasus ponies are of the same approximate size of Earthponies, but of leaner build. All Pegasi have a pair of wings growing out of their backs, from which they get their name. The coats of Pegasus ponies tend to be dark, with brown and gray being the most common colors, and blue and white being the next most conventional. The manes of Pegasi can vary wildly from a simple brown or black to a whole rainbow of colors on a single Pegasus.
 
 ### Society
-<table align="right" width="300px"><tr><td><img src="http://vignette1.wikia.nocookie.net/mlp/images/5/5b/Flitter_standing_CROPPED.png/revision/latest/scale-to-width-down/429?cb=20130528124239" /><br/><span>Female Pegasus</span></td></tr></table>
+<img align="right" src="http://vignette1.wikia.nocookie.net/mlp/images/5/5b/Flitter_standing_CROPPED.png/revision/latest/scale-to-width-down/429?cb=20130528124239" width="300px" />
 Most Pegasi live amongst the clouds in large cities built right into the floating masses. Thanks to the Pegasi's ability to walk on fog and vapor, they are able to construct nearly anything on top of clouds. Living miles in the sky, all Pegasi learn to fly at an early age and those that don't are often found taking residence in Earthpony settlements. Pegasi tend to find work in the weather business as a cloud chaser or rainmaker, while a select few have the flying talent to become stunt performers. Those that do are help upon in the highest of esteem, as to become a flying master is the highest honor a Pegasi can attain.
 
 ### Relations
@@ -113,7 +113,7 @@ Names are commonly either one word or a combination of two and are not necessari
 > * These racial traits replace the normal pony attribute modifiers and the Earth-Bound trait.
 
 ## Unicorn
-<table align="right" width="300px"><tr><td><img src="http://i.imgur.com/ZWODyl5.png"  width="300px"/><br/><span>Female unicorn casting magic</span></td></tr></table>
+<img align="right" src="http://i.imgur.com/ZWODyl5.png" width="300px" />
 
 The embodiment of all things magic, Unicorns are a race of intelligent and wise creatures. Unicorns value order and beauty, often finding solace in learning or organizing a team. While most Unicorns use their magic well and are helpful to the town they live in, a select few see themselves as a superior race, using their power in attempts to control other ponies.
 
@@ -121,7 +121,7 @@ The embodiment of all things magic, Unicorns are a race of intelligent and wise 
 A Unicorn's defining feature is the horn growing from the center of its head. The source of the Unicorn's magic, the horn glows a vibrant shade of the Unicorn's mane when casting a spell. The coat of a Unicorn is generally a cool color such as purple, blue, or white, their manes also following this color scheme. Unicorn clothing often accentuates the horn of the wearer and draws its themes from the stars of a clear night sky, if they choose to wear anything.
 
 ### Society
-<table align="right" width="300px"><tr><td><img src="http://vignette3.wikia.nocookie.net/mlp/images/9/9b/Fancy_Pants_ID_S5E10.png/revision/latest/scale-to-width-down/353?cb=20160326011020" /><br/><span>Male noble unicorn</span></td></tr></table>
+<img align="right" src="http://vignette3.wikia.nocookie.net/mlp/images/9/9b/Fancy_Pants_ID_S5E10.png/revision/latest/scale-to-width-down/353?cb=20160326011020" width="300px" />
 The society of the Unicorns is one of thought and patience. Most Unicorns are for example researchers, artists or nobles, choosing to use their inborn magic to grace the world with beauty and knowledge. Since they can use items with a finesse that no other pony can achieve, Unicorns are the best at detailed work.
 
 ### Relations
@@ -152,14 +152,14 @@ Names are commonly either one word or a combination of two and are not necessari
 > * These racial traits replace the normal pony attribute modifiers and the Earth-Bound trait.
 
 ## Changeling
-<table align="right" width="450px"><tr><td><img src="http://i.imgur.com/4frsPOi.png" /><br/><span>Evil changeling horde</span></td></tr></table>
+<img align="right" src="http://i.imgur.com/4frsPOi.png" width="300px" />
 Changelings have been the black sheep in the ponykind family for a long time. Under the rule of Queen Chrysalis, they were known as black-carapace bug-like ponies that shapeshifted into a loved pony to feed off the love that particular pony receives. It wasn't until the great King Thorax, with the help of Twilight Sparkle's assistant Spike, who introduced the power of friendship to the hive, that they all reformed into their more friendly-looking counterparts.
 
 ### Physical Description
 The black-carapace changelings are very bug like ponies, with fangs and long forked tongues, and holes through their legs. A Changeling’s eyes, wings, and carapace often share the same color, ranging for dark reds, greens, and even yellows. They all seem to have translucent wings and horns like a unicorn, but this is merely a nature of their shape-shifting ability. Just like the three main tribes of there are changelings that can cast magic, those that can fly, and those that do well on the ground. After the changeling reformed into less hideous looking bugs ponies, their new carapace color and eye colors can take a myriad of new colors. The carapace usually taking a green, teal or orange shade, while the eyes take on a more red or blue shade. Their wings take on a more dragon-fly look and their tongues turn into more that of a pony.
 
 ### Society
-<table align="right" width="450px"><tr><td><img src="http://i.imgur.com/Tph9bEy.png" /><br/><span>Changeling horde after being turned good</span></td></tr></table>
+<img align="right" src="http://i.imgur.com/Tph9bEy.png" width="300px" />
 The hive of former queen Chrysalis was based around the gathering of love and friendship for nourishment, which means that societal formation was very limited, every changeling was trained for battle much like the ancient Pegasi. Now with their new-found power of sharing and friendship, they have a lot of society and civilization to catch up on. And for the few remaining black-carapace changeling, society is something to be feared and hated. There has been a severe lack of female changelings for a long time, and that's because Chrysalis would kill them in secret before their hatching, to prevent a new queen taking her place. But with Chrysalis gone, there have been nothing preventing the female changelings from hatching recently, creating yet more confusion for the previous changelings, as they would've gone a couple of generations without ever seeing a female other than Chrysalis.
 
 ### Relations
@@ -190,14 +190,14 @@ Names are commonly one word.  Other ideas: [Insect Names](http://www.fantasyname
 > * These racial traits replace the Unique Destiny trait.
 
 ## Crystal Pony
-<table align="right" width="450px"><tr><td><img src="http://i.imgur.com/bOVmW3D.png" /><br/><span>Two crystal ponies and a unicorn admiring the statue of Spike the Hero</span></td></tr></table>
+<img align="right" src="http://i.imgur.com/bOVmW3D.png" width="450px" title="Spike the Hero" />
 You are tied to and appear to be made of Crystal stones as much as fur and flesh. The history of the Crystal Empire has been a sad one, with the banishment by King Sombra's curse for over a thousand years being the epitome of it all. And since its return has been under the imminent threat of the dark king again. But thanks to the help of the six bearers of harmony and Spike the Hero who restored the Crystal Heart to its rightful place, the Crystal ponies managed to fight back King Sombra and his dark magic, using their power of hope. Due to this thousand year disappearance, a lot have changed in the world around you, and it's time for the Crystal ponies to explore what, to them, is the future. Due to the ascension of the Crystal Princess Cadence, they too were at a loss of a ruler, which right now is being managed by her husband Shining Armor and his Unicorn assistant Sunburst while the new crystal princess Flurry Heart grows up.
 
 ### Physical Description
 The first thing you notice of a Crystal Pony is the curious coat that shimmer like a crystal, but in any other aspect, they appear to look like any other Earthpony.
 
 ### Society
-<table align="right" width="450px"><tr><td><img src="http://i.imgur.com/doZVt7y.png" /><br/><span>Fluttershy prancing with the tiny ewes</span></td></tr></table>
+<img align="right" src="http://i.imgur.com/doZVt7y.png" width="450px" title="Tiny ewes" />
 Due to the thousand years of loss of time, the society of the Crystal ponies can be seen as rather old fashioned. Their idea of a fun time is holding jousting competitions, sweets made of crystal berries, a strange instrument called a crystal flugelhorn that everyone likes to play and a petting zoo with tiny Ewes.
 
 ### Relations
@@ -210,7 +210,7 @@ Crystal ponies are usually very goodhearted to a fault, often naively believing 
 While it's unusual for Crystal ponies to wish to leave the Crystal Empire, they most certainly are able to. Their ability to inspire hope make them excellent bards and their practice with jousting probably gives them an edge with a lance.
 
 ### Names
-Other ideas: [Jewelry Names](http://www.fantasynamegenerators.com/jewelry-names.php), [Gem/Mineral Names](http://www.fantasynamegenerators.com/gem-mineral-names.php)
+Other ideas: [Jewlery Names](http://www.fantasynamegenerators.com/jewelry-names.php), [Gem/Mineral Names](http://www.fantasynamegenerators.com/gem-mineral-names.php)
 
 **Male names**: Bright, Crystal, Ivory, Knight, Glass, Zircon, Frosty<br /> 
 **Female names**: Amber, Amethyst, Jade, Sapphire, Golden, Rose<br />
@@ -225,14 +225,14 @@ Other ideas: [Jewelry Names](http://www.fantasynamegenerators.com/jewelry-names.
 > * These racial traits replace the Unique Destiny trait.
 
 ## Bat Ponies
-<table align="right" width="300px"><tr><td><img src="http://i.imgur.com/2CpCvgF.png" /><br/><span>Female bat pony</span></td></tr></table>
+<img align="right" src="http://i.imgur.com/2CpCvgF.png" width="300px" />
 One of the lesser known races to Pony kind, Bat Ponies are dark, mischievous, and mysterious. Bat Ponies often only come out during the nighttime, gathering food and resources for their subterranean homes before the dawn. Created by Luna in the Old Age, Bat Ponies are a cross between bats and equines, making them highly perceptive, and very quiet. Bat Ponies enjoy elaborate pranks, puns, and general immature humor. Though they were once a tool of war, and an enemy to Equestria, their past actions were forgotten long ago, and their legend has been lost to time.
 
 ### Physical Description
 A pair of small bat wings sprout from a Bat Pony’s back when they reach childhood, letting them glide short distances. Bat Ponies are often dark in color, bearing shades of grey, purple, and midnight blue. A Bat Pony’s mane also follows these themes, though sometimes lighter in color. The eyes of a Bat Pony are slitted vertically, and often a very vivid color such as red, yellow, pink, or emerald. Violet-eyed Bat Ponies are very rare, and are least affected by the sun's blinding rays. The tips of a Bat Pony’s ears are accented by small tufts of fur, letting them easily gauge wind speed.
 
 ### Society
-<table align="right" width="300px"><tr><td><img src="http://i.imgur.com/jBRGbyc.png" /><br/><span>Male bat pony, part of Luna's night guard</span></td></tr></table>
+<img align="right" src="http://i.imgur.com/jBRGbyc.png" width="300px" />
 Bat Ponies live in massive underground cities they call “Nexea”. Using sunclocks, they gauge the time of day, planning their next harvest of fruit, water, and wood. Though they look menacing, Bat Ponies are strictly vegetarian, living off of subterranean mushrooms and whatever they can find on the surface. Food, weapons, and other resources act as currency in the Nexea, forcing everypony to trade and barter. Bat Ponies will often mock each other and plan pranks that could play out for weeks, but always in good fun. Those who make a Bat Pony crossed will face much more intense mischief.
 
 ### Relations
@@ -258,7 +258,7 @@ always counted as class skills.
 > * This replaces Earth-Bound.
 
 ## Zebra
-<table align="right" width="300px"><tr><td><img src="http://i.imgur.com/r0RG0il.png" /><br/><span>Zecora the Zebra</span></td></tr></table>
+<img align="right" src="http://i.imgur.com/r0RG0il.png" width="300px" />
 Originally from Zebrica, also known as Numbani, the Zebras have led a hard and nomadic life. Starting out as one of the many races of the running lands, they were a very young race compared to all the others. Due to their pride and arrogance, they came to clash with the Lions who had been trying to keep order among them, eventually coming to a coup d'etat. When this failed they were ejected from the running lands and had to move throughout the five areas of Zebrica, having to survive the blistering heat of the death road. They lost many along the way, but finally reached the mystical race of the Sphinx in the valley of rivers who took them in for a while. From the Sphinx they adopted the cultural habits and early understanding of magic. An understanding that was eventually broadened by the great spiders Anansi, of the forest of webs, which they reached after enduring the hardships of the ashen planes. But after many generations of time together, the ancient Anansi in their great wisdom knew the destiny of the Zebras lay elsewhere, and reluctantly bade their new friends to return to the lands of their birth once more. 
 
 Their welcome back in their homeland was less than happy. Not only did the creatures of the savannah remember their treachery, they were also suffering from a severe drought. The Lion king eventually decreed that if they could solve the problem of the drought, they would be allowed back, otherwise they would be cast out into the death road once more. Thanks to the lodestones they got from the Ashen Planes, they located a source of water in the mother mountains, Zacas the Clever were able to convince the Lion king to let them pass into the holy mountains, and eventually managing to allow the mother mountain to release her flow of water again. This story is well known as the Legend of Zacas the Clever.
@@ -296,24 +296,24 @@ Zebra appear to only have a single name. I used a name generator, and made them 
 > * This replaces Earth-Bound.
 
 ## Kirin
-<table align="right" width="300px"><tr><td><img src="http://i.imgur.com/2JEB0zR.png" /><br/><span>Female Fire Kirin</span></td></tr></table>
+<img align="right" src="http://i.imgur.com/2JEB0zR.png" width="300px"/>
 A race of ponies from the distant land of the mystical east, Neighpon, whose blood became mixed with that of the dragons of their home and over time developed them into who they are now. A somewhat mysterious race, soft spoken and with powers over one of the four elements fire, water, earth, and air though a race few gain dragon’s seemingly ancient lifespan. They all have slight personality differences but all share the stubbornness and pride of dragons, often seeming to stand above those not of their race. Yet others prefer learning magic that taps into the world around them, that of the elements, and the roles of scholars and warriors.
 
 ### Physical Description
 Kirin are either born with two antlers or a centered horn, both variations work a lot like the Unicorn horn. They have long tails which end in a tuft of fur in the same color as its mane. It's coat is partially scaled like that of a dragon, and colored by the element they are bound to. The more vibrant reds, yellows, and oranges of fire Kirin or that of the softer, deeper blues and sea greens of water Kirin. There are the darker and richer greens and earthen browns of earth Kirin with the wind swept lighter colors of air Kirin.
 
 ### Society
-<table align="right" width="300px"><tr><td><img src="http://i.imgur.com/oCU4znr.png" /><br/><span>Male Earth Kirin</span></td></tr></table>
-The Kirin have split their land of Neighpon into four Kirin Kingdoms (DM note, it's actually five, but I had to adjust to the pathfinder elements) ruled by the elemental council, each nation with their own culture and society. The council is made up of elders, each one representing an element, Fire, Water, Earth or Air. When an elder is appointed to the council, they abandon their previous name and take up the name of their element.
+<img align="right" src="http://i.imgur.com/oCU4znr.png" width="300px"/>
+The Kirin have split their land of Neighpon into four Kirin Kingdoms ruled by the elemental council, each nation with their own culture and society. The council is made up of elders, each one representing an element, Fire, Water, Earth or Air. When an elder is appointed to the council, they abandon their previous name and take up the name of their element.
 
 ### Relations
 In the year 412 ce, the first ambassador, a descendant of the elemental council, traveled by boat to Equestria and made great allies to the ponies. Almost all Kirin in Equestria are descendants of those Kirin that boarded that boat, since the travel is so treacherous, it is rarely made for anything but the most important transports.
 
 ### Alignment and Religion
-Kirin are considered very goodhearted, and usually demand retribution from evildoers, but some enjoy a mischievous, harmless, prank every so often. The Kirins don't particularly put their faith in a god, and instead opting to meditate and reading or chanting scriptures. The Kirin that have become more accustomed to the society of Equestria may enjoy following the churches of Celestia, Luna or Cadance.
+Kirin are considered very goodhearted, and usually demand retribution from evildoers, but some enjoy a mischievous, harmless, prank every so often. The Kirins don't particularly put their faith in a god, and instead opting to meditate and reading or chanting scriptures. The Kirin that have become more accustomed to the society of Equestria may enjoy following the churches of Celestia, Luna and Cadance.
 
 ### Adventurers
-<table align="right" width="300px"><tr><td><img src="http://pre10.deviantart.net/8e33/th/pre/f/2015/163/2/2/no_more_mrs__nice_kirin_by_faith_wolff-d8x1wuo.png" /><br/><span>Elder Earth</span></td></tr></table>
+<img align="right" src="http://pre10.deviantart.net/8e33/th/pre/f/2015/163/2/2/no_more_mrs__nice_kirin_by_faith_wolff-d8x1wuo.png" width="300px"/>
 The powerful elemental magic of the Kirin make them excellent wizards and sorcerers (they don't have to be the elemental bloodline) and their natural curiosity drives them to explore and figure out puzzles. You will most likely be born as a descendant of the ambassadors and live in Equestria, never having seen your ancestral homeland, and may want to find a way to get back there.
 
 ### Names
