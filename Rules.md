@@ -20,7 +20,7 @@
   * For Negative magic (witch) a focus such as an amulet filled with negative magic can perform the Somatic part for you. 
 
 # Cutiemark
-<div align="right" width="300px"><img width="300px" src="http://i.imgur.com/jnaf9XR.png" /><br/><span>The cutiemarks of the six original bearers of harmony</span></div>
+<table align="right" width="300px"><tr><td><img width="300px" src="http://i.imgur.com/jnaf9XR.png" /><br/><span>The cutiemarks of the six original bearers of harmony</span></td></tr></table>
 All ponykind with the racial trait Unique Destiny gain a Cutiemark when they discover their special talent. Cutiemarks appear on the flank, and can take an unlimited number of shapes and colors, most being relatively simple and can range from very literal to very abstract. The Cutiemark is also often tied to the name or coat-color of the pony and is sometimes hereditary by theme. All Cutiemarks are always tied to their special talent. For example, a filly who is good at baking may receive a Cutiemark that depicts a loaf of bread or an oven dial. Additionally, chosen talents are not affected by Non-Dexterous.
 
 ## Choosing a Cutiemark
