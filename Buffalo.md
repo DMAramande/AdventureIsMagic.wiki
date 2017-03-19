@@ -1,5 +1,5 @@
 # Buffalo
-<table align="right" width="450px"><tr><td><img src="http://i.imgur.com/YPkToCK.png" width="450px" /><br/><span>Buffalo stampede with a Chief and his daughter in front</span></td></tr></table>
+<table align="right" width="450px"><tr><td><img src="http://i.imgur.com/YPkToCK.png" /><br/><span>Buffalo stampede with a Chief and his daughter in front</span></td></tr></table>
 DM Note: They are technically Bison, but everyone calls them Buffalo.
 
 Buffalo are a proud and free race that roam the rocky canyons around Appleoosa. They have migration paths that they stampede through as a tradition. In a conflict with ponies, one herd's migration path happened to go right through the place where Appleoosa was being built and this caused a lot of misunderstanding and problems. The ponies needed the area to grow their apple trees and the buffalo were unable to change their path. The ponies used catapults that fired apple pies to defend their new land as the Buffalo herd made their stampede. Thankfully, the conflict ended peacefully with only a few pies in the face of buffalo, the chief being one of them. The chief was so impressed with the taste of the pie, he suddenly declared that they would change their path to follow a road built through the apple orchard, in exchange pies when they passed through.

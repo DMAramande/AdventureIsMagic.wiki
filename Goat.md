@@ -1,5 +1,5 @@
 # Goat
-<table align="right" width="300px"><tr><td><img src="http://i.imgur.com/8QJD9nA.jpg" width="300px" /><br/><span>Playful male goat</span></td></tr></table>
+<table align="right" width="300px"><tr><td><img src="http://i.imgur.com/8QJD9nA.jpg" /><br/><span>Playful male goat</span></td></tr></table>
 
 Goats are oddly enough a rare sight in Equestria, at least when it comes to the grassy planes that the ponies wander. Instead, they inhabit the mountains to the north. They live in large clans and rarely leave the mountains unless they have a good enough reason. Whenever they don't have charging competitions in a show of power, they spend their time in contemplation over the mystical magic of their horns and the nature around them. Sometimes the charging competitions they have are duels between leaders of different clans, this tradition remains, despite the ability to now wield swords with their horn magic.
 
@@ -10,7 +10,7 @@ They are the same size as ponies, but all sport horns and males with beards, as 
 The goats are a meritocracy; breeding takes a second seat to ability and achievement. Hence, returning adventurers with discoveries to share and exploits to recount are treated with admiration and respect. The ruling caste of goats are those whose accomplishments the community most respects. Goats who wish to become leaders may sound like braggarts to foreign ears, as they glorify the virtues of their deeds, but that is the goat way. Their buildings are often built right into the side of the mountains, which make them unreachable for anyone who can't walk the steep cliffs, or fly. Guests who happen to be able to do neither are often carried up by friendly goats, or pulley systems.
 
 ### Relations
-<table align="right" width="300px"><tr><td><img src="http://i.imgur.com/xwKDKfT.png" width="300px" /><br/><span>Female goat casting magic</span></td></tr></table>
+<table align="right" width="300px"><tr><td><img src="http://i.imgur.com/xwKDKfT.png" /><br/><span>Female goat casting magic</span></td></tr></table>
 Goats have been and remain neutral in most dealings with the outside world. They prefer to keep to themselves, but have been known to make contact with other races. They are most friendly with ponykind, their cousins by hooves, and welcome the interaction should one decide to venture into a goat town. Few Goats outside of the Order(see Adventurers) venture far from one of the cities, though the young are prone to wanderlust.
 
 ### Alignment and Religion
