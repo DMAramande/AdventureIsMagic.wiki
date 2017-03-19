@@ -3,7 +3,7 @@
 * [Cutiemark](#cutiemark)
 
 # Fingerless
-<table align="right" width="300px"><tr><td><img src="http://i.imgur.com/3MewdI6.png" /><br/><span>Hooves are Weird</span></td></tr></table>
+<table align="right" width="300px"><tr><td><img width="300px" src="http://i.imgur.com/3MewdI6.png" /><br/><span>Hooves are Weird</span></td></tr></table>
 
 * Ring slot magic items automatically adjust to fit, becoming anklets that otherwise function normally. 
   * Horned creatures may put rings on their horns, but only two rings have effect at any one time, otherwise this is purely for decoration and does not give any benefits.
@@ -20,7 +20,7 @@
   * For Negative magic (witch) a focus such as an amulet filled with negative magic can perform the Somatic part for you. 
 
 # Cutiemark
-<table align="right" width="300px"><tr><td><img src="http://i.imgur.com/jnaf9XR.png" /><br/><span>The cutiemarks of the six original bearers of harmony</span></td></tr></table>
+<table align="right" width="300px"><tr><td><img width="300px" src="http://i.imgur.com/jnaf9XR.png" /><br/><span>The cutiemarks of the six original bearers of harmony</span></td></tr></table>
 All ponykind with the racial trait Unique Destiny gain a Cutiemark when they discover their special talent. Cutiemarks appear on the flank, and can take an unlimited number of shapes and colors, most being relatively simple and can range from very literal to very abstract. The Cutiemark is also often tied to the name or coat-color of the pony and is sometimes hereditary by theme. All Cutiemarks are always tied to their special talent. For example, a filly who is good at baking may receive a Cutiemark that depicts a loaf of bread or an oven dial. Additionally, chosen talents are not affected by Non-Dexterous.
 
 ## Choosing a Cutiemark
