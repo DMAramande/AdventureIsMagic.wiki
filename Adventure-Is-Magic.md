@@ -108,10 +108,10 @@ With the leadership of the country and other royal duties, the six ponies has no
 ## Religion
 ### Good gods
 * Celestia (Sun) [LG]
-* Luna (Moon) [CG]
 * Cadance (Love) [NG]
-* Zeus (Air) [CG]
 * Hephaestus (Fire) [NG]
+* Luna (Moon) [CG]
+* Zeus (Air) [CG]
 
 ### Neutral gods
 * Unspoken (Death) [LN]
