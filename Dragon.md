@@ -3,10 +3,11 @@
 
 Both rare and powerful, Dragons are a force to be reckoned with. Dragons live high in the mountains where they can be at peace from the annoying races below. Although they can live for hundreds of years, gathering ancient arcane knowledge, all Dragons are prone to greed. Most elder Dragons are hidden away within the mountains themselves, hoarding entire cities of treasure. But from the fire and ash of greed and disdain, some Dragons wish to set themselves apart. Some get curious of the little ponies below, breaking away from their kin in search of something more.
 
-###Physical Description
+### Physical Description
 Most young Dragons stand as tall as a pony with scales that widely vary in color. Spines, spikes, or fins may dot the body of a Dragon, often contrasting to the color of their scales. When a Dragon reaches adolescents, they grow a pair of wings that allow them to fly, though not as dexterous as a Pegasi or Griffon.
 
-###Society
+### Society
+<img align="right" src="http://pre02.deviantart.net/ead7/th/pre/f/2017/058/f/e/embers_by_tsitra360-db0nipk.jpg" width="400px" title="Dragon Lord Ember" />
 Dragon society consists of large nests built into huge mountains, housing 5 to 10 families each. Nest leaders are often powerful, experienced adults who protect the nest with frightening efficiency. Elder Dragon leaders are almost unheard of, due to most of them breaking under greed. Even so, nests lead by Elder Dragons are as close to “settlements” as Dragon society can get.
 
 ### Relations 
