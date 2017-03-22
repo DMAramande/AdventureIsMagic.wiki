@@ -4,7 +4,7 @@
 Both rare and powerful, Dragons are a force to be reckoned with. Dragons live high in the mountains where they can be at peace from the annoying races below. Although they can live for hundreds of years, gathering ancient arcane knowledge, all Dragons are prone to greed. Most elder Dragons are hidden away within the mountains themselves, hoarding entire cities of treasure. But from the fire and ash of greed and disdain, some Dragons wish to set themselves apart. Some get curious of the little ponies below, breaking away from their kin in search of something more.
 
 ### Physical Description
-Most young Dragons stand as tall as a pony with scales that widely vary in color. Spines, spikes, or fins may dot the body of a Dragon, often contrasting to the color of their scales. When a Dragon reaches adolescents, they grow a pair of wings that allow them to fly, though not as dexterous as a Pegasi or Griffon.
+Most young Dragons stand as tall as a pony with scales that widely vary in color. The more vibrant reds, yellows, and oranges of fire Dragon or that of the softer, deeper blues and sea greens of water Dragon. There are the darker and richer greens and earthen browns of earth Dragon with the wind swept lighter colors of air Dragon. Spines, spikes, or fins may dot the body of a Dragon, often contrasting to the color of their scales. When a Dragon reaches adolescents, they grow a pair of wings that allow them to fly, though not as dexterous as a Pegasi or Griffon.
 
 ### Society
 <img align="right" src="http://pre02.deviantart.net/ead7/th/pre/f/2017/058/f/e/embers_by_tsitra360-db0nipk.jpg" width="400px" title="Dragon Lord Ember" />
@@ -22,23 +22,24 @@ Dragons who decide to adventure outside of the nest do so for greed, or simple c
 ### Names
 Names are commonly one word. Other ideas: [Bounty Hunter Names](http://www.fantasynamegenerators.com/bounty-hunter-names.php)
 
-**Male names**: Talon, Tooth, Brute, Snake, Smoke<br />
+**Male names**: Talon, Tooth, Brute, Snake, Smoke <br />
 **Female names**: Angel, Azure, Fable, Mischief <br />
 **Unisex names** Silver, Faze, Blaze, Paradox
 
 > ### Dragon Racial Traits.
 > Total: 12rp 
 >
-> * (2rp)Type: Fey(Fire Dragon)
+> * (2rp)Type: Fey(Dragon)
+>   * Pick an Element and Energy type: Fire (fire), Water (cold), Earth (acid), or Air (electricity)
 > * (0rp)Ability Scores: +2 Strength, +2 Charisma, -2 Dexterity (Dragons are strong and exude presence, but they are not quick.)
 > * (0rp)Medium: Dragons are medium creatures and have no bonuses or penalties due to their size.
 > * (1rp)Base Speed: (Normal and Steady) Dragons have a base speed of 30ft, and their speed is never modified by encumbrance or armor.
 > * (1rp)Darkvision: Dragons can see perfectly in the dark up to 60 feet.
-> * (1rp)Dragon Breath: Dragons can release a 20ft line of fire once per day that deals 1d6 points of damage /2 levels (max 10d6). 
+> * (1rp)Dragon Breath: Dragons can release a 20ft line of their energy type once per day that deals 1d6 points of damage /2 levels (max 10d6). 
 >   * All creatures within the affected area must make a Reflex saving throw to avoid taking damage. 
 >   * The save DC against this breath weapon is 10 + 1/2 the user's character level + the user's Constitution modifier. 
 >   * Those who succeed at the save take no damage from the attack.
-> * (3rp)Thermic Scales: Dragons receive +1 natural armor to AC and have fire resistance 5.
+> * (3rp)Thermic Scales: Dragons receive +1 natural armor to AC and have resistance 5 towards their own energy type.
 > * (3rp)Dragon Immunities: Dragons are immune to magical sleep effects and paralysis effects.
 > * (-6rp)Late Bloomer: Dragons grow their wings at level 8.
 > * (3rp)Gliding: Dragons can use their wings to glide, negating damage from a fall of any height and allowing 20 feet of forward travel for every five feet of descent, gliding at a speed of 40 feet with average maneuverability.
