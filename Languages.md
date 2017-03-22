@@ -1,7 +1,7 @@
 # Introduction
 Languages work a bit differently in the world of Equis, than they do in original Pathfinder. If you want to learn a language, it's most common to be able to learn Major race languages, to be able to communicate with other "Intelligent" creatures. These are written and spoken languages that can be taught through reading books, or learning it from an elder (with the exception of druidic, which still has to be learned as a Druid and is only spoken). 
 
-Regional Creature languages are only spoken, and can only be learned by spending a lot of time with creatures of that origin, you'll have to have a good reason for knowing these languages. For example Fluttershy's cutiemark talent is to speak with critters, so she can speak and understand Terran, Natura and Auran. 
+Regional Creature languages are only spoken, and can only be learned by spending a lot of time with creatures of that origin, you'll have to have a good reason for knowing these languages. For example Fluttershy's cutiemark talent is to speak with critters, so she can speak and understand Terran, Natura and Auran. A dragon might live in or near a volcano and is familiar with Ignan, while a dragon housed in a mountain might have learned Ourean.
 
 Realm Languages are not something you can learn as a starting language. It requires the interference of a god to allow someone to learn one of them, and you'll have a difficult time trying to convince them to teach it to you.
 
@@ -11,7 +11,7 @@ Realm Languages are not something you can learn as a starting language. It requi
 * Nightmare has dominion over the shadow realm, and speaks Erebus. 
 * Unspoken can speak Thanatos and has dominion of the Death realm.
 
-# Major race languages
+# Major Race languages
 | Language | Origin | Speakers |
 | --- | --- | --- |
 | Equestrian | Equestria | All inhabitants of Equestria speak this language, it's considered the common speech for most of the known world. |

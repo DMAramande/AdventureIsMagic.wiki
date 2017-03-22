@@ -9,9 +9,10 @@
   * Horned creatures may put rings on their horns, but only two rings have effect at any one time, otherwise this is purely for decoration and does not give any benefits.
 * Any worn magical hand slot items (gloves, gauntlets, etc.) adapt to cover the forehooves.
 * Any worn magical foot slot items (boots, shoes, etc.) adapt to cover the hindhooves.
-* They may use horseshoe items, but doing so occupies the foot slot, preventing boots, shoes, and other such things.
+* They may use horseshoe items, but doing so occupies the foot, or hand slots, preventing boots, shoes, and other such things.
 * Ponies may wield/use items with their mouth as if their primary hand.
-  * A two handed weapon can be wielded in the mouth for a -2 penalty to Attack rolls
+  * A two handed weapon can be wielded in the mouth for a -2 penalty to Attack rolls.
+  * A check usually needing fingers take a -5 penalty unless using specialty tools.
 * Touch attacks can be made with horn. There is no mechanical benefit to this and it resolves exactly the same as a humanoid touch with a finger.
 * Unarmed attacks from ponies can come in the form of teeth, slams, or front hooves. They do normal damage for an unarmed adventurer of medium size and are resolved entirely as unarmed, not natural, attacks.
 * Somatic components are handled with the Horned racial trait. 

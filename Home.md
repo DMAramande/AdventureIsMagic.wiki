@@ -9,7 +9,7 @@ It is the year 1280 ce, and Adventure is Magic.
 * 25 point buy
 * 20000 starting gold
 * First lvl HP = HD * 4, following levels is average HD
-
+* 1 free Trait
 
 # Races and Classes
 
