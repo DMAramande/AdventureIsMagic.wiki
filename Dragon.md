@@ -20,25 +20,30 @@ Young Dragons who enter a civilized society find it difficult to adapt to social
 Dragons who decide to adventure outside of the nest do so for greed, or simple curiosity. Fame is a rare goal for a Dragon, as it is an alien concept to them. Adventuring to help others is also quite rare since Dragons disdain almost all other races. Due to the Dragons resilient scales and dangerous breath weapon, they are usually Fighters or Barbarians, but they are often magically gifted and enjoy becoming powerful casters.
 
 ### Names
-Names are commonly either one word. Other ideas: [Bounty Hunter Names](http://www.fantasynamegenerators.com/bounty-hunter-names.php)
+Names are commonly one word. Other ideas: [Bounty Hunter Names](http://www.fantasynamegenerators.com/bounty-hunter-names.php)
 
 **Male names**: Talon, Tooth, Brute, Snake, Smoke<br />
 **Female names**: Angel, Azure, Fable, Mischief <br />
 **Unisex names** Silver, Faze, Blaze, Paradox
 
 > ### Dragon Racial Traits.
-> * Ability Scores: +2 Strength, +2 Charisma, -2 Dexterity (Dragons are strong and exude presence, but they are not quick.)
-> * Medium: Dragons are medium creatures and have no bonuses or penalties due to their size.
-> * Base Speed: (Normal and Steady) Dragons have a base speed of 30ft, and their speed is never modified by encumbrance or armor.
-> * Dragon Breath: Dragons can release a 20ft line of fire once per day that deals 1d6 points of damage /2 levels (max 10d6). 
+> Total: 12rp 
+>
+> * (2rp)Type: Fey(Fire Dragon)
+> * (0rp)Ability Scores: +2 Strength, +2 Charisma, -2 Dexterity (Dragons are strong and exude presence, but they are not quick.)
+> * (0rp)Medium: Dragons are medium creatures and have no bonuses or penalties due to their size.
+> * (1rp)Base Speed: (Normal and Steady) Dragons have a base speed of 30ft, and their speed is never modified by encumbrance or armor.
+> * (1rp)Darkvision: Dragons can see perfectly in the dark up to 60 feet.
+> * (1rp)Dragon Breath: Dragons can release a 20ft line of fire once per day that deals 1d6 points of damage /2 levels (max 10d6). 
 >   * All creatures within the affected area must make a Reflex saving throw to avoid taking damage. 
 >   * The save DC against this breath weapon is 10 + 1/2 the user's character level + the user's Constitution modifier. 
 >   * Those who succeed at the save take no damage from the attack.
-> * Thermic Scales: Dragons receive +1 natural armor to AC and have fire resistance 5.
-> * Late Bloomer: Dragons grow their wings at level 8.
-> * Gliding: Dragons can use their wings to glide, negating damage from a fall of any height and allowing 20 feet of forward travel for every five feet of descent, gliding at a speed of 40 feet with average maneuverability.
-> * Flight: Dragons have a fly speed of 30 feet with clumsy maneuverability. Additionally, Dragons always treat Fly as a class skill.
-> * Language: Dragons begin play speaking Draconic and Equestrian. Dragons with high Int can learn additional languages, including Ignan (Aside from secret languages such as Druidic)
+> * (3rp)Thermic Scales: Dragons receive +1 natural armor to AC and have fire resistance 5.
+> * (3rp)Dragon Immunities: Dragons are immune to magical sleep effects and paralysis effects.
+> * (-6rp)Late Bloomer: Dragons grow their wings at level 8.
+> * (3rp)Gliding: Dragons can use their wings to glide, negating damage from a fall of any height and allowing 20 feet of forward travel for every five feet of descent, gliding at a speed of 40 feet with average maneuverability.
+> * (3rp)Flight: Dragons have a fly speed of 30 feet with clumsy maneuverability. Additionally, Dragons always treat Fly as a class skill.
+> * (1rp)Language: Dragons begin play speaking Draconic and Equestrian. Dragons with high Int can learn additional languages, including Ignan or Ourean (Aside from secret languages such as Druidic)
 
 ## Dragon Feats
 ### Draconic Defender

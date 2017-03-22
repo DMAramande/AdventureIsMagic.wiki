@@ -25,17 +25,19 @@ can become quite troublesome to their fellows. Their pride in their destiny can 
 ## Adventurers
 While many ponies are content to live quiet lives of productivity, the burning urge to make names for themselves, become rich and famous, or do battle against ancient evils drives some of their members into lives of adventure. Pony adventurers run the gamut from martial to arcane, usually following the guidance provided by their brand. Loyal to their friends, any adventuring group that accepts a pony is likely to have a companion for life.
 
-> ### Ponykind Racial Traits:
-> * Type: Fey(ponykind)
-> * Ability Scores: +4 To any attribute and -2 to its opposite (Paired as Str/Int, Dex/Wis and Con/Cha)
-> * Medium: Ponies are medium size and gain no bonuses or penalties due to their size.
-> * Fast Speed: Ponies have a base speed of 40 feet, and a bipedal speed of 20 feet.
-> * Earth-Bound: Ponies gain a +2 racial bonus on saving throws against poison, spells, and spell-like abilities, as well as Endurance as a bonus feat at 1st level.
-> * Bonus Feat: Ponies select one extra feat at 1st level.
-> * Unique Destiny: Ponies may have a [Cutiemark](Rules#Cutiemark).
-> * Fingerless: See [fingerless rules](Rules#Fingerless).
-> * Quadruped: Due to being four-legged, ponykind receive +4 racial bonus to their Combat Maneuver Defense against trip attacks and +50% carrying capacity.
-> * Languages: Ponies begin play speaking Equestrian. Ponies with high intelligence scores may choose any bonus language but secret languages, like Druidic.
+> ### Ponykind Racial Traits: 
+> Base traits: 13rp
+> * (2rp)Type: Fey(ponykind)
+> * (0rp)Ability Scores: +4 To any attribute and -2 to its opposite (Paired as Str/Int, Dex/Wis and Con/Cha)
+> * (0rp)Medium: Ponies are medium size and gain no bonuses or penalties due to their size.
+> * (1rp)Fast Speed: Ponies have a base speed of 40 feet, and a bipedal speed of 20 feet.
+> * (0rp)Low-Light Vision: Ponies see twice as far as humans in conditions of dim light.
+> * (4rp)Earth-Bound: Ponies gain a +2 racial bonus on saving throws against poison, spells, and spell-like abilities, as well as Endurance as a bonus feat at 1st level.
+> * (4rp)Bonus Feat: Ponies select one extra feat at 1st level.
+> * (4rp)Unique Destiny: Ponies may have a [Cutiemark](Rules#Cutiemark).
+> * (-6rp)Fingerless: See [fingerless rules](Rules#Fingerless).
+> * (4rp)Quadruped: Due to being four-legged, ponykind receive +4 racial bonus to their Combat Maneuver Defense against trip attacks and +50% carrying capacity.
+> * (0rp)Languages: Ponies begin play speaking Equestrian. Ponies with high intelligence scores may choose any bonus language but secret languages, like Druidic.
 
 
 ---
@@ -71,8 +73,9 @@ Names are commonly either one word or a combination of two and are not necessari
 **Unisex names**: Apple, Pear, Sprinkles, Gravel, Hooves, Hoof, Heart, Diamond, Petal, Bloom<br />
 
 > ### Alternate Race Traits
-> * Down to Earth:  If an Earth Pony is flying, she is [Shaken](http://www.d20pfsrd.com/gamemastering/conditions/#TOC-Shaken) for the duration of the flight, and 2 rounds afterwards.
-> * Sturdy: Earth Ponies receive a +4 racial bonus to resist bull rushes and being knocked prone.
+> Total: 12rp
+> * (-2rp)Down to Earth:  If an Earth Pony is flying, she is [Shaken](http://www.d20pfsrd.com/gamemastering/conditions/#TOC-Shaken) for the duration of the flight, and 2 rounds afterwards.
+> * (1rp)Sturdy: Earth Ponies receive a +4 racial bonus to their CMD when resisting bull rushes and being knocked prone.
 
 ## Pegasus
 <img align="right" src="http://i.imgur.com/Wur7IIu.png" width="300px" />
@@ -104,13 +107,14 @@ Names are commonly either one word or a combination of two and are not necessari
 
 
 > ### Alternate Race Traits
-> * Replace attribute modifiers with: +2 Dexterity, +2 Wisdom, and -2 Strength
-> * Flight: Pegasi have a fly speed of 30 feet with clumsy maneuverability.
+> Total: 17rp
+> * (0rp)Replace attribute modifiers with: +2 Dexterity, +2 Wisdom, and -2 Strength
+> * (4rp)Flight: Pegasi have a fly speed of 30 feet with clumsy maneuverability.
 >   * Pegasi cannot fly in medium or heavy armor. Nor is Quadruped bonus in effect while flying.
-> * Fly becomes a class skill.
-> * Speed Strut: Pegasi are able to move at a ground speed of 50ft by use of wings, but only in a straight line. (Once per encounter)
-> * Cloud Walker: May treat fog, or any cloud, as solid.
-> * These racial traits replace the normal pony attribute modifiers and the Earth-Bound trait.
+>   * Fly becomes a class skill.
+> * (2rp)Speed Strut: Pegasi are able to move at a ground speed of 50ft by use of wings, but only in a straight line. (Once per encounter)
+> * (2rp)Cloud Walker: May treat fog, or any cloud, as solid.
+> * (-4rp)These racial traits replace the normal pony attribute modifiers and the Earth-Bound trait.
 
 ## Unicorn
 <img align="right" src="http://i.imgur.com/ZWODyl5.png" width="300px" />
@@ -141,15 +145,16 @@ Names are commonly either one word or a combination of two and are not necessari
 **Unisex names**: Belle, Charmer, Prism, Drops, Song, Masquerade, Sparkle, Light, Glimmer, Shimmer, Twinkle, Glare
 
 > ### Alternate Race Traits
-> * Replace attribute modifiers with: +2 Intelligence or Charisma, +2 Constitution, and -2 Dexterity
-> * Unicorns with Intelligence scores of 11 or greater gain the following spell-like abilities (caster level is equal to character level): 
+> Total: 17rp
+> * (0rp)Replace attribute modifiers with: +2 Intelligence or Charisma, +2 Constitution, and -2 Dexterity
+> * (2rp)Unicorns with Intelligence scores of 11 or greater gain the following spell-like abilities (caster level is equal to character level): 
 >   * [Unseen Servant](http://www.d20pfsrd.com/magic/all-spells/u/unseen-servant/) 2/day 
 >   * [Light](http://www.d20pfsrd.com/magic/all-spells/l/light/) 3/day (must target horn) 
-> * Horned: 
+> * (4rp)Horned: 
 >   * Omits any requirement for Somatic components in spells 
 >   * +2 to Concentration checks when not casting offensively
-> * Arcane Knowledge: Unicorns receive a +2 racial bonus on Spellcraft and Knowledge (Arcana) checks. Additionally, Unicorns always treat these skills as Class Skills.
-> * These racial traits replace the normal pony attribute modifiers and the Earth-Bound trait.
+> * (2rp)Arcane Knowledge: Unicorns receive a +2 racial bonus on Spellcraft and Knowledge (Arcana) checks. Additionally, Unicorns always treat these skills as Class Skills.
+> * (-4rp)These racial traits replace the normal pony attribute modifiers and the Earth-Bound trait.
 
 ## Changeling
 <img align="right" src="http://i.imgur.com/4frsPOi.png" width="300px" />
@@ -178,16 +183,17 @@ Names are commonly one word.  Other ideas: [Insect Names](http://www.fantasyname
 **Female names**: Sylphia, Jitter <br />
 **Unisex names**: Carapace, Larva, Thorax, Pincer, Clack
 
-> Alternate Race Traits
-> * Pick between racial traits Earth-Bound, Flight or Horned
+> ### Alternate Race Traits
+> Total: 22rp (reduce?)
+> * (4rp) Pick between racial traits Earth-Bound, Flight or Horned
 > * Gain Shapeshifter subtype
-> * Change Shape, Lesser: You remember a specific ponylike creature that you can take. You gain a +10 racial bonus on Disguise checks to appear as that pony.
+> * (8rp)Change Shape, Lesser: You remember a specific ponylike creature that you can take. You gain a +10 racial bonus on Disguise checks to appear as that pony.
 >   * Once per day, a changeling can assume the appearance of a remembered pony shape and functions as per alter self for four hours; but the Changeling does not adjust its ability score.
 >   * When a target fails a saving throw against your enchantment or mind-affecting effect, gain a +1 insight bonus to attack rolls, caster level checks, and ability checks for as many rounds as the level of the spell (1 if it is not a spell).
-> * Changeling magic:
+> * (4rp)Changeling magic:
 >   * Consume Love: Every three hours, a changeling can cast [Consume Love](Spells#consume-love) to increase the duration of it's transformation magic.
 >   * Spread Love: Every three hours, a changeling can cast [Spread Love](Spells#spread-love) to increase the duration of it's transformation magic.
-> * These racial traits replace the Unique Destiny trait.
+> * (-4rp)These racial traits replace the Unique Destiny trait.
 
 ## Crystal Pony
 <img align="right" src="http://i.imgur.com/bOVmW3D.png" width="450px" title="Spike the Hero" />
@@ -217,12 +223,14 @@ Other ideas: [Jewlery Names](http://www.fantasynamegenerators.com/jewelry-names.
 **Unisex names**: Glitter, Luster, Sugar
 
 > ### Alternate Race Traits
-> * Crystalline: +2 racial bonus to Armor Class vs. rays. 
+> Total: 17rp
+> * (2rp)Crystalline: +2 racial bonus to Armor Class vs. rays. 
 >   * Once per day, a Crystal Pony can deflect a single ray attack targeted at them as if they were using the Deflect Arrows feat without the free hand requirement.
-> * Eternal Hope: Gain +2 racial bonus on saving throws against fear and despair effects. 
+> * (2rp)Eternal Hope: Gain +2 racial bonus on saving throws against fear and despair effects. 
 >   * Also, once per day, after a natural roll of 1 on a d20 roll, may re-roll and use the second result. 
-> * Gain earth subtype.
-> * These racial traits replace the Unique Destiny trait.
+> * (4rp)Crystal Resistances: Crystal Ponies have energy resistance 10 to acid and electricity.
+> * (0rp)Stonehide: Crystal Ponies have DR/5 to bludgeoning damage, but take double damage from sonic attacks.
+> * (-4rp)These racial traits replace the Unique Destiny trait.
 
 ## Bat Ponies
 <img align="right" src="http://i.imgur.com/2CpCvgF.png" width="300px" />
@@ -247,15 +255,17 @@ Whether it’s by accident or curiosity, some Bat Ponies may stray away from the
 ### Names
 
 > ### Alternate Race Traits
-> * Attribute modifiers become: +2 Constitution, +2 Charisma and -2 Wisdom
-> * Darkvision: Bat ponies can see perfectly in the dark up to 60 feet.
-> * Light Sensitivity: Lunar Ponies are [dazzled](http://www.d20pfsrd.com/gamemastering/conditions/#TOC-Dazzled) as long as they remain in an area of bright light.
-> * Flight: Bat ponies have a fly speed of 30 feet with clumsy maneuverability.
+> Total: 17
+> 
+> * (0rp)Attribute modifiers become: +2 Constitution, +2 Charisma and -2 Wisdom
+> * (2rp)Darkvision: Bat ponies can see perfectly in the dark up to 60 feet.
+> * (-1rp)Light Sensitivity: Lunar Ponies are [dazzled](http://www.d20pfsrd.com/gamemastering/conditions/#TOC-Dazzled) as long as they remain in an area of bright light.
+> * (4rp)Flight: Bat ponies have a fly speed of 30 feet with clumsy maneuverability.
 >   * Bat ponies cannot fly in medium or heavy armor. Nor is Quadruped bonus in effect while flying.
-> * Fly becomes a class skill.
-> * Moon Shadow: Lunar Ponies receive a +2 racial bonus on Stealth and Perception checks. (+3 if the moon is present) In addition, they are 
+>   * Fly becomes a class skill.
+> * (3rp)Moon Shadow: Lunar Ponies receive a +2 racial bonus on Stealth and Perception checks. (+3 if the moon is present) In addition, they are 
 always counted as class skills.
-> * This replaces Earth-Bound.
+> * (-4rp)This replaces Earth-Bound.
 
 ## Zebra
 <img align="right" src="http://i.imgur.com/r0RG0il.png" width="300px" />
@@ -288,12 +298,14 @@ Zebra appear to only have a single name. I used a name generator, and made them 
 **Unisex names**: Zanana, Zenga
 
 > ### Alternate Race Traits
-> * Attribute modifiers become: +2 Dexterity, +2 Wisdom and -2 Strength
-> * +4 racial bonus to Linguistics and gain an additional language per rank in linguistics.
-> * Natural Magic: Zebras gain a +2 racial bonus to Craft (Alchemy), and Knowledge (Nature). Additionally, they may treat these skills as class skills.
-> * Their practice with often dangerous, if effective, traditional remedies means zebras cannot accidentally poison themselves when applying poison to a blade.
-> * Languages: Zebra begin play speaking Equestrian and Zebrican. Zebras with high intelligence scores may choose any bonus language but secret languages, like Druidic.
-> * This replaces Earth-Bound.
+> Total: 14
+> 
+> * (0rp)Attribute modifiers become: +2 Dexterity, +2 Wisdom and -2 Strength
+> * (2rp)Gifted Linguist: +4 racial bonus to Linguistics and gain an additional language per rank in linguistics.
+> * (2rp)Natural Magic: Zebras gain a +2 racial bonus to Craft (Alchemy), and Knowledge (Nature). Additionally, they may treat these skills as class skills.
+> * (1rp)Poison Use: Their practice with often dangerous, if effective, traditional remedies means zebras cannot accidentally poison themselves when applying poison to a blade.
+> * (0rp)Languages: Zebra begin play speaking Equestrian and Zebrican. Zebras with high intelligence scores may choose any bonus language but secret languages, like Druidic.
+> * (-4rp)This replaces Earth-Bound.
 
 ## Kirin
 <img align="right" src="http://i.imgur.com/2JEB0zR.png" width="300px"/>
@@ -325,19 +337,19 @@ Names are commonly combination of two words, one first name for gender and one u
 
 
 > ### Alternate Racial Traits
+> Total: 17rp
 > * Type: Gains the dragon subtype
-> * Attribute modifiers become: +2 Wisdom, +2 Charisma and -2 Strength
-> * Horned: 
+> * (0rp)Attribute modifiers become: +2 Wisdom, +2 Charisma and -2 Strength
+> * (4rp)Horned: 
 >   * Omits any requirement for Somatic components in spells 
 >   * +2 to Concentration checks when not casting offensively
-> * Scaly Coat: Members of this race gain a +1 natural armor bonus to their Armor Class.
-> * In the Blood: Kirin share a bond with one of four elements
+> * (2rp)Scaly Coat: Members of this race gain a +1 natural armor bonus to their Armor Class.
+> * (2rp)In the Blood: Kirin share a bond with one of four elements
 >   * Gain the corresponding +5 resistance to either Fire (fire), Water (cold), Earth (acid), or Air (electricity) but also gain an opposite vulnerability (Fire to cold, Water to electricity, Air to acid, Earth to fire)
 >   * Gain an racial bonus equal to his Intelligence bonus on attack rolls for any spell of the corresponding element
-> * Heritage Gifts: 
->   * Based on their element, Kirin gain fast healing 2 for 1 round anytime they take damage from their element’s corresponding energy type. 
->   * Members of this race can heal up to 2 hit points per level per day with this ability, after which it ceases to function.
->   * Also, once per day as a swift action a Kirin can call on the power lurking within them to shroud its forelegs in the energy type that corresponds to their element. Unarmed strikes with its hooves (or attacks with weapons held in their hooves ([Striking Horseshoes](Special-Equipment#striking-horseshoes)) or mouth) deal +1d6 points of damage of the appropriate energy type. This lasts for 1 round per character level. The creature may end the effects of its elemental assault early as a free action.
-> * Languages: Kirin speak Kirinese instead of Equestrian. Kirin with high intelligence scores may choose any bonus language but secret languages, like Druidic.
+> * (4rp)Heritage Gifts: 
+>   * Element in the Blood: Based on their element, Kirin gain fast healing 2 for 1 round anytime they take damage from their element’s corresponding energy type. Members of this race can heal up to 2 hit points per level per day with this ability, after which it ceases to function.
+>   * Elemental Assault: Once per day as a swift action a Kirin can call on the power lurking within them to shroud its forelegs in the energy type that corresponds to their element. Unarmed strikes with its hooves (or attacks with weapons held in their hooves ([Striking Horseshoes](Special-Equipment#striking-horseshoes)) or mouth) deal +1d6 points of damage of the appropriate energy type. This lasts for 1 round per character level. The creature may end the effects of its elemental assault early as a free action.
+> * (0rp)Languages: Kirin speak Kirinese instead of Equestrian. Kirin with high intelligence scores may choose any bonus language but secret languages, like Druidic.
 >   * If they have lived in Equestria for more than 5 years, they also learn Equestrian 
-> * These replace Earth-Bound and the Unique Destiny trait.
+> * (-8rp)These replace Earth-Bound and the Unique Destiny trait.

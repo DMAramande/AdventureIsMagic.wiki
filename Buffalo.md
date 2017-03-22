@@ -27,16 +27,20 @@ Other Ideas: [Tribal Names](http://www.fantasynamegenerators.com/tribal-names.ph
 **Unisex names**: Tallest Tree, Friend Of Snakes, Healer Of Wounds, Gentle Walk
 
 
-> Buffalo Racial Traits:
-> * Type: Fey (Buffalo)
-> * Ability Scores: +2 Str, +2 Con, -2 Dex
-> * Large: Buffalo are Medium size and gain no bonuses or penalties due to their size.
-> * Fast Speed: Buffalo have a base speed of 40 feet, and a bipedal speed of 20 feet.
-> * Stampede: Buffalo characters may make natural attacks while running with no penalty.
-> * Sharp Horns: Buffalo get a natural gore attack that deals 1d6 damage.
-> * Stubborn: Buffalo are get -2 to Diplomacy and +2 to Intimidate checks against non-buffalo.
-> * Fingerless: See [fingerless rules](Rules#fingerless).
-> * Quadruped: Due to being four-legged, Buffalo receive +4 racial bonus to their Combat Maneuver Defense against trip attacks and +50% carrying capacity.
+> #### Buffalo Racial Traits:
+> Total: 11rp
+>
+> * (2rp)Type: Fey (Buffalo)
+> * (0rp)Ability Scores: +2 Str, +2 Con, -2 Dex
+> * (7rp)Large: Buffalo are Large size and gain a +2 size bonus to Strength and a –2 size penalty to Dexterity. 
+>   * Buffalo take a –1 size penalty to their AC, a –1 size penalty on attack rolls, a +1 bonus on combat maneuver checks and to their CMD, and a –4 size penalty on Stealth checks. 
+>   * A Buffalo takes up a space that is 5 feet wide by 10 feet long and has a reach of 5 feet.
+> * (1rp)Fast Speed: Buffalo have a base speed of 40 feet, and a bipedal speed of 20 feet.
+> * (1rp)Stampede: Buffalo characters may make natural attacks while running with no penalty.
+> * (1rp)Sharp Horns: Buffalo get a natural gore attack that deals 1d8 damage.
+> * (0rp)Stubborn: Buffalo are get -2 to Diplomacy and +2 to Intimidate checks against non-buffalo.
+> * (-6rp)Fingerless: See [fingerless rules](Rules#fingerless).
+> * (4rp)Quadruped: Due to being four-legged, Buffalo receive +4 racial bonus to their Combat Maneuver Defense against trip attacks and +50% carrying capacity.
 
 
 ## Buffalo Feats

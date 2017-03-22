@@ -20,20 +20,26 @@ Deer are considered Lawful Good, following the law of nature, and protecting nat
 Adventurers are the exceptions among the otherwise shy deer, willing to brave the world as a whole, even the worrisome civilized parts of it.
 
 ### Names
+Other ideas: [Pet Deer Names](http://www.fantasynamegenerators.com/pet-deer-names.php)
+
+**Male names**: Buff, Chestnut, Grove, Prancer<br />
+**Female names**: Flower, Fern, Snowflake, Dance<br />
+**Unisex names**: Midnight, Spot, Speckle, Branch, Twig
 
 > #### Deer Racial Traits
-> * Type: Fey (deer)
-> * Ability Scores: Deer are agile and insightful, but are also rather fragile. They gain +2 Dexterity, +2 Wisdom, and –2 Constitution.
-> * Medium: Deer are medium size and gain no bonuses or penalties due to their size.
-> * Fast Speed: Deer have a base speed of 40 feet, and a bipedal speed of 20 feet.
-> * Low-Light Vision: Deer see twice as far as ponies in conditions of dim light.
-> * Fleet-Footed: 
->   * Deer are naturally very lithe and agile, given to being very quick with a strong sense to avoid danger or threats around them. 
+> Total: 2rp (increase?)
+> 
+> * (2rp)Type: Fey (deer)
+> * (0rp)Ability Scores: Deer are agile and insightful, but are also rather fragile. They gain +2 Dexterity, +2 Wisdom, and –2 Constitution.
+> * (0rp)Medium: Deer are medium size and gain no bonuses or penalties due to their size.
+> * (1rp)Fast Speed: Deer have a base speed of 40 feet, and a bipedal speed of 20 feet.
+> * (0rp)Low-Light Vision: Deer see twice as far as ponies in conditions of dim light.
+> * (3rp)Fleet-Footed: Deer are naturally very lithe and agile, given to being very quick with a strong sense to avoid danger or threats around them. 
 >   * Deer receive Run as bonus feat and a +2 racial bonus on initiative checks.
-> * Distrusting: A Deer takes a -4 to diplomacy checks yet also a +2 to sense motive checks when interacting with strangers and those they meet for the first time.
-> * Guarded Freedom: Deer gain a +2 to perception checks but whenever they are entangled, pinned or bound, this race immediately becomes shaken.
-> * Fingerless: See [fingerless rules](Rules#fingerless).
-> * Quadruped: Due to being four-legged, deer receive +4 racial bonus to their Combat Maneuver Defense against trip attacks and +50% carrying capacity.
+> * (-2rp)Distrusting: A Deer takes a -4 to diplomacy checks yet also a +2 to sense motive checks when interacting with strangers and those they meet for the first time.
+> * (0rp)Guarded Freedom: Deer gain a +2 to perception checks but whenever they are entangled, pinned or bound, this race immediately becomes shaken.
+> * (-6rp)Fingerless: See [fingerless rules](Rules#fingerless).
+> * (4rp)Quadruped: Due to being four-legged, deer receive +4 racial bonus to their Combat Maneuver Defense against trip attacks and +50% carrying capacity.
 
 ## Deer Feats
 ### Attuned to the Wild
