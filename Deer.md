@@ -27,14 +27,13 @@ Other ideas: [Pet Deer Names](http://www.fantasynamegenerators.com/pet-deer-name
 **Unisex names**: Midnight, Spot, Speckle, Branch, Twig
 
 > #### Deer Racial Traits
-> Total: 10rp (increase?)
+> Total: 12rp
 > 
 > * (2rp)Type: Fey (deer)
 > * (2rp)Ability Scores: Deer are agile and insightful. They gain +2 Dexterity, +2 Wisdom.
 > * (0rp)Medium: Deer are medium size and gain no bonuses or penalties due to their size.
 > * (1rp)Fast Speed: Deer have a base speed of 40 feet, and a bipedal speed of 20 feet.
 > * (0rp)Low-Light Vision: Deer see twice as far as ponies in conditions of dim light.
-> * (2rp)+2 Acrobatics 
 > * (2rp)Jumper: always consider to have a running start to jump 
 > * (1rp)Sprinter: +10 to movement with charge, run, or withdraw actions 
 > * (3rp)Fleet-Footed: Deer are naturally very lithe and agile, given to being very quick with a strong sense to avoid danger or threats around them. 
@@ -42,6 +41,7 @@ Other ideas: [Pet Deer Names](http://www.fantasynamegenerators.com/pet-deer-name
 > * (1rp) Deer Features:
 >   * Proud Antlers: Male Deer get a natural gore attack that deals 1d6 damage. 
 >   * Convenient Camouflage: Female Deer receive a +4 to sneaking while in a forest terrain.
+> * (4rp)Forest-born: +2 Acrobatics and +2 Animal Handling.
 > * (-2rp)Distrusting: A Deer takes a -4 to diplomacy checks yet also a +2 to sense motive checks when interacting with strangers and those they meet for the first time.
 > * (0rp)Guarded Freedom: Deer gain a +2 to perception checks but whenever they are entangled, pinned or bound, this race immediately becomes shaken.
 > * (-6rp)Fingerless: See [fingerless rules](Rules#fingerless).
