@@ -73,9 +73,10 @@ Names are commonly either one word or a combination of two and are not necessari
 **Unisex names**: Apple, Pear, Sprinkles, Gravel, Hooves, Hoof, Heart, Diamond, Petal, Bloom<br />
 
 > ### Alternate Race Traits
-> Total: 12rp
-> * (-2rp)Down to Earth:  If an Earth Pony is flying, she is [Shaken](http://www.d20pfsrd.com/gamemastering/conditions/#TOC-Shaken) for the duration of the flight, and 2 rounds afterwards.
-> * (1rp)Sturdy: Earth Ponies receive a +4 racial bonus to their CMD when resisting bull rushes and being knocked prone.
+> Total: 16rp
+> * (-2rp)Down to Earth:  If an Earthpony is flying, she is [Shaken](http://www.d20pfsrd.com/gamemastering/conditions/#TOC-Shaken) for the duration of the flight, and 2 rounds afterwards.
+> * (1rp)Sturdy: Earthponies receive a +4 racial bonus to their CMD when resisting bull rushes and being knocked prone.
+> * (4rp)Uncanny Mastery: Earthponies select one extra feat at 8th level.
 
 ## Pegasus
 <img align="right" src="http://i.imgur.com/Wur7IIu.png" width="300px" />
@@ -184,15 +185,16 @@ Names are commonly one word.  Other ideas: [Insect Names](http://www.fantasyname
 **Unisex names**: Carapace, Larva, Thorax, Pincer, Clack
 
 > ### Alternate Race Traits
-> Total: 22rp (reduce?)
+> Total: 17rp
 > * (4rp) Pick between racial traits Earth-Bound, Flight or Horned
 > * Gain Shapeshifter subtype
-> * (8rp)Change Shape, Lesser: You remember a specific ponylike creature that you can take. You gain a +10 racial bonus on Disguise checks to appear as that pony.
+> * (3rp)Change Shape, Lesser: You remember a specific ponylike creature that you can take. You gain a +10 racial bonus on Disguise checks to appear as that pony.
 >   * Once per day, a changeling can assume the appearance of a remembered pony shape and functions as per alter self for four hours; but the Changeling does not adjust its ability score.
 >   * When a target fails a saving throw against your enchantment or mind-affecting effect, gain a +1 insight bonus to attack rolls, caster level checks, and ability checks for as many rounds as the level of the spell (1 if it is not a spell).
-> * (4rp)Changeling magic:
+> * (4rp)Changeling magic: 
 >   * Consume Love: Every three hours, a changeling can cast [Consume Love](Spells#consume-love) to increase the duration of it's transformation magic.
 >   * Spread Love: Every three hours, a changeling can cast [Spread Love](Spells#spread-love) to increase the duration of it's transformation magic.
+> * (-3rp)Infamous Appearance: Changelings take a -2 penalty to Diplomacy if seen in green carapace, and -5 in black carapace.
 > * (-4rp)These racial traits replace the Unique Destiny trait.
 
 ## Crystal Pony
@@ -259,11 +261,11 @@ Whether it’s by accident or curiosity, some Bat Ponies may stray away from the
 > 
 > * (0rp)Attribute modifiers become: +2 Constitution, +2 Charisma and -2 Wisdom
 > * (2rp)Darkvision: Bat ponies can see perfectly in the dark up to 60 feet.
-> * (-1rp)Light Sensitivity: Lunar Ponies are [dazzled](http://www.d20pfsrd.com/gamemastering/conditions/#TOC-Dazzled) as long as they remain in an area of bright light.
+> * (-1rp)Light Sensitivity: Bat ponies are [dazzled](http://www.d20pfsrd.com/gamemastering/conditions/#TOC-Dazzled) as long as they remain in an area of bright light.
 > * (4rp)Flight: Bat ponies have a fly speed of 30 feet with clumsy maneuverability.
 >   * Bat ponies cannot fly in medium or heavy armor. Nor is Quadruped bonus in effect while flying.
 >   * Fly becomes a class skill.
-> * (3rp)Moon Shadow: Lunar Ponies receive a +2 racial bonus on Stealth and Perception checks. (+3 if the moon is present) In addition, they are 
+> * (3rp)Moon Shadow: Bat ponies receive a +2 racial bonus on Stealth and Perception checks. (+3 if the moon is present) In addition, they are 
 always counted as class skills.
 > * (-4rp)This replaces Earth-Bound.
 
