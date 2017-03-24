@@ -67,7 +67,7 @@ Related Talent:
 * Swim: Climb, Fly.
 * Use Magic Device: Spellcraft, Knowledge (Arcana).
 
-*This skill is optional.
+*[This skill](#knowledge-medical) is optional.
 
 ## Earning a Cutiemark
 While most ponies have their Cutiemarks, some adventurers may not have found their special talent yet, and don’t have their Cutiemark. Earning a Cutiemark is special, and rewarding. Whenever you roll a natural 20 on a skill check, you threaten an Earned Mark, and have a 30% chance to earn a Cutiemark. You must roll a percentile dice, and if you roll below 30%, you have earned a Cutiemark relating to the skill check. 
@@ -76,4 +76,10 @@ For example, let’s say Starburst just rolled a Knowledge (Arcana) check. To hi
 
 *Related Earn*: But what if you don’t want the rolled skill as a special talent? Well, you may choose an alternate skill relating to the rolled skill. (See Related Talents). For example, let’s say you just earned your Cutiemark in Appraise. If you do not want Appraise, you may choose Sense Motive or Spellcraft as your special talents because they are related skills to Appraise.
 
+#Skills
+## Knowledge (Medical)
+This skill lets you identify and (if used with Heal) cure diseases, illnesses, and poisons. You may also use this skill to gather information from injured or dead creatures, gaining a much better understanding of the attacker. (i.e: Size, power, weapon/spell(s) used, or natural causes like starvation)
 
+Identify Disease: Disease’s DC + 2.
+Identify Poison: Poison’s DC + 2
+Investigate injuries: DC 20 (+ based on body condition. i.e: burned, desecrated, or deteriorated)
