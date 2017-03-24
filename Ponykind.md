@@ -37,7 +37,7 @@ While many ponies are content to live quiet lives of productivity, the burning u
 > * (4rp)Unique Destiny: Ponies may have a [Cutiemark](Rules#Cutiemark).
 > * (-6rp)Fingerless: See [fingerless rules](Rules#Fingerless).
 > * (4rp)Quadruped: Due to being four-legged, ponykind receive +4 racial bonus to their Combat Maneuver Defense against trip attacks and +50% carrying capacity.
-> * (0rp)Languages: Ponies begin play speaking Equestrian. Ponies with high intelligence scores may choose any bonus language but secret languages, like Druidic.
+> * (0rp)Languages: Ponies begin play speaking Equestrian. Ponies with high intelligence scores may choose any bonus [languages](Languages) except secret languages, like Druidic.
 
 
 ---
@@ -306,7 +306,7 @@ Zebra appear to only have a single name. I used a name generator, and made them 
 > * (2rp)Gifted Linguist: +4 racial bonus to Linguistics and gain an additional language per rank in linguistics.
 > * (2rp)Natural Magic: Zebras gain a +2 racial bonus to Craft (Alchemy), and Knowledge (Nature). Additionally, they may treat these skills as class skills.
 > * (1rp)Poison Use: Their practice with often dangerous, if effective, traditional remedies means zebras cannot accidentally poison themselves when applying poison to a blade.
-> * (0rp)Languages: Zebra begin play speaking Equestrian and Zebrican. Zebras with high intelligence scores may choose any bonus language but secret languages, like Druidic.
+> * (0rp)Languages: Zebra begin play speaking Equestrian and Zebrican. Zebras with high intelligence scores may choose any bonus [languages](Languages) except secret languages, like Druidic.
 > * (-4rp)This replaces Earth-Bound.
 
 ## Kirin
@@ -353,5 +353,5 @@ Names are commonly combination of two words, one first name for gender and one u
 >   * Element in the Blood: Based on their element, Kirin gain fast healing 2 for 1 round anytime they take damage from their element’s corresponding energy type. Members of this race can heal up to 2 hit points per level per day with this ability, after which it ceases to function.
 >   * Elemental Assault: Once per day as a swift action a Kirin can call on the power lurking within them to shroud its forelegs in the energy type that corresponds to their element. Unarmed strikes with its hooves (or attacks with weapons held in their hooves ([Striking Horseshoes](Special-Equipment#striking-horseshoes)) or mouth) deal +1d6 points of damage of the appropriate energy type. This lasts for 1 round per character level. The creature may end the effects of its elemental assault early as a free action.
 > * (0rp)Languages: Kirin speak Kirinese instead of Equestrian. Kirin with high intelligence scores may choose any bonus language but secret languages, like Druidic.
->   * If they have lived in Equestria for more than 5 years, they also learn Equestrian 
+>   * If they have lived in Equestria for more than 5 years, they also learn Equestrian for free
 > * (-8rp)These replace Earth-Bound and the Unique Destiny trait.
