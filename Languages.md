@@ -38,7 +38,7 @@ Realm Languages are **not** something you can learn as a starting language. It r
 | Ourean | Mountain | The language of creatures inhabiting the mountains |
 | Min | Desert | The language of creatures inhabiting the desert |
 | Ash | Ashen Planes | The language of creatures inhabiting the Ashen Planes |
-| Napaiai | Jungle | The language of creatures inhabiting the jungle |
+| Feronia | Jungle | The language of creatures inhabiting the jungle |
 | Eleion | Swamp | The language of creatures inhabiting the jungle |
 | Melinoe | Underground | The language of creatures inhabiting the underground |
 | Boreas | Ice(North) | The language of creatures inhabiting the Frozen North |
