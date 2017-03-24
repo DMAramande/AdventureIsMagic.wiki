@@ -1,12 +1,12 @@
 # Introduction
 Languages work a bit differently in the world of Equis, than they do in original Pathfinder. If you want to learn a language, it's most common to be able to learn Major race languages, to be able to communicate with other "Intelligent" creatures. These are written and spoken languages that can be taught through reading books, or learning it from an elder (with the exception of druidic, which still has to be learned as a Druid and is only spoken). 
 
-Regional Creature languages are only spoken, and can only be learned by spending a lot of time with creatures of that origin, you'll have to have a good reason for knowing these languages. For example Fluttershy's cutiemark talent is to speak with critters, so she can speak and understand Terran, Natura and Auran. A dragon might live in or near a volcano and is familiar with Ignan, while a dragon housed in a mountain might have learned Ourean.
+Regional Creature languages are actually not languages that can be learned through study. They are more body-language and noises, and can only be learned by spending a lot of time with creatures of that origin, you'll have to have a good reason for knowing these languages. For example Fluttershy's cutiemark talent is to speak with critters, so she can speak and understand Terran, Natura and Auran. A dragon might live in or near a volcano and is familiar with Ignan, while a dragon housed in a mountain might have learned Ourean.
 
-Realm Languages are not something you can learn as a starting language. It requires the interference of a god to allow someone to learn one of them, and you'll have a difficult time trying to convince them to teach it to you.
+Realm Languages are **not** something you can learn as a starting language. It requires the interference of a god to allow someone to learn one of them, and you'll have a difficult time trying to convince them to teach it to you. The realms are separate from the planes detailed in Pathfinder, and have no relation to your class, abilities or praying to a specific god. The DM will let you know if/when you can learn one of these. 
 
 * The Magic realm is Celestia's domain which means she can speak Astral.  
-* Luna the dream-walker can speak Nyx, and the Dream Realm is her domain. 
+* Luna the Dream-Walker can speak Nyx, and the Dream Realm is her domain. 
 * Discord is able to speak Chaos, having dominion over the Chaos realm. 
 * Nightmare has dominion over the shadow realm, and speaks Erebus. 
 * Unspoken can speak Thanatos and has dominion of the Death realm.
@@ -31,11 +31,18 @@ Realm Languages are not something you can learn as a starting language. It requi
 | Language | Origin | Speakers |
 | --- | --- | --- |
 | Aquan | Sea | The language of creatures inhabiting the seas |
-| Terran | Earth | The language of creatures bound to the earth |
-| Natura | Forest | The language of creatures bound to the forests |
+| Terran | Plains | The language of creatures inhabiting the grassy plains |
+| Natura | Forest | The language of creatures inhabiting the forests |
 | Ignan | Fire | The language of creatures of fire |
 | Auran | Sky | The language of creatures inhabiting the sky |
 | Ourean | Mountain | The language of creatures inhabiting the mountains |
+| Min | Desert | The language of creatures inhabiting the desert |
+| Ash | Ashen Planes | The language of creatures inhabiting the Ashen Planes |
+| Napaiai | Jungle | The language of creatures inhabiting the jungle |
+| Eleion | Swamp | The language of creatures inhabiting the jungle |
+| Melinoe | Underground | The language of creatures inhabiting the underground |
+| Boreas | Ice(North) | The language of creatures inhabiting the Frozen North |
+| Notus | Ice(South) | The language of creatures inhabiting the Frozen South |
 
 # Realm Languages
 | Language | Origin | Speakers |
