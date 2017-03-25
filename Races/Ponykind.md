@@ -234,7 +234,7 @@ Other ideas: [Jewlery Names](http://www.fantasynamegenerators.com/jewelry-names.
 > * (0rp)Stonehide: Crystal Ponies have DR/5 to bludgeoning damage, but take double damage from sonic attacks.
 > * (-4rp)These racial traits replace the Unique Destiny trait.
 
-## Bat Ponies
+## Bat Pony
 <img align="right" src="http://i.imgur.com/2CpCvgF.png" width="300px" />
 One of the lesser known races to Pony kind, Bat Ponies are dark, mischievous, and mysterious. Bat Ponies often only come out during the nighttime, gathering food and resources for their subterranean homes before the dawn. Created by Luna in the Old Age, Bat Ponies are a cross between bats and equines, making them highly perceptive, and very quiet. Bat Ponies enjoy elaborate pranks, puns, and general immature humor. Though they were once a tool of war, and an enemy to Equestria, their past actions were forgotten long ago, and their legend has been lost to time.
 
@@ -255,6 +255,7 @@ Being lovers of mischief and playful chaos, Most Bat Ponies are Chaotic Neutral.
 Whether it’s by accident or curiosity, some Bat Ponies may stray away from the Nexea, often being caught up in the excitement of adventure. The concept of “Money” is alien to Bat Ponies, so they often accept fruit or equipment as payment for services (though they quickly learn that gold is just as useful). Bat Ponies love to join groups of adventurers, enjoying the diversity and company of others. Bat Ponies can have a broad range of specialties, being Rouges, Fighters, or Monks. Some Bat Ponies with a love for music may even be Bards.
 
 ### Names
+Other ideas: [Pet Bat Names](http://www.fantasynamegenerators.com/pet-bat-names.php), [Vampire Names](http://www.fantasynamegenerators.com/vampire-names.php)
 
 > ### Alternate Race Traits
 > Total: 17
