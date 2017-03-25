@@ -118,6 +118,7 @@ With the leadership of the country and other royal duties, the six ponies has no
 * Unspoken (Death) [LN]
 * Starswirl (Magic) [N]
 * Demeter (Earth) [N]
+* Chronos (Time) [N]
 * Discord (Chaos) [CN]
 * Poseidon (Water) [CN]
 
