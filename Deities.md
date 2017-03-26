@@ -203,7 +203,7 @@ One of the greatest wizards of all time, Starswirl disappeared years ago. Starsw
 ### Chrono
 
 ### Discord
-<img src="https://s-media-cache-ak0.pinimg.com/originals/56/b1/70/56b170b39e686db18e5cd8735d2e5d9a.jpg" height="300px">
+<img src="http://vignette4.wikia.nocookie.net/p__/images/b/ba/Discord_MLP.png/revision/latest?cb=20161006041145&path-prefix=protagonist" height="300px">
 
 |  |  |
 | --- | --- |
