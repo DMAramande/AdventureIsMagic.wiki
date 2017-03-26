@@ -18,7 +18,7 @@
 
 ### Evil gods
 * [Adagio Dazzle (Pride) [LE]](#adagio-dazzle)
-* [Nightmare (Envy) [LE]](#nightmare)
+* [Nightmare Moon (Envy) [LE]](#nightmare-moon)
 * [Sombra (Wrath) [LE]](#sombra)
 * [Chrysalis (Gluttony) [NE]](#chrysalis)
 * [Sonata Dusk (Sloth) [NE]](#sonata-dusk)
@@ -31,7 +31,7 @@
 |  |  |
 | --- | --- |
 | Title | Goddess of the Day, Dawnbringer, The Day Walker |
-| Adjective | Sun worshiper |
+| Adjective | Divine |
 | Home | Magic Realm, Void Dimension |
 | Alignment | Lawful Good |
 | Portfolio | Flame, community, and friendship |
@@ -42,7 +42,7 @@
 | Favored Weapon | [Halberd](http://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/halberd/) |
 | Sacred Animal | [Phoenix](http://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/phoenix/) |
 | Sacred Colors | White, yellow, pink |
-| Symbol | ![](http://vignette1.wikia.nocookie.net/equestriagirls/images/d/d8/Celestia_Cutie_Mark.png/revision/latest/scale-to-width-down/249?cb=20151212204130) |
+| Symbol | ![Sun](http://vignette1.wikia.nocookie.net/equestriagirls/images/d/d8/Celestia_Cutie_Mark.png/revision/latest/scale-to-width-down/249?cb=20151212204130) |
 
 The head of the Divine Lights and the Good-aligned deities. She is the goddess affiliated with the sun and justice. She serves as the teacher of Harmony and goddess of the day, as well as a formidable warrior. Her clerics are compassionate and will help anyone who truly needs it. However, while rarely wielded, they are no less lethal with their blades.
 
@@ -61,7 +61,7 @@ The head of the Divine Lights and the Good-aligned deities. She is the goddess a
 | Favored Weapon | [Longbow](http://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/longbow/) |
 | Sacred Animal | [Noble Songbird](http://www.d20pfsrd.com/extras/community-creations/caedwyr-s-lab/noble-wild-species/noble-animal-species/noble-songbird/) |
 | Sacred Colors | Pink, blue |
-| Symbol | ![](http://vignette2.wikia.nocookie.net/equestriagirls/images/2/29/Cadance_Cutie_Mark.png/revision/latest/scale-to-width-down/320?cb=20151213220804) |
+| Symbol | ![Crystal Heart](http://vignette2.wikia.nocookie.net/equestriagirls/images/2/29/Cadance_Cutie_Mark.png/revision/latest/scale-to-width-down/320?cb=20151213220804) |
 
 ### Hephaestus
 
@@ -80,7 +80,7 @@ The head of the Divine Lights and the Good-aligned deities. She is the goddess a
 | Favored Weapon | [Longsword](http://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/longsword/) |
 | Sacred Animal | [Bat](http://www.d20pfsrd.com/bestiary/monster-listings/animals/bat/bat/) |
 | Sacred Colors | Blue, purple, black |
-| Symbol | ![](http://vignette3.wikia.nocookie.net/equestriagirls/images/8/88/Princess_Luna_Cutie_Mark.png/revision/latest/scale-to-width-down/206?cb=20151213003124) |
+| Symbol | ![White Crescent Moon](http://vignette3.wikia.nocookie.net/equestriagirls/images/8/88/Princess_Luna_Cutie_Mark.png/revision/latest/scale-to-width-down/206?cb=20151213003124) |
 
 The Goddess of the Moon and the foe of Nightmare Moon. The sister of Celestia, Luna is the patron of illusions and night, as well as a master sorceress. She is the foe of Nightmare and her clerics oppose the Nightmare’s priests whenever they can. She cares for all beings under her nights, and believes that everypony should have a second chance. 
 
@@ -102,7 +102,7 @@ The Goddess of the Moon and the foe of Nightmare Moon. The sister of Celestia, L
 
 ### Adagio Dazzle
 
-### Nightmare
+### Nightmare Moon
 
 ### Sombra
 
