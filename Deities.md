@@ -1,4 +1,4 @@
-#Deities
+# Deities
 ## Table of Contents
 ### Good gods
 * [Celestia (Sun) [LG]](#celestia)
@@ -28,61 +28,69 @@
 ## List
 
 ### Celestia
+<img src="https://mlpforums.com/uploads/post_images/sig-4178394.tumblr_n28x8el3Zc1rx7n8lo1_1280.jpg" height="300px">
+
 |  |  |
 | --- | --- |
 | Title | Goddess of the Day, Dawnbringer, The Day Walker |
 | Adjective | Divine |
 | Home | Magic Realm, Void Dimension |
 | Alignment | Lawful Good |
-| Portfolio | Flame, community, and friendship |
+| Portfolio | Sun, flame, community, and friendship |
 | Worshipers | Most Equestrians, goodhearted, lawful, paladins  |
 | Worshiper Alignment | LG, NG, LN  |
-| Domains | [Sun](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/sun-domain/), [Friendship](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/good-domain/friendship/), [Light](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/sun-domain/light/) |
-| Subdomains | Archon, Day, Fire, Arcane |
+| Domains | [Sun](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/sun-domain/), [Good](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/good-domain/), [Law](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/law-domain/), [Fire](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/fire-domain/), [Protection](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/protection-domain/)|
+| Subdomains | Archon, Day, Judgement, Light, Loyalty, Loyalty, Friendship, Purity, Revelation |
 | Favored Weapon | [Halberd](http://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/halberd/) |
 | Sacred Animal | [Phoenix](http://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/phoenix/) |
 | Sacred Colors | White, yellow, pink |
-| Symbol | ![Sun](http://vignette1.wikia.nocookie.net/equestriagirls/images/d/d8/Celestia_Cutie_Mark.png/revision/latest/scale-to-width-down/249?cb=20151212204130) |
+| Symbol | ![](http://vignette1.wikia.nocookie.net/equestriagirls/images/d/d8/Celestia_Cutie_Mark.png/revision/latest/scale-to-width-down/249?cb=20151212204130)<br/>Sun |
 
 The head of the Divine Lights and the Good-aligned deities. She is the goddess affiliated with the sun and justice. She serves as the teacher of Harmony and goddess of the day, as well as a formidable warrior. Her clerics are compassionate and will help anyone who truly needs it. However, while rarely wielded, they are no less lethal with their blades.
 
 ### Cadance
+<img src="http://img14.deviantart.net/288c/i/2014/349/5/f/armory__princess_cadence_by_virenth-d89y01c.png" height="300px">
+
 |  |  |
 | --- | --- |
-| Title | The Eternal Crystal, The Lady of Hearts |
-| Adjective | Crystalite |
+| Title | Goddess of Love, The Eternal Crystal, The Lady of Hearts |
+| Adjective | Crystalline |
 | Home | Void Dimension |
 | Alignment | Neutral Good |
-| Portfolio | Beauty, love, crystal |
-| Worshipers | Lovers, Nobles, Crystal ponies |
+| Portfolio | Love, charity, crystal, freedom, charity |
+| Worshipers | Lovers, Monks, Enchanters, most Crystal ponies |
 | Worshiper Alignment | LG, NG, N, CG |
-| Domains | [Love](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/charm-domain/love/), [Family](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/community-domain/family/), [Defense](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/protection-domain/defense/) |
-| Subdomains | Purity, Restoration |
-| Favored Weapon | [Longbow](http://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/longbow/) |
+| Domains | [Charm](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/charm-domain/), [Good](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/good-domain/), [Healing](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/healing-domain/), [Liberation](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/liberation-domain/), [Protection](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/protection-domain/) |
+| Subdomains | Agathion, Freedom, Love, Purity, Restoration, Defense |
+| Favored Weapon | [Shortbow](http://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/shortbow/) |
 | Sacred Animal | [Noble Songbird](http://www.d20pfsrd.com/extras/community-creations/caedwyr-s-lab/noble-wild-species/noble-animal-species/noble-songbird/) |
 | Sacred Colors | Pink, blue |
-| Symbol | ![Crystal Heart](http://vignette2.wikia.nocookie.net/equestriagirls/images/2/29/Cadance_Cutie_Mark.png/revision/latest/scale-to-width-down/320?cb=20151213220804) |
+| Symbol | ![](http://vignette2.wikia.nocookie.net/equestriagirls/images/2/29/Cadance_Cutie_Mark.png/revision/latest/scale-to-width-down/320?cb=20151213220804)<br/>Crystal Heart |
+
+The Goddess of both Love and the Crystal Ponies. As Goddess of Love, Cadance’s priests teach of nonviolence and loving one’s neighbor. They believe that violence can only begat more violence and will not wield large weapons, save for the most dire circumstances. At the moment of ascension, she felt such an influx of both the love of her from her subjects that a spark ignited, fueling her divinity.
 
 ### Hephaestus
 
 ### Luna
+<img src="https://mlpforums.com/uploads/post_images/sig-4178394.tumblr_n298hfP2uo1rx7n8lo1_1280.png" height="300px">
+
 |  |  |
 | --- | --- |
 | Title | Goddess of the Night, Nightbringer, The Dream Walker |
 | Adjective | Stargazer |
 | Home | Dream Realm, Void Dimension |
 | Alignment | Chaotic Good |
-| Portfolio | Illusions, redemption, the night, constellations |
-| Worshipers | Illusionists, Sorcerers, Orphans, and much of Equestrians |
+| Portfolio | Moon, illusions, redemption, the night, constellations |
+| Worshipers | Illusionists, Sorcerers, Orphans, Bat ponies, and many of the Equestrians |
 | Worshiper Alignment | NG, CG, CN |
-| Domains | Darkness, Luck, Night|
-| Subdomains | Stars, Moon, Fate |
+| Domains | [Darkness](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/darkness-domain/), [Luck](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/luck-domain/), [Void](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/void-domain/), [Good](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/good-domain/) |
+| Subdomains | Night, Moon, Stars, Fate, Redemption |
 | Favored Weapon | [Longsword](http://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/longsword/) |
 | Sacred Animal | [Bat](http://www.d20pfsrd.com/bestiary/monster-listings/animals/bat/bat/) |
 | Sacred Colors | Blue, purple, black |
-| Symbol | ![White Crescent Moon](http://vignette3.wikia.nocookie.net/equestriagirls/images/8/88/Princess_Luna_Cutie_Mark.png/revision/latest/scale-to-width-down/206?cb=20151213003124) |
+| Symbol | ![](http://vignette3.wikia.nocookie.net/equestriagirls/images/8/88/Princess_Luna_Cutie_Mark.png/revision/latest/scale-to-width-down/206?cb=20151213003124)<br/>White Crescent Moon |
 
-The Goddess of the Moon and the foe of Nightmare Moon. The sister of Celestia, Luna is the patron of illusions and night, as well as a master sorceress. She is the foe of Nightmare and her clerics oppose the Nightmare’s priests whenever they can. She cares for all beings under her nights, and believes that everypony should have a second chance. 
+The Goddess of the Moon and the foe of Nightmare. The sister of Celestia, Luna is the patron of illusions and night, as well as a master sorceress. She is the foe of Nightmare and her clerics oppose the Nightmare’s priests whenever they can. She cares for all beings under her nights, and believes that everypony should have a second chance. 
 
 ### Zeus
 
@@ -91,25 +99,137 @@ The Goddess of the Moon and the foe of Nightmare Moon. The sister of Celestia, L
 ### Unspoken
 
 ### Starswirl
+<img src="https://s-media-cache-ak0.pinimg.com/originals/56/b1/70/56b170b39e686db18e5cd8735d2e5d9a.jpg" height="300px">
+
+|  |  |
+| --- | --- |
+| Title | The Archmage, Master of Magic, The Bearded |
+| Adjective | Swirlian |
+| Home | Dream Realm, Void Dimension |
+| Alignment | Chaotic Good |
+| Portfolio | Knowledge, the written word, magic |
+| Worshipers | Magic users, scribes, librarians |
+| Worshiper Alignment | NG, LN, N, CN, NE |
+| Domains | [Knowledge](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/knowledge-domain/), [Magic](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/magic-domain/), [Travel](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/travel-domain/), [Protection](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/protection-domain/), [Rune](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/rune-domain/) |
+| Subdomains | Arcane, Defense, Memory, Portal, Thought, Wards |
+| Favored Weapon | [Quarterstaff](http://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/quarterstaff/) |
+| Sacred Animal | [Owl](http://www.d20pfsrd.com/bestiary/monster-listings/animals/owl/) |
+| Sacred Colors | Gray, blue |
+| Symbol | <img src="http://pre05.deviantart.net/d636/th/pre/i/2013/050/0/c/star_swirl_the_bearded_cutie_mark_vector_by_mrbarthalamul-d5vkb2n.png" height="300px"><br/>A swirl with four five-pointed stars |
+
+One of the greatest wizards of all time, Starswirl disappeared years ago. Starswirl the Bearded was considered one of the greatest wizards of the past, and his beard won him “Best Bearded Wizard” award 33 years straight. No one is really certain what happened to him during or after Discord's rule, but rumors say he's still alive, traveling through time and dimensions.
 
 ### Demeter
 
 ### Chronos
 
 ### Discord
+<img src="https://s-media-cache-ak0.pinimg.com/originals/56/b1/70/56b170b39e686db18e5cd8735d2e5d9a.jpg" height="300px">
+
+|  |  |
+| --- | --- |
+| Title | The Chaotic One |
+| Adjective | Discordian |
+| Home | Chaos Realm, Void Dimension |
+| Alignment | Chaotic Neutral |
+| Portfolio | Fun, pranks, chaos, chocolate rain |
+| Worshipers | Insane cultists, pranksters |
+| Worshiper Alignment | CN, N, CG, CE |
+| Domains | [Chaos](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/chaos-domain/), [Destruction](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/destruction-domain/), [Madness](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/madness-domain/), [Trickery](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/trickery-domain/) |
+| Subdomains | Ambush, Catastrophe, Corruption, Deception, Insanity, Whimsy |
+| Favored Weapon | [Urumi](http://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/urumi/) |
+| Sacred Animal | [Chimera](http://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/chimera/) |
+| Sacred Colors | Any |
+| Symbol | <img src="http://pre07.deviantart.net/a0f6/th/pre/i/2012/300/9/d/order_of_discord_emblem_by_emkay_mlp-d5j4lu4.png" height="300px"><br/> A wheel depicting his different animal parts |
+
+He is the beast of chaos and a draconequus. The god chaos and mayhem, Discord warps reality with a snap of his claws. He has sworn vengeance against many of the gods for combating him. While he may not share the views the Divine Sisters, thanks to his reformation by Fluttershy he is less of an enemy to them. He distrusts any other lawful deities and prefers to have fun when he's able to. His followers are to cause destruction and mischief wherever they go as their chief edict. However, they are forbidden from ever harming a worshiper of Fluttershy, and the penalties are harsh for violation of this.
 
 ### Poseidon
 
 ### Adagio Dazzle
 
-### Nightmare Moon
+### Nightmare
+<img src="https://derpicdn.net/img/view/2013/3/27/280946__safe_moon_idw_spoiler-colon-comic_nightmare+forces_nightmare+dreamscape.jpg" height="300px">
+
+|  |  |
+| --- | --- |
+| Title | The Nightmare Forces, Corrupting Darkness |
+| Adjective | Nightmare |
+| Home | Dream Realm, Void Dimension |
+| Alignment | Lawful Evil |
+| Portfolio | Envy, the moon, darkness |
+| Worshipers | Necromancers, lycanthropes |
+| Worshiper Alignment | LE, NE, LN |
+| Domains | [Darkness](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/darkness-domain/), [Evil](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/evil-domain/), [Madness](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/madness-domain/), [Void](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/void-domain/) |
+| Subdomains | Corruption, Dark Tapestry, Fear, Isolation, Nightmare |
+| Favored Weapon | [Scythe](http://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/scythe/) |
+| Sacred Animal | [Shadow](http://www.d20pfsrd.com/bestiary/monster-listings/undead/shadow/) |
+| Sacred Colors | Black, blue |
+| Symbol | <img src="http://pre14.deviantart.net/49cf/th/pre/i/2013/186/e/8/nightmare_moon_symbol_by_mariobros64-d6c3jyy.png" height="300px"><br/>A black crescent moon with an Alicorn head inside  |
+
+An entity from the void, the Nightmare’s cults are gathering quickly across the land. The once corrupter of Luna, exorcised by the power of Harmony, Nightmare hates everything to do with her former host. She wants to bring eternal night to the land by defeating her foes and taking control of the moon, demanding total loyalty from everyone in her service. She encourages the destruction of Luna’s church from the shadows, to take away her main rival’s strength.
 
 ### Sombra
+<img src="https://mlpforums.com/uploads/post_images/sig-4178465.tumblr_n2wu87UmAO1rx7n8lo1_1280.png" height="300px">
+
+|  |  |
+| --- | --- |
+| Title | The Dark King, The Fallen King |
+| Adjective | Sombrian |
+| Home | Void Dimension |
+| Alignment | Lawful Evil |
+| Portfolio | Wrath, crystals, dark magic |
+| Worshipers | Fallen Knights and Paladins |
+| Worshiper Alignment | LE, NE, LN |
+| Domains | [Law](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/law-domain/), [Magic](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/magic-domain/), [Nobility](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/nobility-domain/), [Strength](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/strength-domain/), [War](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/war-domain/) |
+| Subdomains | Blood, Ferocity, Hubris, Slavery, Tyranny |
+| Favored Weapon | [Scythe](http://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/scythe/) |
+| Sacred Animal | [Spider](http://www.d20pfsrd.com/bestiary/monster-listings/vermin/spider/) |
+| Sacred Colors | Red, gray |
+| Symbol | <img src="https://s-media-cache-ak0.pinimg.com/originals/9c/b1/68/9cb168502df24f46f953018dc75d85ae.jpg" height="250px"><br/>Black crystals with red lightning |
 
 ### Chrysalis
+<img src="http://vignette3.wikia.nocookie.net/vsbattles/images/7/78/Queen_Chrysalis.png/revision/latest?cb=20160708070202" height="300px">
+
+|  |  |
+| --- | --- |
+| Title | First Changeling, Hivemother, The Queen |
+| Adjective | Swarmling |
+| Home | Void Dimension |
+| Alignment | Neutral Evil |
+| Portfolio | Gluttony, changelings, deception, subterfuge |
+| Worshipers | Changelings, deceivers, seducers |
+| Worshiper Alignment | LE, NE, N, CE |
+| Domains | [Animal](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/animal-domain/), [Charm](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/charm-domain/), [Nobility](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/nobility-domain/), [Trickery](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/trickery-domain/) |
+| Subdomains | Aristocracy, Chitin, Deception, Innuendo, Lust |
+| Favored Weapon | [Trident](http://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/trident/) |
+| Sacred Animal | Chameleon |
+| Sacred Colors | Green, teal, black |
+| Symbol | <img src="http://img09.deviantart.net/7e14/i/2012/300/f/9/changeling_swarm_emblem_by_emkay_mlp-d4x94tb.png" height="250px"> |
+
+She is the chief deity of the unreformed Changelings. The Eldest Changeling, as she is called by her worshipers, is the main deity of changelings, and believed by many to be the first. Even though most do not follow her beliefs on brutal conquest for the supply of love that changelings need to survive, many follow her dogma of supplying the hive as a whole. Most reformed Changelings choose to oppose followers of Chrysalis instead, feeling wronged by her.
 
 ### Sonata Dusk
 
 ### Aria Blaze
 
 ### Tirek
+<img src="https://derpicdn.net/img/view/2016/7/11/1198425__safe_artist-colon-osipush_lord+tirek_absurd+res_alternate+universe_armor_heroes+of+might+and+magic_ponies+of+flight+and+magic_simple+backgroun.png" height="300px">
+
+|  |  |
+| --- | --- |
+| Title | The bound thief, King of thieves |
+| Adjective | Tirekian |
+| Home | Void Dimension |
+| Alignment | Chaotic Evil |
+| Portfolio | Greed, stealing, falsehoods |
+| Worshipers | Thieves, prisoners |
+| Worshiper Alignment | CE, NE, CN |
+| Domains | [Chaos](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/chaos-domain/), [Evil](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/evil-domain/), [Magic](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/magic-domain/), [Strength](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/strength-domain/), [Trickery](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/trickery-domain/) |
+| Subdomains | Corruption, Demodand, Demon, Fear, Ferocity, Thievery |
+| Favored Weapon | [Spear](http://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/spear/) |
+| Sacred Animal | [Fire Lizard](http://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/fire-lizard/) |
+| Sacred Colors | Red, gray |
+| Symbol | <img src="https://vgy.me/PpoXRp.png" height="250px"><br /> Tirek's horns with a fireball in the middle |
+
+This god is a thief so powerful, he had to be bound in Tartarus while he was still among mortals. Able to steal magic and life-force to increase his own power he is a great force to be reckoned with. 
