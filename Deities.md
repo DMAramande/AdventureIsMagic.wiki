@@ -2,6 +2,7 @@
 ## Table of Contents
 ### Good gods
 * [Celestia (Sun) [LG]](#celestia)
+* [Vita (Life)[LG]](#vita)
 * [Cadance (Love) [NG]](#cadance)
 * [Hephaestus (Fire) [NG]](#hephaestus)
 * [Luna (Moon) [CG]](#luna)
@@ -9,10 +10,10 @@
 
 ### Neutral gods
 * [Mercury (Money) [LN]](#mercury)
-* [Unspoken (Death) [LN]](#unspoken)
+* [Mortimer (Death) [LN]](#mortimer)
 * [Starswirl (Magic) [N]](#starswirl)
 * [Demeter (Earth) [N]](#demeter)
-* [Chronos (Time) [N]](#chronos)
+* [Chrono (Time) [N]](#chrono)
 * [Discord (Chaos) [CN]](#discord)
 * [Poseidon (Water) [CN]](#poseidon)
 
@@ -48,6 +49,27 @@
 
 The head of the Divine Lights and the Good-aligned deities. She is the goddess affiliated with the sun and justice. She serves as the teacher of Harmony and goddess of the day, as well as a formidable warrior. Her clerics are compassionate and will help anyone who truly needs it. However, while rarely wielded, they are no less lethal with their blades.
 
+### Vita
+<img src="https://vgy.me/KjqmlS.png" height="300px">
+
+|  |  |
+| --- | --- |
+| Title | Mother, Lady of Life, Life-giver |
+| Adjective | Vitan |
+| Home | Death Realm, Vanaheim |
+| Alignment | Lawful Good |
+| Portfolio | Birth, Fertility, Peace |
+| Worshipers | Pregnant mothers, Paladins |
+| Worshiper Alignment | LG, LN, NG |
+| Domains | [Charm](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/charm-domain/), [Community](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/community-domain/), [Good](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/good-domain/), [Healing](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/healing-domain/), [Magic](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/magic-domain/), [Plant](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/plant-domain/) |
+| Subdomains | Love, Family, Resurrection, Divine, Growth |
+| Favored Weapon | [Flail](http://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/flail) |
+| Sacred Animal | Dove |
+| Sacred Colors | White |
+| Symbol | <img src="http://pre00.deviantart.net/fdc1/th/pre/f/2011/248/0/2/feather_cutie_mark_by_rildraw-d48yrin.png" height="300px"><br/> White feather |
+
+One of the ancient Draconequus, wife to Mortimer. Vita is responsible for planting the seeds of life on new worlds, but is not responsible for what those seeds may grow into. Though all draconequui are born from her, she is only their mother in the sense that she takes care of them until they can take care of themselves; she is not genetically related to any of her "children", nor are any draconequui related to each other beyond sharing the same species. To most living creatures Draconequus are just myths and legends. Even when Discord was wreaking havoc on Equestria, it was still believed that he was the only one of his kind. But even if they are unknowing, whenever a creature prays for a good birth, they receive their blessing from Vita. Officially she is referred to as either "Our Lady of Life" or "Our Mother"; to call her by name is seen as disrespectful and is a social taboo.
+
 ### Cadance
 <img src="http://img14.deviantart.net/288c/i/2014/349/5/f/armory__princess_cadence_by_virenth-d89y01c.png" height="300px">
 
@@ -70,6 +92,25 @@ The head of the Divine Lights and the Good-aligned deities. She is the goddess a
 The Goddess of both Love and the Crystal Ponies. As Goddess of Love, Cadance’s priests teach of nonviolence and loving one’s neighbor. They believe that violence can only begat more violence and will not wield large weapons, save for the most dire circumstances. At the moment of ascension, she felt such an influx of both the love of her from her subjects that a spark ignited, fueling her divinity.
 
 ### Hephaestus
+<img src="http://orig03.deviantart.net/e57f/f/2013/032/2/d/commission___alicorn_of_fire_by_featheradopts-d5tflzh.png" height="300px">
+
+|  |  |
+| --- | --- |
+| Title | God of Fire, The Blacksmith |
+| Adjective | Hephaestean |
+| Home | Fire Dimension |
+| Alignment | Neutral Good |
+| Portfolio | Fire, Workmanship, Trade |
+| Worshipers | Fire creatures, Smiths, Masons |
+| Worshiper Alignment | LG, NG, N, CG |
+| Domains | [Artifice](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/artifice-domain/), [Community](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/community-domain/), [Fire](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/fire-domain/), [Travel](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/travel-domain/) |
+| Subdomains | Arson, Construct, Cooperation, Industry, Trade |
+| Favored Weapon | [Warhammer](http://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/warhammer/) |
+| Sacred Animal | [Firebird](http://www.d20pfsrd.com/bestiary/monster-listings/magical-beasts/firebird-kp/) |
+| Sacred Colors | Red, yellow |
+| Symbol | ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQH5NlyMrs5L0a7T4y0sxQOEQSEcp7KbcGZxkVd8J51SbQFQvTO)<br/>A flame |
+
+One of the ancient Alicorns who disappeared in the Cataclysm, the blacksmith Hephaestus, watches over any craftsman willing to work with fire. Creatures bound by the fire element, such as most dragons and some Kirin are also likely to be welcomed to his fold. He has been long forgotten by most Equestrians, but his power and presence remains to this day.
 
 ### Luna
 <img src="https://mlpforums.com/uploads/post_images/sig-4178394.tumblr_n298hfP2uo1rx7n8lo1_1280.png" height="300px">
@@ -93,10 +134,48 @@ The Goddess of both Love and the Crystal Ponies. As Goddess of Love, Cadance’s
 The Goddess of the Moon and the foe of Nightmare. The sister of Celestia, Luna is the patron of illusions and night, as well as a master sorceress. She is the foe of Nightmare and her clerics oppose the Nightmare’s priests whenever they can. She cares for all beings under her nights, and believes that everypony should have a second chance. 
 
 ### Zeus
+<img src="https://derpicdn.net/img/view/2016/2/29/1099498.png" height="300px">
+
+|  |  |
+| --- | --- |
+| Title | God of Air, God of Lightning, King of the Gods |
+| Adjective | Zeusite |
+| Home | Fire Dimension |
+| Alignment | Chaotic Good |
+| Portfolio | Air, Lightning, Leadership, Freedom |
+| Worshipers | Air creatures, Gryphons |
+| Worshiper Alignment | CG, NG, CE |
+| Domains | [Air](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/air-domain/), [Glory](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/glory-domain/), [Nobility](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/nobility-domain/), [Strength](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/strength-domain/), [Weather](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/weather-domain/) |
+| Subdomains | Lightning, Legend, Leadership, Resolve, Storms |
+| Favored Weapon | [Warhammer](http://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/warhammer/) |
+| Sacred Animal | [Snowy owl](http://www.d20pfsrd.com/bestiary/monster-listings/animals/owl/) |
+| Sacred Colors | White |
+| Symbol | ![](http://vignette3.wikia.nocookie.net/bronies/images/d/d9/QM_White_Lightning.jpg/revision/latest/scale-to-width-down/180?cb=20120627190132)<br/>A white lightning bolt, usually with a yellow or blue outline |
+
+Zeus was one of the ancient Alicorns who disappeared in the Cataclysm. In fact he was their leader back in that ancient era. He was the wielder of [Hammer of Thunderbolts](Artifacts#hammer-of-thunderbolts). He has been long forgotten by most Equestrians, but his power and presence remains to this day.
 
 ### Mercury
 
-### Unspoken
+### Mortimer
+<img src="https://vgy.me/9y4g0M.png" height="300px">
+
+|  |  |
+| --- | --- |
+| Title | The Reaper, Death, The Unspoken |
+| Adjective | Mortician |
+| Home | Death Realm, Vanaheim |
+| Alignment | Lawful Neutral |
+| Portfolio | Death, Afterlife, Wisdom |
+| Worshipers | Necromancers, Dark magicians |
+| Worshiper Alignment | LN, LG, CN, N |
+| Domains | [Darkness](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/darkness-domain/), [Death](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/death-domain/), [Law](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/law-domain/) |
+| Subdomains | Loss, Undead, Judgement, Inevitable, Shadow |
+| Favored Weapon | [Scythe](http://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/scythe/) |
+| Sacred Animal | [Raven](http://www.d20pfsrd.com/bestiary/monster-listings/animals/raven) |
+| Sacred Colors | Black |
+| Symbol | ![](http://vignette2.wikia.nocookie.net/bronies/images/8/84/Sir_Shroud's_Cutie_Mark.png/revision/latest?cb=20130704145424)<br/> Gray pony skull |
+
+One of the ancient Draconequus, husband to Vita. To most living creatures Draconequus are just myths and legends. Even when Discord was wreaking havoc on Equestria, it was still believed that he was the only one of his kind. But creatures that deal in death, and bringing things to life, know all too well the presence of the cold and emotionless death god. Even his followers dare not speak his name, as it is to invite his attention, and no one desires that. A primal force of death, Mortimer's duty is to collect deceased souls and ferry them to the Death Realm. If the soul he's retrieving has led a virtuous life, he takes on the form of something comforting to them. If the soul has led an evil life, he takes on the form of something terrifying. Very few mortals have ever seen the form pictured here.
 
 ### Starswirl
 <img src="https://s-media-cache-ak0.pinimg.com/originals/56/b1/70/56b170b39e686db18e5cd8735d2e5d9a.jpg" height="300px">
@@ -121,14 +200,14 @@ One of the greatest wizards of all time, Starswirl disappeared years ago. Starsw
 
 ### Demeter
 
-### Chronos
+### Chrono
 
 ### Discord
 <img src="https://s-media-cache-ak0.pinimg.com/originals/56/b1/70/56b170b39e686db18e5cd8735d2e5d9a.jpg" height="300px">
 
 |  |  |
 | --- | --- |
-| Title | The Chaotic One |
+| Title | The Chaotic One, The Spirit of Chaos |
 | Adjective | Discordian |
 | Home | Chaos Realm, Void Dimension |
 | Alignment | Chaotic Neutral |
