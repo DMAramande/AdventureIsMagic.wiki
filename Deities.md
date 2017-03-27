@@ -4,16 +4,16 @@
 * [Celestia (Sun) [LG]](#celestia)
 * [Vita (Life)[LG]](#vita)
 * [Cadance (Love) [NG]](#cadance)
-* [Hephaestus (Fire) [NG]](#hephaestus)
+* [Ignus (Fire) [NG]](#ignus)
 * [Luna (Moon) [CG]](#luna)
 * [Zeus (Air) [CG]](#zeus)
 
 ### Neutral gods
-* [Mercury (Money) [LN]](#mercury)
 * [Mortimer (Death) [LN]](#mortimer)
+* [Chrono (Time) [LN]](#chrono)
 * [Starswirl (Magic) [N]](#starswirl)
 * [Demeter (Earth) [N]](#demeter)
-* [Chrono (Time) [N]](#chrono)
+* [Pecunia (Money) [N]](#pecunia)
 * [Discord (Chaos) [CN]](#discord)
 * [Poseidon (Water) [CN]](#poseidon)
 
@@ -26,14 +26,16 @@
 * [Aria Blaze (Lust) [CE]](#aria-blaze)
 * [Tirek (Greed) [CE]](#tirek)
 
-## List
+### Special Domains
+* [Time Domain](#time-domain)
 
+## List
 ### Celestia
 <img src="https://mlpforums.com/uploads/post_images/sig-4178394.tumblr_n28x8el3Zc1rx7n8lo1_1280.jpg" height="300px">
 
 |  |  |
 | --- | --- |
-| Title | Goddess of the Day, Dawnbringer, The Day Walker |
+| Title | Goddess of the Sun, Dawnbringer, The Day Walker |
 | Adjective | Divine |
 | Home | Magic Realm, Void Dimension |
 | Alignment | Lawful Good |
@@ -47,7 +49,7 @@
 | Sacred Colors | White, yellow, pink |
 | Symbol | ![](http://vignette1.wikia.nocookie.net/equestriagirls/images/d/d8/Celestia_Cutie_Mark.png/revision/latest/scale-to-width-down/249?cb=20151212204130)<br/>Sun |
 
-The head of the Divine Lights and the Good-aligned deities. She is the goddess affiliated with the sun and justice. She serves as the teacher of Harmony and goddess of the day, as well as a formidable warrior. Her clerics are compassionate and will help anyone who truly needs it. However, while rarely wielded, they are no less lethal with their blades.
+Formerly known as the Sun Princess, elder sister to Luna, and tutor to Twilight Sparkle, she was usually seen as the leader of Equestria. After her ascension, she lost the power to physically control the sun, and that duty was passed down to the new Sun Princess, Sunset Shimmer. Celestia is the goddess affiliated with the sun and justice. She is the head of the Divine Lights and the Good-aligned deities. She serves as the teacher of Harmony and goddess of the day, as well as a formidable warrior. Her clerics are compassionate and will help anyone who truly needs it. However, while rarely wielded, they are no less lethal with their blades.
 
 ### Vita
 <img src="https://vgy.me/KjqmlS.png" height="300px">
@@ -91,14 +93,14 @@ One of the ancient Draconequus, wife to Mortimer. Vita is responsible for planti
 
 The Goddess of both Love and the Crystal Ponies. As Goddess of Love, Cadance’s priests teach of nonviolence and loving one’s neighbor. They believe that violence can only begat more violence and will not wield large weapons, save for the most dire circumstances. At the moment of ascension, she felt such an influx of both the love of her from her subjects that a spark ignited, fueling her divinity.
 
-### Hephaestus
+### Ignus
 <img src="http://orig03.deviantart.net/e57f/f/2013/032/2/d/commission___alicorn_of_fire_by_featheradopts-d5tflzh.png" height="300px">
 
 |  |  |
 | --- | --- |
 | Title | God of Fire, The Blacksmith |
-| Adjective | Hephaestean |
-| Home | Fire Dimension |
+| Adjective | Ignean |
+| Home | Elysium, Fire Realm |
 | Alignment | Neutral Good |
 | Portfolio | Fire, Workmanship, Trade |
 | Worshipers | Fire creatures, Smiths, Masons |
@@ -110,7 +112,7 @@ The Goddess of both Love and the Crystal Ponies. As Goddess of Love, Cadance’s
 | Sacred Colors | Red, yellow |
 | Symbol | ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQH5NlyMrs5L0a7T4y0sxQOEQSEcp7KbcGZxkVd8J51SbQFQvTO)<br/>A flame |
 
-One of the ancient Alicorns who disappeared in the Cataclysm, the blacksmith Hephaestus, watches over any craftsman willing to work with fire. Creatures bound by the fire element, such as most dragons and some Kirin are also likely to be welcomed to his fold. He has been long forgotten by most Equestrians, but his power and presence remains to this day.
+One of the ancient Alicorns who disappeared in the Cataclysm, the blacksmith Ignus, watches over any craftsman willing to work with fire. Creatures bound by the fire element, such as most dragons and some Kirin are also likely to be welcomed to his fold. He serves as the smith of the heavens and the god of fire.
 
 ### Luna
 <img src="https://mlpforums.com/uploads/post_images/sig-4178394.tumblr_n298hfP2uo1rx7n8lo1_1280.png" height="300px">
@@ -131,16 +133,16 @@ One of the ancient Alicorns who disappeared in the Cataclysm, the blacksmith Hep
 | Sacred Colors | Blue, purple, black |
 | Symbol | ![](http://vignette3.wikia.nocookie.net/equestriagirls/images/8/88/Princess_Luna_Cutie_Mark.png/revision/latest/scale-to-width-down/206?cb=20151213003124)<br/>White Crescent Moon |
 
-The Goddess of the Moon and the foe of Nightmare. The sister of Celestia, Luna is the patron of illusions and night, as well as a master sorceress. She is the foe of Nightmare and her clerics oppose the Nightmare’s priests whenever they can. She cares for all beings under her nights, and believes that everypony should have a second chance. 
+The Goddess of the Moon and the foe of Nightmare. The younger sister of Celestia, Luna is the patron of illusions and night, as well as a master sorceress. She is the foe of Nightmare and her clerics oppose the Nightmare’s priests whenever they can. She cares for all beings under her nights, and believes that everypony should have a second chance. 
 
-### Zeus
+### Aero
 <img src="https://derpicdn.net/img/view/2016/2/29/1099498.png" height="300px">
 
 |  |  |
 | --- | --- |
 | Title | God of Air, God of Lightning, King of the Gods |
-| Adjective | Zeusite |
-| Home | Fire Dimension |
+| Adjective | Aeran |
+| Home | Elysium, Air Realm |
 | Alignment | Chaotic Good |
 | Portfolio | Air, Lightning, Leadership, Freedom |
 | Worshipers | Air creatures, Gryphons |
@@ -150,11 +152,9 @@ The Goddess of the Moon and the foe of Nightmare. The sister of Celestia, Luna i
 | Favored Weapon | [Warhammer](http://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/warhammer/) |
 | Sacred Animal | [Snowy owl](http://www.d20pfsrd.com/bestiary/monster-listings/animals/owl/) |
 | Sacred Colors | White |
-| Symbol | ![](http://vignette3.wikia.nocookie.net/bronies/images/d/d9/QM_White_Lightning.jpg/revision/latest/scale-to-width-down/180?cb=20120627190132)<br/>A white lightning bolt, usually with a yellow or blue outline |
+| Symbol | <img src="http://vignette3.wikia.nocookie.net/bronies/images/d/d9/QM_White_Lightning.jpg/revision/latest/scale-to-width-down/180?cb=20120627190132" height="250px"/><br/>A white lightning bolt, usually with a yellow or blue outline |
 
-Zeus was one of the ancient Alicorns who disappeared in the Cataclysm. In fact he was their leader back in that ancient era. He was the wielder of [Hammer of Thunderbolts](Artifacts#hammer-of-thunderbolts). He has been long forgotten by most Equestrians, but his power and presence remains to this day.
-
-### Mercury
+Aero was one of the ancient Alicorns who disappeared in the Cataclysm. In fact he was their leader back in that ancient era. He was the wielder of [Hammer of Thunderbolts](Artifacts#hammer-of-thunderbolts). 
 
 ### Mortimer
 <img src="https://vgy.me/9y4g0M.png" height="300px">
@@ -177,6 +177,45 @@ Zeus was one of the ancient Alicorns who disappeared in the Cataclysm. In fact h
 
 One of the ancient Draconequus, husband to Vita. To most living creatures Draconequus are just myths and legends. Even when Discord was wreaking havoc on Equestria, it was still believed that he was the only one of his kind. But creatures that deal in death, and bringing things to life, know all too well the presence of the cold and emotionless death god. Even his followers dare not speak his name, as it is to invite his attention, and no one desires that. A primal force of death, Mortimer's duty is to collect deceased souls and ferry them to the Death Realm. If the soul he's retrieving has led a virtuous life, he takes on the form of something comforting to them. If the soul has led an evil life, he takes on the form of something terrifying. Very few mortals have ever seen the form pictured here.
 
+### Chrono
+<img src="https://vgy.me/F5GdEw.png" height="300px">
+
+|  |  |
+| --- | --- |
+| Title |  |
+| Adjective |  |
+| Home | Vanaheim |
+| Alignment | Lawful Neutral |
+| Portfolio | History, Time, Wisdom |
+| Worshipers | Sorcerers, Wizards |
+| Worshiper Alignment | LN, LG, CN, N |
+| Domains | [Time](#time-domain) |
+| Subdomains | History |
+| Favored Weapon | [e](http://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/scythe/) |
+| Sacred Animal | [e](http://www.d20pfsrd.com/bestiary/monster-listings/animals/raven) |
+| Sacred Colors | Yellow, Brown |
+| Symbol | <img src="" width="250px"><br/> Gray pony skull |
+
+### Umbrae
+<img src="https://vgy.me/yvYogn.png" height="300px">
+
+|  |  |
+| --- | --- |
+| Title |  |
+| Adjective |  |
+| Home | Vanaheim |
+| Alignment | Lawful Neutral |
+| Portfolio | Fate, Time, Wisdom |
+| Worshipers | Sorcerers, Wizards |
+| Worshiper Alignment | LN, LG, CN, N |
+| Domains | [Time](#time-domain) |
+| Subdomains | Fate |
+| Favored Weapon | [e](http://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/scythe/) |
+| Sacred Animal | [e](http://www.d20pfsrd.com/bestiary/monster-listings/animals/raven) |
+| Sacred Colors | White, Orange |
+| Symbol | <img src="" width="250px"><br/>  |
+
+
 ### Starswirl
 <img src="https://s-media-cache-ak0.pinimg.com/originals/56/b1/70/56b170b39e686db18e5cd8735d2e5d9a.jpg" height="300px">
 
@@ -198,12 +237,50 @@ One of the ancient Draconequus, husband to Vita. To most living creatures Dracon
 
 One of the greatest wizards of all time, Starswirl disappeared years ago. Starswirl the Bearded was considered one of the greatest wizards of the past, and his beard won him “Best Bearded Wizard” award 33 years straight. No one is really certain what happened to him during or after Discord's rule, but rumors say he's still alive, traveling through time and dimensions.
 
-### Demeter
+### Crescia
+<img src="http://img11.deviantart.net/2037/i/2015/345/8/5/earth_alicorn_by_sugarcup91-d9jp8ai.png" height="300px">
 
-### Chrono
+|  |  |
+| --- | --- |
+| Title | God of Earth, God of Agriculture |
+| Adjective | Crescian |
+| Home | Elysium, Earth Realm |
+| Alignment | Neutral |
+| Portfolio | Earth, plants, harvest |
+| Worshipers | Farmers, Forest creatures |
+| Worshiper Alignment | NG, LN, N, CN, NE |
+| Domains | [Earth](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/earth-domain/), [Community](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/community-domain/), [Plant](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/plant-domain/), [Weather](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/weather-domain/) |
+| Subdomains | Cooperation, Metal, Growth, Seasons |
+| Favored Weapon | [Warhammer](http://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/warhammer/) |
+| Sacred Animal | [Deer](http://www.d20pfsrd.com/bestiary/monster-listings/animals/deer/) |
+| Sacred Colors | White |
+| Symbol | <img src="https://vgy.me/heeuMu.png" height="250px"/><br/> A flower |
+
+Crescia is one of the ancient Alicorns, and the patron saint of earth, agriculture and seasons. She was a demure Alicorn when she was alive and loved caring for plants. She is the one who planted and cared for all the forests of Equis. 
+
+### Pecunia
+<img src="https://s-media-cache-ak0.pinimg.com/564x/47/3f/ff/473fff447ede25ab01b09d8d96228db3.jpg" height="300px">
+
+|  |  |
+| --- | --- |
+| Title | God of Trade, The Golden Messenger |
+| Adjective | Pecunian |
+| Home | Elysium |
+| Alignment | Neutral |
+| Portfolio | Trade, Traveling, Trickery |
+| Worshipers | Thieves, Merchants |
+| Worshiper Alignment | N, LN, CN, NG, NE |
+| Domains | [Luck](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/luck-domain/), [Travel](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/travel-domain/), [Trickery](http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo-domains/trickery-domain/) |
+| Subdomains | Fate, Trade, Deception, Thievery |
+| Favored Weapon | [Warhammer](http://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/warhammer/) |
+| Sacred Animal | [Eagle](http://www.d20pfsrd.com/bestiary/monster-listings/animals/eagle/) |
+| Sacred Colors | Blue, Purple |
+| Symbol | <img src="http://pre03.deviantart.net/5427/th/pre/i/2014/140/3/e/double_deal_cutie_mark_by_rune_blad3-d7j1f70.png" height="250px"/><br/>Two golden coins |
+
+The patron saint of trade and commerce, deals and deceits. Pecunia was always interested in gaining more money, and most ways were fair as long as neither of the party was hurt in the process. She was also the fastest flier of all Alicorns, making her their messenger as well as their merchant. 
 
 ### Discord
-<img src="http://vignette4.wikia.nocookie.net/p__/images/b/ba/Discord_MLP.png/revision/latest?cb=20161006041145&path-prefix=protagonist" height="300px">
+<img src="http://vignette4.wikia.nocookie.net/mlp-gameloft/images/b/ba/Discord_MLP.png/revision/latest?cb=20160109055531" height="300px">
 
 |  |  |
 | --- | --- |
@@ -311,4 +388,39 @@ She is the chief deity of the unreformed Changelings. The Eldest Changeling, as 
 | Sacred Colors | Red, gray |
 | Symbol | <img src="https://vgy.me/PpoXRp.png" height="250px"><br /> Tirek's horns with a fireball in the middle |
 
-This god is a thief so powerful, he had to be bound in Tartarus while he was still among mortals. Able to steal magic and life-force to increase his own power he is a great force to be reckoned with. 
+This god is a thief so powerful, he had to be bound in Tartarus while he was still among mortals. Able to steal magic and life-force to increase his own power he is a great force to be reckoned with.
+
+## Special Domains
+### Time Domain
+Deity: deities of time
+
+Granted Powers: The god of time has given you the power to stop time briefly, and to shift backwards in time briefly as well.
+
+Moment of Pause (Sp): As a melee touch attack, you can stop time for one creature briefly, freezing them in place. For one round, the creature can take no action and experiences time as if that round never took place.
+
+Time Shift (Sp): Beginning at 8th level, once per week you can briefly shift time backwards. You can shift back no further than 4 combat rounds, or 1 minute outside of combat. Any actions that took place during the time you shift back before are considered to have not taken place, and all actions pick up from the point you shift back to.
+
+Domain Spells: 1st—deathwatch, 2nd—one track mind, 3rd—delayed reaction, 4th—haste, 5th—hold monster, 6th—contingency, 7th—lesser time stop, 8th—temporal stasis, 9th—time stop.
+
+#### History Subdomain
+Associated Domain: [Time](#time-domain).
+
+Replacement Power: The following granted power replaces the time shift power of the Time domain.
+
+Knowledge of the Ages (Su): At 5th level, You can search through time to recall some bit of forgotten lore or information. You can retry any Knowledge skill check you have made within the past minute, gaining an insight bonus on the check equal to your Charisma modifier. You can use this ability a number times per day equal to your Charisma modifier.
+
+Erase from Time (Su): At 11th level, As a melee touch attack, you can temporarily remove a creature from time altogether. The target creature must make a Fortitude save or vanish completely for a number of rounds equal to 1/2 your level (minimum 1 round). No magic or divination can detect the creature during this time, as it exists outside of time and space—in effect, the creature ceases to exist for the duration of this ability. At the end of the duration, the creature reappears unharmed in the space it last occupied (or the nearest possible space, if the original space is now occupied). You can use this ability once per day, plus one additional time per day at 17th level.
+
+Replacement Domain Spells: 5th-sands of time, 8th-disintegrate
+
+#### Fate Subdomain
+
+Associated Domain: [Time](#time-domain).
+
+Replacement Power: The following granted power replaces the time shift power of the Time domain.
+
+Momentary Glimpse (Su): At 5th level, Once per day, you can gain a glimpse into your immediate future. On the round after you use this ability, you gain a +2 insight bonus on a single attack roll, saving throw, or skill check or to your Armor Class until the start of your next turn. Every four levels after the 5th, you can use this ability one additional time per day.
+
+Time Sight (Su): At 11th level, you can peer through the mists of time to see things as they truly are, as if using the true seeing spell. At 15th level, this functions like moment of prescience. At 18th level, this functions like foresight. You can use this ability for a number of minutes per day equal to your level, but these minutes do not need to be consecutive. 
+
+Replacement Domain Spells: 5th—gentle repose, 8th—permanency
