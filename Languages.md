@@ -6,10 +6,10 @@ Regional Creature languages are actually not languages that can be learned throu
 Realm Languages are **not** something you can learn as a starting language. It requires the interference of a god to allow someone to learn one of them, and you'll have a difficult time trying to convince them to teach it to you. The realms are separate from the planes detailed in Pathfinder, and have no relation to your class, abilities or praying to a specific god. The DM will let you know if/when you can learn one of these. 
 
 * The Magic realm is Celestia's domain which means she can speak Astral.  
-* Luna the Dream-Walker can speak Nyx, and the Dream Realm is her domain. 
+* Luna the Dream Walker can speak Nyx, and the Dream Realm is her domain. 
 * Discord is able to speak Chaos, having dominion over the Chaos realm. 
 * Nightmare has dominion over the shadow realm, and speaks Erebus. 
-* Unspoken can speak Thanatos and has dominion of the Death realm.
+* Mortimer and Vita can speak Thanatos and share dominion of the Death realm.
 
 # Major Race languages
 | Language | Origin | Speakers |
