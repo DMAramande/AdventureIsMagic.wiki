@@ -15,7 +15,7 @@
 * [Demeter (Earth) [N]](#demeter)
 * [Pecunia (Money) [N]](#pecunia)
 * [Discord (Chaos) [CN]](#discord)
-* [Umbrae (Fate) [LN]](#umbrae)
+* [Umbrae (Fate) [CN]](#umbrae)
 * [Poseidon (Water) [CN]](#poseidon)
 
 ### Evil gods
@@ -113,7 +113,7 @@ The Goddess of both Love and the Crystal Ponies. As Goddess of Love, Cadance’s
 | Sacred Colors | Red, yellow |
 | Symbol | ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQH5NlyMrs5L0a7T4y0sxQOEQSEcp7KbcGZxkVd8J51SbQFQvTO)<br/>A flame |
 
-One of the ancient Alicorns who disappeared in the Cataclysm, the blacksmith Ignus, watches over any craftsman willing to work with fire. Creatures bound by the fire element, such as most dragons and some Kirin are also likely to be welcomed to his fold. He serves as the smith of the heavens and the god of fire.
+One of the ancient Alicorns who disappeared in the Cataclysm, the blacksmith Ignus, watches over any craftsman willing to work with fire. Creatures bound by the fire element, such as most dragons and some Kirin are also likely to be welcomed to his fold. He serves as the smith of the Elysium and the god of fire, providing horseshoes, and weapon and armor repairs to the other Alicorns.
 
 ### Luna
 <img src="https://mlpforums.com/uploads/post_images/sig-4178394.tumblr_n298hfP2uo1rx7n8lo1_1280.png" height="300px">
@@ -137,7 +137,7 @@ One of the ancient Alicorns who disappeared in the Cataclysm, the blacksmith Ign
 The Goddess of the Moon and the foe of Nightmare. The younger sister of Celestia and former co-ruler of Equestria, Luna is the patron of illusions and night, as well as a master sorceress. She is the foe of Nightmare and her clerics oppose the Nightmare’s priests whenever they can. She cares for all beings under her nights, and believes that everypony should have a second chance. 
 
 ### Aero
-<img src="https://derpicdn.net/img/view/2016/2/29/1099498.png" height="300px">
+<img src="http://img04.deviantart.net/5b35/i/2014/087/4/4/zeus_by_13foxywolf666-d6serev.jpg" height="300px">
 
 |  |  |
 | --- | --- |
@@ -155,7 +155,7 @@ The Goddess of the Moon and the foe of Nightmare. The younger sister of Celestia
 | Sacred Colors | White |
 | Symbol | <img src="http://vignette3.wikia.nocookie.net/bronies/images/d/d9/QM_White_Lightning.jpg/revision/latest/scale-to-width-down/180?cb=20120627190132" height="250px"/><br/>A white lightning bolt, usually with a yellow or blue outline |
 
-Aero was one of the ancient Alicorns who disappeared in the Cataclysm. In fact he was their leader back in that ancient era. He was the wielder of [Hammer of Thunderbolts](Artifacts#hammer-of-thunderbolts). 
+Aero was one of the ancient Alicorns who disappeared in the Cataclysm. In fact he was their king back in that ancient era. He was a benevolent ruler, and enjoyed a carefree lifestyle with plenty of wine and food. He never let anyone go wanting, often holding feasts for the needy in his kingdom, for them to enjoy. He is now the patron god of Air and Lightning, and continues to rule over the Alicorns of Elysium.
 
 ### Mortimer
 <img src="https://vgy.me/9y4g0M.png" height="300px">
