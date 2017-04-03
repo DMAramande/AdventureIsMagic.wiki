@@ -43,7 +43,6 @@
 * Vanhoover
 * Tall tale
 * Las Pegasus (Requires Cloud-walking)
-* Cloudsdale (Requires Cloud-walking)
 * Griffinstone (Griffin starting point)
 * Tartarus (Unavailable as starting point, unless escaped prisoner)
 * Saddle Baghdad (Unavailable as starting point)
@@ -52,6 +51,7 @@
 * Ponyville
 * Trottingham
 * Appleloosa
+* Cloudsdale (Requires Cloud-walking)
 * Dodge Junction
 * Rainbow Falls
 * Hollow Shades
