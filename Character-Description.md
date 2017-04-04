@@ -5,7 +5,7 @@
 | Deer | 110 years | +4d6 | +6d6 | +10d6 |
 | Goat | 40 years | +3d6 | +5d6 | +7d6 |
 | Buffalo | 14 years | +1d4 | +1d6 | +2d6 |
-| Dragon | 100 years | +3d6 | +5d6 | +7d6 |
+| Dragon | 100 years | +5d6 | +8d6 | +12d6 |
 | Gryphon | 20 years | +2d4 | +3d6 | +4d6 |
 
 1. This category includes barbarians, oracles, rogues, and sorcerers.
@@ -27,17 +27,17 @@
 ### Random Height and Weight
 | Race | Base Height | Base Weight | Modifier | Weight Multiplier |
 | --- | --- | --- | --- | --- |
-| Ponykind, male | 3 ft. 8 in. | 85 lbs.* | 2d10 | x3 lbs. |
-| Ponykind, female | 3 ft. 4 in. | 70 lbs.* | 2d8 | x3 lbs. |
-| Deer, male | 4 ft. 0 in. | 90 lbs. | 3d6 | x3 lbs. |
+| Ponykind, male | 3 ft. 8 in. | 85 lbs.* | 2d8 | x3 lbs. |
+| Ponykind, female | 3 ft. 4 in. | 70 lbs.* | 2d6 | x3 lbs. |
+| Deer, male | 4 ft. 4 in. | 90 lbs. | 2d8 | x3 lbs. |
 | Deer, female | 3 ft. 4 in. | 70 lbs. | 2d6 | x3 lbs. |
-| Goat, male | 3 ft. 8 in. | 70 lbs. | 2d10 | x3 lbs. |
-| Goat, female | 3 ft. 4 in. | 60 lbs. | 2d10 | x3 lbs. |
+| Goat, male | 3 ft. 8 in. | 70 lbs. | 2d8 | x3 lbs. |
+| Goat, female | 3 ft. 4 in. | 60 lbs. | 2d6 | x3 lbs. |
 | Buffalo, male | 4 ft. 5 in. | 150 lbs. | 2d12 | x7 lbs. |
 | Buffalo, female | 4 ft. 0 in. | 110 lbs. | 2d12 | x7 lbs. |
 | Dragon, male | 4 ft. 10 in. | 120 lbs. | 2d10 | x5 lbs. |
-| Dragon, female | 4 ft. 5 in. | 85 lbs. | 2d10 | x5 lbs. |
-| Gryphon, male | 4 ft. 4 in. | 85 lbs. | 2d8 | x3 lbs. |
-| Gryphon, female | 4 ft. 0 in. | 70 lbs. | 2d8 | x3 lbs. |
+| Dragon, female | 4 ft. 5 in. | 85 lbs. | 2d8 | x5 lbs. |
+| Gryphon, male | 4 ft. 5 in. | 85 lbs. | 2d6 | x4 lbs. |
+| Gryphon, female | 4 ft. 0 in. | 70 lbs. | 2d4 | x4 lbs. |
 
 *Pegasi and Batpony lowers their Base Weight by 10 lbs. due to reduced bone mass. Earthpony adds on 5 lbs for opposite reason.
