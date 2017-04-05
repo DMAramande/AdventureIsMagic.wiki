@@ -6,17 +6,17 @@
 * [Cadance (Love) [NG]](#cadance)
 * [Ignus (Fire) [NG]](#ignus)
 * [Luna (Moon) [CG]](#luna)
-* [Zeus (Air) [CG]](#zeus)
+* [Aero (Air) [CG]](#aero)
 
 ### Neutral gods
 * [Mortimer (Death) [LN]](#mortimer)
 * [Chrono (Time) [LN]](#chrono)
 * [Starswirl (Magic) [N]](#starswirl)
-* [Demeter (Earth) [N]](#demeter)
+* [Crescia (Earth) [N]](#Crescia)
 * [Pecunia (Money) [N]](#pecunia)
 * [Discord (Chaos) [CN]](#discord)
 * [Umbrae (Fate) [CN]](#umbrae)
-* [Poseidon (Water) [CN]](#poseidon)
+* [Lacuna (Water) [CN]](#lacuna)
 
 ### Evil gods
 * [Adagio Dazzle (Pride) [LE]](#adagio-dazzle)
