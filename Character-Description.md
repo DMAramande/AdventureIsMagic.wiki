@@ -33,10 +33,10 @@
 | [Deer](Deer), female | 3 ft. 4 in. | 70 lbs. | 2d6 | x3 lbs. |
 | [Goat](Goat), male | 3 ft. 8 in. | 70 lbs. | 2d8 | x3 lbs. |
 | [Goat](Goat), female | 3 ft. 4 in. | 60 lbs. | 2d6 | x3 lbs. |
-| [Buffalo](Buffalo), male | 4 ft. 5 in. | 150 lbs. | 2d12 | x7 lbs. |
-| [Buffalo](Buffalo), female | 4 ft. 0 in. | 110 lbs. | 2d12 | x7 lbs. |
-| [Dragon](Dragon), male | 4 ft. 10 in. | 120 lbs. | 3d10 | x5 lbs. |
-| [Dragon](Dragon), female | 4 ft. 5 in. | 85 lbs. | 3d8 | x5 lbs. |
+| [Buffalo](Buffalo), male | 4 ft. 8 in. | 150 lbs. | 2d12 | x7 lbs. |
+| [Buffalo](Buffalo), female | 4 ft. 2 in. | 110 lbs. | 2d12 | x7 lbs. |
+| [Dragon](Dragon), male | 5 ft. 10 in. | 120 lbs. | 3d10 | x5 lbs. |
+| [Dragon](Dragon), female | 5 ft. 5 in. | 85 lbs. | 3d8 | x5 lbs. |
 | [Gryphon](Gryphon), male | 4 ft. 5 in. | 85 lbs. | 2d6 | x4 lbs. |
 | [Gryphon](Gryphon), female | 4 ft. 0 in. | 70 lbs. | 2d4 | x4 lbs. |
 
